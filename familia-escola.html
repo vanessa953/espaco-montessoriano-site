@@ -1,18 +1,12 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Família e Escola | Espaço Montessoriano</title>
-
-  <meta
-    name="description"
-    content="Integração entre família, escola e clínica no Espaço Montessoriano em Brasília. Orientações, visitas escolares, reuniões, PEI, relatórios e estratégias individualizadas."
-  >
-
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Família e Escola | Espaço Montessoriano Vanessa Oliveira — Brasília</title>
+<meta content="Integração entre família, escola e clínica no Espaço Montessoriano em Brasília. Orientações, visitas escolares, reuniões, PEI, relatórios e estratégias individualizadas." name="description"/>
+<style>
     :root {
       --verde-escuro: #075f59;
       --verde: #087b70;
@@ -721,715 +715,402 @@
         font-size: 14px;
       }
     }
-  </style>
-</head>
+  
+/* Cabeçalho definitivo: navegação agrupada e responsiva */
+nav{padding:10px 3%;flex-wrap:nowrap;gap:16px;min-height:96px}
+.logo{height:86px;max-width:260px;width:auto}
+.menu{flex:1;flex-wrap:nowrap;gap:clamp(8px,1vw,18px);min-width:0}
+.menu a,.menu summary{font-size:13px;color:var(--texto);white-space:nowrap}
+nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
+.menu-grupo{position:relative;flex-shrink:0}
+.menu-grupo summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:5px}
+.menu-grupo summary::-webkit-details-marker{display:none}
+.menu-grupo summary::after{content:'▾';color:var(--verde)}
+.menu-grupo[open] summary::after{content:'▴'}
+.submenu{position:absolute;top:calc(100% + 12px);left:0;min-width:245px;background:white;border:1px solid #dce9e4;border-radius:14px;padding:8px;box-shadow:0 12px 30px #173b3a22;z-index:1001}
+.submenu a{display:block;padding:10px 12px;border-radius:8px;white-space:normal}
+.submenu a:hover{background:var(--menta);color:var(--verde-escuro)}
+.menu a:focus-visible,.menu summary:focus-visible,.menu-toggle:focus-visible{outline:2px solid var(--verde);outline-offset:4px}
+@media(max-width:1450px){nav{flex-wrap:wrap;gap:12px}.menu-toggle{display:block;margin-left:auto}.menu{display:none;flex-basis:100%;order:5;max-height:65vh;overflow:auto}.menu.aberto{display:flex;flex-direction:column;align-items:stretch}.menu a,.menu summary{padding:10px 12px}.submenu{position:static;box-shadow:none;margin:4px 12px;min-width:0}.submenu a{padding-left:18px}}
+@media(max-width:600px){nav{min-height:76px;padding:8px 4%}.logo{height:62px;max-width:210px}nav>.btn{display:none}}
 
+
+
+.menu-toggle{width:auto;height:auto;padding:10px;border-radius:12px;color:var(--verde-escuro);font:inherit}.menu a[aria-current=page]{font-weight:bold;color:var(--verde)}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}.hero img{width:100%;max-height:450px;object-fit:cover;border-radius:28px}.footer-grid{grid-template-columns:2fr 1fr 1fr;gap:35px}footer a{overflow-wrap:anywhere}.servico .btn{margin-top:20px;font-size:14px}.servico p+p{margin-top:12px}.faq details{padding:18px 0;border-bottom:1px solid #ddd}.faq summary{cursor:pointer;font-weight:bold;color:var(--verde-escuro)}.faq details p{margin-top:10px;color:var(--cinza)}@media(max-width:900px){.hero,.footer-grid{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}</style>
+<link href="https://www.espacomontessoriano.com/familia-escola.html" rel="canonical"/></head>
 <body>
-
 <!-- CABEÇALHO -->
-
 <nav>
-
-  <a
-    class="marca"
-    href="index.html"
-    aria-label="Espaço Montessoriano - Início"
-  >
-    <img
-      src="logo-espaco-montessoriano.jpg"
-      alt="Espaço Montessoriano"
-      class="logo"
-    >
+<a aria-label="Espaço Montessoriano - Início" class="marca" href="index.html">
+<img alt="Espaço Montessoriano" class="logo" src="logo-espaco-montessoriano.jpg"/>
+</a>
+<button aria-controls="menu-principal" aria-expanded="false" class="menu-toggle" type="button">☰ Menu</button><div class="menu" id="menu-principal">
+<a href="index.html">Início</a><a href="o-espaco.html">O Espaço</a>
+<details class="menu-grupo"><summary>Atendimentos</summary><div class="submenu"><a href="avaliacoes.html">Avaliação</a><a href="especialidades.html">Acompanhamento integrado</a><a aria-current="page" href="familia-escola.html">Escola e família</a><a href="index.html#especialidades">Especialidades</a></div></details>
+<details class="menu-grupo"><summary>Programas</summary><div class="submenu"><a href="expedicao-de-ferias.html">Expedição de Férias</a><a href="contraturno.html">Contraturno Bilíngue Montessori</a><a href="habilidades-sociais.html">Conectar — Habilidades Sociais</a></div></details>
+<a href="index.html#cursos">Cursos e Formações</a><a href="index.html#consultoria">Consultoria e Supervisão</a><a href="aplicativo.html">Portal da Família</a><a href="contato.html">Contato</a>
+</div>
+<a class="btn" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
+    Agende uma conversa
   </a>
-
-  <div class="menu">
-    <a href="index.html">Início</a>
-    <a href="o-espaco.html">O Espaço</a>
-    <a href="especialidades.html">Especialidades</a>
-    <a href="avaliacoes.html">Avaliações</a>
-    <a href="tecnologia.html">Tecnologia</a>
-    <a href="familia-escola.html" class="ativo">Família e Escola</a>
-    <a href="formacao-consultoria.html">Formação</a>
-    <a href="aplicativo.html">Aplicativo</a>
-    <a href="contato.html">Contato</a>
-  </div>
-
-  <div class="acoes-nav">
-
-    <a
-      class="btn"
-      href="https://wa.me/5561993236099"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Fale conosco
-    </a>
-
-    <button
-      class="menu-toggle"
-      id="abrirMenu"
-      type="button"
-      aria-label="Abrir menu"
-      aria-expanded="false"
-      aria-controls="menuMobile"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-  </div>
-
 </nav>
-
 <!-- MENU MOBILE -->
 
-<div class="overlay" id="overlay"></div>
-
-<div
-  class="menu-mobile"
-  id="menuMobile"
-  aria-hidden="true"
->
-
-  <div class="menu-mobile-topo">
-
-    <img
-      src="logo-espaco-montessoriano.jpg"
-      alt="Espaço Montessoriano"
-    >
-
-    <button
-      class="fechar-menu"
-      id="fecharMenu"
-      type="button"
-      aria-label="Fechar menu"
-    >
-      ×
-    </button>
-
-  </div>
-
-  <div class="menu-mobile-links">
-    <a href="index.html">Início</a>
-    <a href="o-espaco.html">O Espaço</a>
-    <a href="especialidades.html">Especialidades</a>
-    <a href="avaliacoes.html">Avaliações</a>
-    <a href="tecnologia.html">Neurodesenvolvimento e Tecnologia</a>
-    <a href="familia-escola.html" class="ativo">Família e Escola</a>
-    <a href="formacao-consultoria.html">Formação e Consultoria</a>
-    <a href="aplicativo.html">Aplicativo</a>
-    <a href="contato.html">Contato</a>
-    <a href="privacidade.html">Política de Privacidade</a>
-    <a href="termos.html">Termos de Uso</a>
-  </div>
-
-  <a
-    class="btn-mobile"
-    href="https://wa.me/5561993236099"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Falar pelo WhatsApp
-  </a>
-
-</div>
 
 <main>
-
 <!-- HERO -->
-
 <section class="hero">
-
-  <div class="hero-conteudo">
-
-    <div class="tag">
+<div class="hero-conteudo">
+<div class="tag">
       Família e Escola
     </div>
-
-    <h1>
+<h1>
       Desenvolvimento acontece
       <span>em diferentes contextos.</span>
-    </h1>
-
-    <p>
+</h1>
+<p>
       A criança não existe apenas dentro da sessão.
       Ela aprende, se comunica, se relaciona e enfrenta
       desafios em casa, na escola e em outros ambientes.
       Por isso, aproximar esses contextos pode tornar
       o acompanhamento mais coerente e significativo.
     </p>
-
-  </div>
-
-</section>
-
+</div>
+<img alt="Imagem ilustrativa de integração entre família e escola" fetchpriority="high" src="home-familia-escola.png"/></section>
 <!-- INTEGRAÇÃO -->
-
 <section class="integracao">
-
-  <div class="subtitulo">
+<div class="subtitulo">
     Trabalho integrado
   </div>
-
-  <h2 class="titulo">
+<h2 class="titulo">
     Família, escola e clínica conectadas
     pela mesma criança.
   </h2>
-
-  <p class="descricao">
+<p class="descricao">
     Cada contexto oferece informações diferentes sobre
     o desenvolvimento. Quando pertinente e autorizado,
     integrar essas informações favorece uma compreensão
     mais ampla das necessidades, potencialidades e desafios.
   </p>
-
-  <div class="integracao-grid">
-
-    <article class="integracao-card">
-
-      <div class="numero">01</div>
-
-      <h3>Família</h3>
-
-      <p>
+<div class="integracao-grid">
+<article class="integracao-card">
+<div class="numero">01</div>
+<h3>Família</h3>
+<p>
         A família traz a história, a rotina, as percepções
         do cotidiano, as prioridades e informações importantes
         sobre o desenvolvimento fora do ambiente clínico.
       </p>
-
-    </article>
-
-    <article class="integracao-card">
-
-      <div class="numero">02</div>
-
-      <h3>Escola</h3>
-
-      <p>
+</article>
+<article class="integracao-card">
+<div class="numero">02</div>
+<h3>Escola</h3>
+<p>
         A escola permite observar aprendizagem, participação,
         autonomia, interação, organização e resposta às
         demandas acadêmicas em um contexto coletivo.
       </p>
-
-    </article>
-
-    <article class="integracao-card">
-
-      <div class="numero">03</div>
-
-      <h3>Clínica</h3>
-
-      <p>
+</article>
+<article class="integracao-card">
+<div class="numero">03</div>
+<h3>Clínica</h3>
+<p>
         O acompanhamento clínico organiza objetivos,
         acompanha habilidades específicas e integra
         informações relevantes para o planejamento
         individualizado.
       </p>
-
-    </article>
-
-  </div>
-
+</article>
+</div>
 </section>
-
 <!-- CRIANÇA AO CENTRO -->
-
 <section class="centro">
-
-  <div>
-
-    <div class="subtitulo">
+<div>
+<div class="subtitulo">
       O ponto de encontro
     </div>
-
-    <h2 class="titulo">
+<h2 class="titulo">
       A criança permanece no centro do processo.
     </h2>
-
-    <p class="descricao">
+<p class="descricao">
       Integrar contextos não significa transformar família,
       escola e clínica em um único ambiente. Cada um possui
       funções, responsabilidades e possibilidades próprias.
     </p>
-
-    <br>
-
-    <p class="descricao">
+<br/>
+<p class="descricao">
       O objetivo é favorecer comunicação e coerência entre
       estratégias, respeitando as necessidades da criança
       ou adolescente e as particularidades de cada contexto.
     </p>
-
-  </div>
-
-  <div class="centro-box">
-
-    <h3>
+</div>
+<div class="centro-box">
+<h3>
       Uma mesma criança. Diferentes olhares.
     </h3>
-
-    <p>
+<p>
       Informações observadas em casa podem não aparecer
       da mesma maneira na escola ou na clínica. Essas
       diferenças também são importantes e ajudam a
       compreender como o ambiente influencia o desempenho,
       a participação e a autonomia.
     </p>
-
-  </div>
-
+</div>
 </section>
-
 <!-- ACOMPANHAMENTO -->
-
 <section class="acompanhamento">
-
-  <div class="subtitulo">
+<div class="subtitulo">
     Possibilidades de acompanhamento
   </div>
-
-  <h2 class="titulo">
+<h2 class="titulo">
     A integração pode acontecer de diferentes formas.
   </h2>
-
-  <p class="descricao">
+<p class="descricao">
     As estratégias são definidas conforme a necessidade
     do caso, os objetivos estabelecidos e as autorizações
     necessárias para o compartilhamento de informações.
   </p>
-
-  <div class="servicos-grid">
-
-    <article class="servico">
-      <h3>Orientação à família</h3>
-      <p>
+<div class="servicos-grid">
+<article class="servico">
+<h3>Orientação à família</h3>
+<p>
         Discussão de estratégias para rotina, autonomia,
         organização, aprendizagem, comunicação e manejo
         das demandas do cotidiano.
       </p>
-    </article>
-
-    <article class="servico">
-      <h3>Visitas escolares</h3>
-      <p>
+</article>
+<article class="servico">
+<h3>Visitas escolares</h3>
+<p>
         Quando pertinentes ao acompanhamento, permitem
         conhecer o contexto educacional e compreender
         demandas observadas no ambiente escolar.
       </p>
-    </article>
-
-    <article class="servico">
-      <h3>Reuniões com a escola</h3>
-      <p>
+</article>
+<article class="servico">
+<h3>Reuniões com a escola</h3>
+<p>
         Possibilitam troca de informações e discussão
         de estratégias relacionadas à participação,
         aprendizagem e desenvolvimento do estudante.
       </p>
-    </article>
-
-    <article class="servico">
-      <h3>Relatórios</h3>
-      <p>
+</article>
+<article class="servico">
+<h3>Relatórios</h3>
+<p>
         Organizam informações relevantes sobre objetivos,
         acompanhamento e evolução, respeitando a finalidade
         do documento e os limites profissionais aplicáveis.
       </p>
-    </article>
-
-    <article class="servico">
-      <h3>Discussão interdisciplinar</h3>
-      <p>
+</article>
+<article class="servico">
+<h3>Discussão interdisciplinar</h3>
+<p>
         Quando necessária e autorizada, favorece a
         comunicação entre profissionais envolvidos
         no acompanhamento.
       </p>
-    </article>
-
-    <article class="servico">
-      <h3>Estratégias para o cotidiano</h3>
-      <p>
+</article>
+<article class="servico">
+<h3>Estratégias para o cotidiano</h3>
+<p>
         Habilidades trabalhadas no acompanhamento podem
         ser apoiadas em situações reais da rotina,
         favorecendo sua utilização em outros contextos.
       </p>
-    </article>
-
-  </div>
-
+</article>
+</div>
 </section>
-
 <!-- PEI -->
-
-<section class="pei">
-
-  <div>
-
-    <div class="subtitulo">
+<section class="acompanhamento"><div class="subtitulo">Família e escola</div><h2 class="titulo">Orientação para quem acompanha o desenvolvimento.</h2><div class="servicos-grid"><article class="servico"><h3>Famílias</h3><p>Estratégias de comunicação, rotina, autonomia, organização dos estudos e manejo de demandas cotidianas, sem transformar a casa em consultório.</p></article><article class="servico"><h3>Equipes escolares</h3><p>Observação das barreiras à participação, sugestões de recursos acessíveis, diálogo com professores e coordenação, conforme necessidade e autorização.</p></article></div></section><section class="pei">
+<div>
+<div class="subtitulo">
       Contexto educacional
     </div>
-
-    <h2 class="titulo">
+<h2 class="titulo">
       PEI e estratégias individualizadas.
     </h2>
-
-    <p class="descricao">
+<p class="descricao">
       O Plano Educacional Individualizado pode organizar
       objetivos, estratégias, recursos, adaptações e formas
       de acompanhamento do estudante dentro do contexto
       educacional, conforme suas necessidades e as diretrizes
       aplicáveis à instituição de ensino.
     </p>
-
-    <br>
-
-    <p class="descricao">
+<br/>
+<p class="descricao">
       A participação dos profissionais externos pode
       contribuir com informações técnicas e sugestões,
       respeitando as atribuições da escola e dos profissionais
       responsáveis pelo processo educacional.
     </p>
-
-  </div>
-
-  <div class="pei-box">
-
-    <h3>
+</div>
+<div class="pei-box">
+<h3>
       Individualizar não significa facilitar indiscriminadamente.
     </h3>
-
-    <p>
+<p>
       O objetivo é identificar barreiras e organizar
       condições que favoreçam acesso, participação,
       aprendizagem e desenvolvimento.
     </p>
-
-    <p>
+<p>
       As estratégias devem considerar o perfil do estudante,
       os objetivos pedagógicos e o contexto em que serão
       utilizadas.
     </p>
-
-  </div>
-
+</div>
 </section>
-
 <!-- FLUXO -->
-
-<section class="fluxo">
-
-  <div class="subtitulo">
+<section class="acompanhamento"><div class="subtitulo">Acessibilidade e planejamento</div><h2 class="titulo">Inclusão na prática.</h2><div class="servicos-grid"><article class="servico"><h3>PEI: elementos essenciais</h3><p>Perfil funcional e acadêmico, potencialidades, barreiras, metas mensuráveis, estratégias, recursos, responsáveis, critérios de avaliação e revisão periódica. A elaboração e execução pedagógica competem à escola, com contribuição técnica da clínica e participação da família.</p></article><article class="servico"><h3>Adaptações de acesso e avaliação</h3><p>Podem envolver organização visual, instruções segmentadas, tempo adequado, recursos concretos, formas alternativas de resposta e acessibilidade comunicacional, conforme necessidade individual.</p></article><article class="servico"><h3>Adaptações curriculares</h3><p>A equipe escolar define objetivos e eventuais ajustes curriculares considerando o perfil do estudante e as diretrizes educacionais aplicáveis. A clínica pode oferecer subsídios técnicos.</p></article><article class="servico"><h3>Monitoramento</h3><p>Registrar avanços, dificuldades e resposta aos apoios permite revisar metas e estratégias, sem pressupor resultados iguais para todos.</p></article></div></section><section class="fluxo">
+<div class="subtitulo">
     Continuidade
   </div>
-
-  <h2 class="titulo">
+<h2 class="titulo">
     Da observação à estratégia.
   </h2>
-
-  <p class="descricao">
+<p class="descricao">
     A comunicação entre os diferentes contextos pode
     transformar informações isoladas em estratégias
     mais coerentes para o cotidiano.
   </p>
-
-  <div class="fluxo-grid">
-
-    <div class="etapa">
-      <div class="etapa-numero">1</div>
-      <h3>Observar</h3>
-      <p>
+<div class="fluxo-grid">
+<div class="etapa">
+<div class="etapa-numero">1</div>
+<h3>Observar</h3>
+<p>
         Identificar situações, habilidades, dificuldades
         e demandas nos diferentes ambientes.
       </p>
-    </div>
-
-    <div class="etapa">
-      <div class="etapa-numero">2</div>
-      <h3>Compartilhar</h3>
-      <p>
+</div>
+<div class="etapa">
+<div class="etapa-numero">2</div>
+<h3>Compartilhar</h3>
+<p>
         Reunir informações relevantes entre os envolvidos,
         respeitando autorizações e confidencialidade.
       </p>
-    </div>
-
-    <div class="etapa">
-      <div class="etapa-numero">3</div>
-      <h3>Planejar</h3>
-      <p>
+</div>
+<div class="etapa">
+<div class="etapa-numero">3</div>
+<h3>Planejar</h3>
+<p>
         Definir estratégias compatíveis com os objetivos
         e com as possibilidades de cada contexto.
       </p>
-    </div>
-
-    <div class="etapa">
-      <div class="etapa-numero">4</div>
-      <h3>Acompanhar</h3>
-      <p>
+</div>
+<div class="etapa">
+<div class="etapa-numero">4</div>
+<h3>Acompanhar</h3>
+<p>
         Observar a resposta às estratégias e realizar
         ajustes quando necessários.
       </p>
-    </div>
-
-  </div>
-
+</div>
+</div>
 </section>
-
 <!-- COMUNICAÇÃO -->
-
 <section class="comunicacao">
-
-  <div>
-
-    <div class="subtitulo">
+<div>
+<div class="subtitulo">
       Comunicação
     </div>
-
-    <h2 class="titulo">
+<h2 class="titulo">
       Informação precisa circular com responsabilidade.
     </h2>
-
-    <p class="descricao">
+<p class="descricao">
       A integração entre família, escola e profissionais
       envolve informações pessoais e, em alguns casos,
       dados relacionados à saúde e ao desenvolvimento.
     </p>
-
-    <br>
-
-    <p class="descricao">
+<br/>
+<p class="descricao">
       Por isso, o compartilhamento deve ocorrer de forma
       pertinente à finalidade do acompanhamento, preservando
       privacidade, confidencialidade e o melhor interesse
       da criança ou adolescente.
     </p>
-
-  </div>
-
-  <div class="comunicacao-box">
-
-    <h3>
+</div>
+<div class="comunicacao-box">
+<h3>
       Comunicação que aproxima.
     </h3>
-
-    <p>
+<p>
       O objetivo não é aumentar a quantidade de informações,
       mas tornar a comunicação mais organizada e útil para
       quem participa do desenvolvimento da criança ou
       adolescente.
     </p>
-
-  </div>
-
+</div>
 </section>
-
 <!-- CTA -->
-
-<section class="cta">
-
-  <div class="subtitulo">
+<section class="acompanhamento"><div class="subtitulo">Programas 2027</div><h2 class="titulo">Experiências que ampliam oportunidades.</h2><div class="servicos-grid"><article class="servico"><h3>Expedição de Férias</h3><p>Para crianças e adolescentes de 3 a 14 anos. Experiências práticas, arte, ciência e convivência.<br/><a class="btn" href="expedicao-de-ferias.html">Conhecer a Expedição</a></p></article><article class="servico"><h3>Contraturno Bilíngue Montessori</h3><p>Para 3 a 14 anos. Português e inglês na rotina montessoriana, com acompanhamento pedagógico incluso.<br/><a class="btn" href="contraturno.html">Conhecer o Contraturno</a></p></article><article class="servico"><h3>Conectar — Habilidades Sociais</h3><p>Para 5 a 16 anos. Comunicação, convivência e construção de vínculos.<br/><a class="btn" href="habilidades-sociais.html">Conhecer o Conectar</a></p></article><article class="servico"><h3>Formação e consultoria</h3><p>Orientação às instituições de ensino, formação de equipes e apoio às práticas inclusivas.<br/><a class="btn" href="formacao-consultoria.html">Conhecer a formação</a></p></article></div></section><section class="integracao"><div class="subtitulo">Evidências científicas</div><h2 class="titulo">O que mostram as pesquisas recentes.</h2><div class="servicos-grid"><article class="servico"><h3>Educational Psychology Review — 2024</h3><p>Ma et al. Meta-análise de 50 estudos (20.043 crianças): a confiança dos responsáveis em suas competências parentais apresentou associação positiva com sua participação na parceria família-escola. A associação não demonstra causalidade.<br/><a class="btn" href="https://doi.org/10.1007/s10648-024-09937-3" rel="noopener noreferrer" target="_blank">Consultar estudo original</a></p></article><article class="servico"><h3>British Educational Research Journal — 2025</h3><p>Meta-análise de 363 amostras regionais chinesas, com 399.375 estudantes: participação parental associada a desempenho acadêmico, geralmente com efeitos pequenos. O contexto cultural limita a generalização.<br/><a class="btn" href="https://doi.org/10.1002/berj.4194" rel="noopener noreferrer" target="_blank">Consultar estudo original</a></p></article><article class="servico"><h3>Psicothema — 2024</h3><p>Meta-análise de 28 estudos: o apoio à autonomia nas tarefas escolares apresentou associação positiva com desempenho; maior envolvimento parental, por si só, não garantiu melhores resultados.<br/><a class="btn" href="https://reunido.uniovi.es/index.php/PST/article/view/20875" rel="noopener noreferrer" target="_blank">Consultar estudo original</a></p></article></div></section><section class="faq"><div class="subtitulo">Perguntas frequentes</div><h2 class="titulo">Dúvidas das famílias e escolas.</h2><details><summary>A clínica pode elaborar o PEI da escola?</summary><p>A clínica oferece informações técnicas e sugestões. A escola é responsável pelo planejamento educacional e sua implementação.</p></details><details><summary>Como são organizadas as visitas escolares?</summary><p>Conforme necessidade, autorização da família e alinhamento com a instituição de ensino. Consulte a equipe sobre condições e disponibilidade.</p></details><details><summary>Os relatórios são compartilhados automaticamente?</summary><p>Não. O compartilhamento deve respeitar a finalidade, a autorização pertinente e a confidencialidade.</p></details><details><summary>É necessário ter diagnóstico para procurar orientação?</summary><p>Não. A orientação inicial pode partir das necessidades observadas pela família ou pela escola.</p></details></section><section class="cta">
+<div class="subtitulo">
     Família + Escola + Clínica
   </div>
-
-  <h2 class="titulo">
+<h2 class="titulo">
     Cuidar também é construir pontes.
   </h2>
-
-  <p class="descricao">
+<p class="descricao">
     Entre em contato para conhecer como o Espaço
     Montessoriano organiza a integração entre acompanhamento,
     família e contexto escolar.
   </p>
-
-  <a
-    class="btn"
-    href="https://wa.me/5561993236099?text=Olá%2C%20gostaria%20de%20receber%20informações%20sobre%20o%20trabalho%20de%20integração%20entre%20família%2C%20escola%20e%20clínica."
-    target="_blank"
-    rel="noopener noreferrer"
-  >
+<a class="btn" href="https://wa.me/5561993236099?text=Olá%2C%20gostaria%20de%20receber%20informações%20sobre%20o%20trabalho%20de%20integração%20entre%20família%2C%20escola%20e%20clínica." rel="noopener noreferrer" target="_blank">
     Falar com nossa equipe
   </a>
-
-  <a
-    class="btn btn-claro"
-    href="aplicativo.html"
-  >
+<a class="btn btn-claro" href="aplicativo.html">
     Conhecer o aplicativo
   </a>
-
 </section>
-
 </main>
-
 <!-- RODAPÉ -->
-
 <footer>
-
-  <div class="footer-grid">
-
-    <div>
-
-      <h3>ESPAÇO MONTESSORIANO</h3>
-
-      <p>
-        Neurodesenvolvimento, aprendizagem,
-        Montessori e tecnologia.
-      </p>
-
-      <p>
-        Brasília — Distrito Federal
-      </p>
-
-      <p>
-        <a
-          href="https://wa.me/5561993236099"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          (61) 99323-6099
+<div class="footer-grid">
+<div>
+<h3>Espaço Montessoriano Vanessa Oliveira</h3>
+<p>Desenvolvimento infantil integrado. Compreender para desenvolver.</p>
+<p>
+        SEPS 712/912, Bloco I, Sala 312<br/>Edifício Pasteur I — Asa Sul<br/>Brasília — DF
+      </p><p>Direção técnica: Vanessa Oliveira — CRFa 13925/5.</p>
+<p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=-15.8158961%2C-47.9174868" rel="noopener noreferrer" style="display:inline-block;margin-top:10px;padding:9px 18px;border:1px solid #42bca8;border-radius:30px;color:#fff;font-weight:bold" target="_blank">Como chegar</a></p>
+</div>
+<div>
+<h3>Contato</h3><p><a href="mailto:contato@espacomontessoriano.com" style="overflow-wrap:anywhere">contato@espacomontessoriano.com</a></p>
+<p>
+<a href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
+          WhatsApp: (61) 99323-6099
         </a>
-      </p>
-
-    </div>
-
-    <div>
-
-      <h3>Conheça</h3>
-
-      <p><a href="o-espaco.html">O Espaço</a></p>
-      <p><a href="especialidades.html">Especialidades</a></p>
-      <p><a href="avaliacoes.html">Avaliações</a></p>
-      <p><a href="tecnologia.html">Tecnologia</a></p>
-
-    </div>
-
-    <div>
-
-      <h3>Integração</h3>
-
-      <p>
-        <a href="familia-escola.html">
-          Família e Escola
+</p>
+<p>
+<a href="https://www.instagram.com/espaco.montessoriano/" rel="noopener noreferrer" target="_blank">
+          @espaco.montessoriano
         </a>
-      </p>
-
-      <p>
-        <a href="formacao-consultoria.html">
-          Formação e Consultoria
-        </a>
-      </p>
-
-      <p>
-        <a href="aplicativo.html">
-          Aplicativo
-        </a>
-      </p>
-
-      <p>
-        <a href="contato.html">
-          Contato
-        </a>
-      </p>
-
-    </div>
-
-    <div>
-
-      <h3>Institucional</h3>
-
-      <p>
-        <a href="privacidade.html">
-          Política de Privacidade
-        </a>
-      </p>
-
-      <p>
-        <a href="termos.html">
-          Termos de Uso
-        </a>
-      </p>
-
-      <p>
-        <a
-          href="https://www.instagram.com/espaco.montessoriano/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Instagram
-        </a>
-      </p>
-
-      <p>
-        <a
-          href="https://app.espacomontessoriano.com"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Acessar aplicativo
-        </a>
-      </p>
-
-    </div>
-
-  </div>
-
-  <div class="copyright">
-    © 2026 Espaço Montessoriano.
-    Todos os direitos reservados.
-  </div>
-
+</p>
+</div>
+<div>
+<h3>Navegação</h3>
+<p><a href="o-espaco.html">O Espaço</a></p><p><a href="index.html#identidade">Missão, visão e valores</a></p>
+<p><a href="especialidades.html">Especialidades</a></p>
+<p><a href="avaliacoes.html">Avaliações</a></p>
+<p><a href="familia-escola.html">Família e Escola</a></p>
+<p><a href="expedicao-de-ferias.html">Expedição de Férias</a></p><p><a href="contraturno.html">Contraturno Bilíngue Montessori</a></p><p><a href="habilidades-sociais.html">Conectar — Habilidades Sociais</a></p>
+<p><a href="tecnologia.html">Recursos complementares</a></p>
+<p><a href="formacao-consultoria.html">Formação e Consultoria</a></p>
+<p><a href="aplicativo.html">Aplicativo</a></p>
+<p><a href="contato.html">Contato</a></p>
+<p><a href="privacidade.html">Privacidade</a></p>
+<p><a href="termos.html">Termos de Uso</a></p>
+</div>
+</div>
+<div class="copyright">
+    © 2026 Espaço Montessoriano. Todos os direitos reservados.
+  <p>Imagens ilustrativas.</p></div>
 </footer>
-
 <!-- WHATSAPP FIXO -->
-
-<a
-  class="whatsapp"
-  href="https://wa.me/5561993236099"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Falar com o Espaço Montessoriano pelo WhatsApp"
->
+<a aria-label="Falar com o Espaço Montessoriano pelo WhatsApp" class="whatsapp" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
   WhatsApp
 </a>
-
-<script>
-  const abrirMenu = document.getElementById("abrirMenu");
-  const fecharMenu = document.getElementById("fecharMenu");
-  const menuMobile = document.getElementById("menuMobile");
-  const overlay = document.getElementById("overlay");
-  const linksMobile = document.querySelectorAll(".menu-mobile a");
-
-  function abrirNavegacao() {
-    menuMobile.classList.add("aberto");
-    overlay.classList.add("ativo");
-    document.body.classList.add("menu-aberto");
-
-    menuMobile.setAttribute("aria-hidden", "false");
-    abrirMenu.setAttribute("aria-expanded", "true");
-  }
-
-  function fecharNavegacao() {
-    menuMobile.classList.remove("aberto");
-    overlay.classList.remove("ativo");
-    document.body.classList.remove("menu-aberto");
-
-    menuMobile.setAttribute("aria-hidden", "true");
-    abrirMenu.setAttribute("aria-expanded", "false");
-  }
-
-  abrirMenu.addEventListener("click", abrirNavegacao);
-  fecharMenu.addEventListener("click", fecharNavegacao);
-  overlay.addEventListener("click", fecharNavegacao);
-
-  linksMobile.forEach(function(link) {
-    link.addEventListener("click", fecharNavegacao);
-  });
-
-  document.addEventListener("keydown", function(event) {
-    if (event.key === "Escape") {
-      fecharNavegacao();
-    }
-  });
-</script>
-
+<script>const toggle=document.querySelector('.menu-toggle'),menu=document.querySelector('#menu-principal');function closeMenu(){menu.querySelectorAll('details').forEach(d=>d.open=false);menu.classList.remove('aberto');toggle.setAttribute('aria-expanded','false')}toggle.addEventListener('click',()=>{const open=menu.classList.toggle('aberto');toggle.setAttribute('aria-expanded',String(open))});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));menu.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)menu.querySelectorAll('details').forEach(o=>{if(o!==d)o.open=false})}));document.addEventListener('click',e=>{if(!e.target.closest('nav'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});</script>
 </body>
 </html>
