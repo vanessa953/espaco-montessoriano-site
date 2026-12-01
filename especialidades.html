@@ -1,18 +1,12 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Especialidades | Espaço Montessoriano</title>
-
-  <meta
-    name="description"
-    content="Conheça as especialidades do Espaço Montessoriano em Brasília: Psicopedagogia, Fonoaudiologia, Psicologia, Psicomotricidade, intervenções baseadas em ABA, Acompanhamento Pedagógico, Musicoterapia e Nutrição."
-  >
-
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Especialidades | Espaço Montessoriano Vanessa Oliveira — Brasília</title>
+<meta content="Conheça as especialidades do Espaço Montessoriano em Brasília: Psicopedagogia, Fonoaudiologia, Psicologia, Psicomotricidade, intervenções baseadas em ABA, Acompanhamento Pedagógico, Musicoterapia e Nutrição." name="description"/>
+<style>
     :root {
       --verde-escuro: #075f59;
       --verde: #087b70;
@@ -702,803 +696,450 @@
         font-size: 14px;
       }
     }
-  </style>
-</head>
+  
+/* Cabeçalho definitivo: navegação agrupada e responsiva */
+nav{padding:10px 3%;flex-wrap:nowrap;gap:16px;min-height:96px}
+.logo{height:86px;max-width:260px;width:auto}
+.menu{flex:1;flex-wrap:nowrap;gap:clamp(8px,1vw,18px);min-width:0}
+.menu a,.menu summary{font-size:13px;color:var(--texto);white-space:nowrap}
+nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
+.menu-grupo{position:relative;flex-shrink:0}
+.menu-grupo summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:5px}
+.menu-grupo summary::-webkit-details-marker{display:none}
+.menu-grupo summary::after{content:'▾';color:var(--verde)}
+.menu-grupo[open] summary::after{content:'▴'}
+.submenu{position:absolute;top:calc(100% + 12px);left:0;min-width:245px;background:white;border:1px solid #dce9e4;border-radius:14px;padding:8px;box-shadow:0 12px 30px #173b3a22;z-index:1001}
+.submenu a{display:block;padding:10px 12px;border-radius:8px;white-space:normal}
+.submenu a:hover{background:var(--menta);color:var(--verde-escuro)}
+.menu a:focus-visible,.menu summary:focus-visible,.menu-toggle:focus-visible{outline:2px solid var(--verde);outline-offset:4px}
+@media(max-width:1450px){nav{flex-wrap:wrap;gap:12px}.menu-toggle{display:block;margin-left:auto}.menu{display:none;flex-basis:100%;order:5;max-height:65vh;overflow:auto}.menu.aberto{display:flex;flex-direction:column;align-items:stretch}.menu a,.menu summary{padding:10px 12px}.submenu{position:static;box-shadow:none;margin:4px 12px;min-width:0}.submenu a{padding-left:18px}}
+@media(max-width:600px){nav{min-height:76px;padding:8px 4%}.logo{height:62px;max-width:210px}nav>.btn{display:none}}
 
+
+
+.menu-toggle{width:auto;height:auto;border-radius:12px;padding:10px;background:white;color:var(--verde-escuro);font:inherit;cursor:pointer}.menu a[aria-current=page]{font-weight:bold;color:var(--verde)}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}.hero img,.direcao img{width:100%;display:block;border-radius:28px;object-fit:cover}.hero img{max-height:460px}.hero .btn{margin-top:24px}.direcao{display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1fr);gap:50px;align-items:center;background:var(--bege)}.direcao img{max-width:330px;margin:auto}.footer-grid{grid-template-columns:2fr 1fr 1fr;gap:35px}footer a{overflow-wrap:anywhere}.avaliacao-card .indicacao{background:var(--menta);padding:15px;border-radius:12px;margin-top:20px}@media(max-width:900px){.hero,.direcao{grid-template-columns:1fr}.hero img{max-height:350px}.footer-grid{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.especialidade .indicacao{background:var(--menta);padding:15px;border-radius:12px;margin-top:20px}.especialidade .btn{margin-top:12px;font-size:14px}.faixa-imagem{width:100%;max-height:350px;object-fit:cover;border-radius:24px;margin-top:25px}.grupo-titulo{margin-top:42px;color:var(--verde-escuro);font-size:24px}.especialidades-grid{margin-top:20px}.especialidade h2{font-size:28px}</style>
+<link href="https://www.espacomontessoriano.com/especialidades.html" rel="canonical"/></head>
 <body>
-
 <!-- CABEÇALHO -->
-
 <nav>
-
-  <a class="marca" href="index.html" aria-label="Espaço Montessoriano - Início">
-    <img
-      src="logo-espaco-montessoriano.jpg"
-      alt="Espaço Montessoriano"
-      class="logo"
-    >
+<a aria-label="Espaço Montessoriano - Início" class="marca" href="index.html">
+<img alt="Espaço Montessoriano" class="logo" src="logo-espaco-montessoriano.jpg"/>
+</a>
+<button aria-controls="menu-principal" aria-expanded="false" class="menu-toggle" type="button">☰ Menu</button><div class="menu" id="menu-principal">
+<a href="index.html">Início</a><a href="o-espaco.html">O Espaço</a>
+<details class="menu-grupo"><summary>Atendimentos</summary><div class="submenu"><a href="avaliacoes.html">Avaliação</a><a aria-current="page" href="especialidades.html">Acompanhamento integrado</a><a href="familia-escola.html">Escola e família</a><a href="index.html#especialidades">Especialidades</a></div></details>
+<details class="menu-grupo"><summary>Programas</summary><div class="submenu"><a href="index.html#contraturno">Contraturno Bilíngue Montessori</a><a href="index.html#ferias">Expedição de Férias</a></div></details>
+<a href="index.html#cursos">Cursos e Formações</a><a href="index.html#consultoria">Consultoria e Supervisão</a><a href="aplicativo.html">Portal da Família</a><a href="contato.html">Contato</a>
+</div>
+<a class="btn" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
+    Agende uma conversa
   </a>
-
-  <div class="menu">
-    <a href="index.html">Início</a>
-    <a href="o-espaco.html">O Espaço</a>
-    <a href="especialidades.html" class="ativo">Especialidades</a>
-    <a href="avaliacoes.html">Avaliações</a>
-    <a href="tecnologia.html">Tecnologia</a>
-    <a href="familia-escola.html">Família e Escola</a>
-    <a href="formacao-consultoria.html">Formação</a>
-    <a href="aplicativo.html">Aplicativo</a>
-    <a href="contato.html">Contato</a>
-  </div>
-
-  <div class="acoes-nav">
-
-    <a
-      class="btn"
-      href="https://wa.me/5561993236099"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Fale conosco
-    </a>
-
-    <button
-      class="menu-toggle"
-      id="abrirMenu"
-      type="button"
-      aria-label="Abrir menu"
-      aria-expanded="false"
-      aria-controls="menuMobile"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-  </div>
-
 </nav>
-
 <!-- MENU MOBILE -->
 
-<div class="overlay" id="overlay"></div>
-
-<div
-  class="menu-mobile"
-  id="menuMobile"
-  aria-hidden="true"
->
-
-  <div class="menu-mobile-topo">
-
-    <img
-      src="logo-espaco-montessoriano.jpg"
-      alt="Espaço Montessoriano"
-    >
-
-    <button
-      class="fechar-menu"
-      id="fecharMenu"
-      type="button"
-      aria-label="Fechar menu"
-    >
-      ×
-    </button>
-
-  </div>
-
-  <div class="menu-mobile-links">
-    <a href="index.html">Início</a>
-    <a href="o-espaco.html">O Espaço</a>
-    <a href="especialidades.html" class="ativo">Especialidades</a>
-    <a href="avaliacoes.html">Avaliações</a>
-    <a href="tecnologia.html">Neurodesenvolvimento e Tecnologia</a>
-    <a href="familia-escola.html">Família e Escola</a>
-    <a href="formacao-consultoria.html">Formação e Consultoria</a>
-    <a href="aplicativo.html">Aplicativo</a>
-    <a href="contato.html">Contato</a>
-    <a href="privacidade.html">Política de Privacidade</a>
-    <a href="termos.html">Termos de Uso</a>
-  </div>
-
-  <a
-    class="btn-mobile"
-    href="https://wa.me/5561993236099"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Falar pelo WhatsApp
-  </a>
-
-</div>
 
 <main>
-
 <!-- ABERTURA -->
-
 <section class="hero">
-
-  <div class="hero-conteudo">
-
-    <div class="tag">
+<div class="hero-conteudo">
+<div class="tag">
       Especialidades
     </div>
-
-    <h1>
+<h1>
       Diferentes conhecimentos.
-      <br>
-      <span>Um olhar integrado.</span>
-    </h1>
-
-    <p>
+      <br/>
+<span>Um olhar integrado.</span>
+</h1>
+<p>
       Cada criança e adolescente apresenta necessidades,
       potencialidades e formas próprias de aprender,
       comunicar-se, relacionar-se e participar do cotidiano.
       Por isso, o acompanhamento é definido de maneira
       individualizada.
     </p>
-
-  </div>
-
-</section>
-
+<a class="btn" href="#especialidades">Conheça nossas especialidades</a></div>
+<img alt="Imagem ilustrativa de acompanhamento infantil" fetchpriority="high" src="home-especialidades.png"/></section>
 <!-- INTRODUÇÃO -->
-
 <section class="introducao">
-
-  <div>
-
-    <div class="subtitulo">
+<div>
+<div class="subtitulo">
       Cuidado interdisciplinar
     </div>
-
-    <h2 class="titulo">
+<h2 class="titulo">
       A especialidade é importante.
       A integração também.
     </h2>
-
-    <p class="descricao">
+<p class="descricao">
       No Espaço Montessoriano, cada área possui seus
       objetivos e procedimentos específicos. Quando
       necessário, diferentes profissionais podem
       compartilhar informações e alinhar objetivos
       para favorecer um acompanhamento mais integrado.
     </p>
-
-    <br>
-
-    <p class="descricao">
+<br/>
+<p class="descricao">
       Isso não significa que toda criança precise
       de todas as especialidades. A composição do
       acompanhamento depende das necessidades
       identificadas em cada caso.
     </p>
-
-  </div>
-
-  <div class="intro-box">
-
-    <h3>
+</div>
+<div class="intro-box">
+<h3>
       Um plano para cada desenvolvimento.
     </h3>
-
-    <p>
+<p>
       A definição do acompanhamento considera
       história, demanda, avaliação, contexto familiar
       e escolar, necessidades atuais e objetivos
       prioritários.
     </p>
-
-  </div>
-
+</div>
 </section>
-
 <!-- ESPECIALIDADES -->
-
-<section class="especialidades">
-
-  <div class="subtitulo">
+<section class="especialidades" id="especialidades">
+<div class="subtitulo">
     Áreas de atuação
   </div>
-
-  <h2 class="titulo">
+<h2 class="titulo">
     Conheça nossas especialidades.
   </h2>
-
-  <p class="descricao">
+<p class="descricao">
     As áreas podem atuar individualmente ou,
     quando indicado, de forma articulada.
   </p>
 
-  <div class="especialidades-grid">
-
-    <article class="especialidade">
-
-      <div class="numero">01</div>
-
-      <h2>Psicopedagogia</h2>
-
-      <p>
-        A Psicopedagogia investiga e intervém
-        nos processos envolvidos na aprendizagem,
-        considerando aspectos acadêmicos, cognitivos,
-        emocionais e contextuais.
-      </p>
-
-      <h3>O trabalho pode envolver:</h3>
-
-      <ul>
-        <li>alfabetização;</li>
-        <li>leitura e compreensão;</li>
-        <li>escrita e ortografia;</li>
-        <li>raciocínio matemático;</li>
-        <li>estratégias de aprendizagem;</li>
-        <li>organização dos estudos;</li>
-        <li>funções executivas;</li>
-        <li>metacognição e autonomia acadêmica.</li>
-      </ul>
-
-    </article>
-
-    <article class="especialidade">
-
-      <div class="numero">02</div>
-
-      <h2>Fonoaudiologia</h2>
-
-      <p>
+<h3 class="grupo-titulo">Comunicação e aprendizagem</h3><div class="especialidades-grid"><article class="especialidade">
+<div class="numero">01</div>
+<h2>Fonoaudiologia</h2>
+<p>
         A Fonoaudiologia atua em aspectos relacionados
         à comunicação, linguagem, fala e habilidades
         envolvidas nos processos de leitura e escrita,
         conforme a necessidade identificada.
       </p>
-
-      <h3>O trabalho pode envolver:</h3>
-
-      <ul>
-        <li>linguagem oral;</li>
-        <li>compreensão e expressão;</li>
-        <li>fala e inteligibilidade;</li>
-        <li>consciência fonológica;</li>
-        <li>processamento de habilidades linguísticas;</li>
-        <li>leitura e escrita;</li>
-        <li>comunicação funcional;</li>
-        <li>estratégias para diferentes contextos.</li>
-      </ul>
-
-    </article>
-
-    <article class="especialidade">
-
-      <div class="numero">03</div>
-
-      <h2>Psicologia</h2>
-
-      <p>
-        O acompanhamento psicológico considera
-        aspectos emocionais, comportamentais,
-        relacionais e do desenvolvimento que
-        podem repercutir na vida cotidiana.
+<h3>O trabalho pode envolver:</h3>
+<ul>
+<li>linguagem oral;</li>
+<li>compreensão e expressão;</li>
+<li>fala e inteligibilidade;</li>
+<li>consciência fonológica;</li>
+<li>processamento de habilidades linguísticas;</li>
+<li>leitura e escrita;</li>
+<li>comunicação funcional;</li>
+<li>estratégias para diferentes contextos.</li>
+</ul>
+<p class="indicacao"><strong>Quando procurar:</strong> Dificuldades de fala, compreensão, expressão, comunicação ou linguagem escrita.</p><a class="btn" href="https://wa.me/5561993236099?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Fonoaudiologia%20no%20Espa%C3%A7o%20Montessoriano." rel="noopener noreferrer" target="_blank">Saiba mais</a></article><article class="especialidade">
+<div class="numero">02</div>
+<h2>Psicopedagogia</h2>
+<p>
+        A Psicopedagogia investiga e intervém
+        nos processos envolvidos na aprendizagem,
+        considerando aspectos acadêmicos, cognitivos,
+        emocionais e contextuais.
       </p>
-
-      <h3>O trabalho pode envolver:</h3>
-
-      <ul>
-        <li>regulação emocional;</li>
-        <li>repertórios comportamentais;</li>
-        <li>habilidades sociais;</li>
-        <li>autoconhecimento;</li>
-        <li>estratégias de enfrentamento;</li>
-        <li>relações familiares e sociais;</li>
-        <li>autonomia;</li>
-        <li>participação em diferentes contextos.</li>
-      </ul>
-
-    </article>
-
-    <article class="especialidade">
-
-      <div class="numero">04</div>
-
-      <h2>Psicomotricidade</h2>
-
-      <p>
-        A Psicomotricidade trabalha a relação entre
-        corpo, movimento, percepção, organização
-        espacial e temporal e participação nas
-        atividades do cotidiano.
-      </p>
-
-      <h3>O trabalho pode envolver:</h3>
-
-      <ul>
-        <li>coordenação motora global;</li>
-        <li>coordenação motora fina;</li>
-        <li>equilíbrio;</li>
-        <li>esquema corporal;</li>
-        <li>lateralidade;</li>
-        <li>organização espacial;</li>
-        <li>organização temporal;</li>
-        <li>planejamento e execução motora.</li>
-      </ul>
-
-    </article>
-
-    <article class="especialidade">
-
-      <div class="numero">05</div>
-
-      <h2>Intervenções baseadas em ABA</h2>
-
-      <p>
-        Estratégias fundamentadas nos princípios
-        da Análise do Comportamento Aplicada podem
-        ser utilizadas quando pertinentes aos
-        objetivos individualizados do acompanhamento.
-      </p>
-
-      <h3>O trabalho pode envolver:</h3>
-
-      <ul>
-        <li>aquisição de novas habilidades;</li>
-        <li>comunicação funcional;</li>
-        <li>habilidades sociais;</li>
-        <li>autonomia;</li>
-        <li>participação em rotinas;</li>
-        <li>análise funcional do comportamento;</li>
-        <li>generalização de habilidades;</li>
-        <li>orientação aos diferentes contextos.</li>
-      </ul>
-
-    </article>
-
-    <article class="especialidade">
-
-      <div class="numero">06</div>
-
-      <h2>Acompanhamento Pedagógico</h2>
-
-      <p>
+<h3>O trabalho pode envolver:</h3>
+<ul>
+<li>alfabetização;</li>
+<li>leitura e compreensão;</li>
+<li>escrita e ortografia;</li>
+<li>raciocínio matemático;</li>
+<li>estratégias de aprendizagem;</li>
+<li>organização dos estudos;</li>
+<li>funções executivas;</li>
+<li>metacognição e autonomia acadêmica.</li>
+</ul>
+<p class="indicacao"><strong>Quando procurar:</strong> Dificuldades persistentes de alfabetização, leitura, escrita, matemática ou organização da aprendizagem.</p><a class="btn" href="https://wa.me/5561993236099?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Psicopedagogia%20no%20Espa%C3%A7o%20Montessoriano." rel="noopener noreferrer" target="_blank">Saiba mais</a></article><article class="especialidade">
+<div class="numero">03</div>
+<h2>Acompanhamento Pedagógico</h2>
+<p>
         O acompanhamento pedagógico oferece apoio
         individualizado às demandas acadêmicas,
         articulando conteúdo escolar, estratégias
         de estudo e desenvolvimento da autonomia.
       </p>
-
-      <h3>O trabalho pode envolver:</h3>
-
-      <ul>
-        <li>conteúdos escolares;</li>
-        <li>organização da rotina de estudos;</li>
-        <li>planejamento de tarefas;</li>
-        <li>preparação para avaliações;</li>
-        <li>compreensão de enunciados;</li>
-        <li>estratégias de estudo;</li>
-        <li>recuperação de habilidades acadêmicas;</li>
-        <li>desenvolvimento da autonomia.</li>
-      </ul>
-
-    </article>
-
-    <article class="especialidade">
-
-      <div class="numero">07</div>
-
-      <h2>Musicoterapia</h2>
-
-      <p>
+<h3>O trabalho pode envolver:</h3>
+<ul>
+<li>conteúdos escolares;</li>
+<li>organização da rotina de estudos;</li>
+<li>planejamento de tarefas;</li>
+<li>preparação para avaliações;</li>
+<li>compreensão de enunciados;</li>
+<li>estratégias de estudo;</li>
+<li>recuperação de habilidades acadêmicas;</li>
+<li>desenvolvimento da autonomia.</li>
+</ul>
+<p class="indicacao"><strong>Quando procurar:</strong> Dificuldades com conteúdos escolares, rotina de estudos, tarefas ou preparação para avaliações.</p><a class="btn" href="https://wa.me/5561993236099?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Acompanhamento%20Pedag%C3%B3gico%20no%20Espa%C3%A7o%20Montessoriano." rel="noopener noreferrer" target="_blank">Saiba mais</a></article></div><h3 class="grupo-titulo">Desenvolvimento emocional e autonomia</h3><div class="especialidades-grid"><article class="especialidade">
+<div class="numero">04</div>
+<h2>Psicologia</h2>
+<p>
+        O acompanhamento psicológico considera
+        aspectos emocionais, comportamentais,
+        relacionais e do desenvolvimento que
+        podem repercutir na vida cotidiana.
+      </p>
+<h3>O trabalho pode envolver:</h3>
+<ul>
+<li>regulação emocional;</li>
+<li>repertórios comportamentais;</li>
+<li>habilidades sociais;</li>
+<li>autoconhecimento;</li>
+<li>estratégias de enfrentamento;</li>
+<li>relações familiares e sociais;</li>
+<li>autonomia;</li>
+<li>participação em diferentes contextos.</li>
+</ul>
+<p class="indicacao"><strong>Quando procurar:</strong> Dificuldades emocionais, ansiedade, relações sociais ou adaptação a mudanças.</p><a class="btn" href="https://wa.me/5561993236099?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Psicologia%20no%20Espa%C3%A7o%20Montessoriano." rel="noopener noreferrer" target="_blank">Saiba mais</a></article><article class="especialidade">
+<div class="numero">05</div>
+<h2>Intervenção ABA</h2>
+<p>
+        Estratégias fundamentadas nos princípios
+        da Análise do Comportamento Aplicada podem
+        ser utilizadas quando pertinentes aos
+        objetivos individualizados do acompanhamento.
+      </p>
+<h3>O trabalho pode envolver:</h3>
+<ul>
+<li>aquisição de novas habilidades;</li>
+<li>comunicação funcional;</li>
+<li>habilidades sociais;</li>
+<li>autonomia;</li>
+<li>participação em rotinas;</li>
+<li>análise funcional do comportamento;</li>
+<li>generalização de habilidades;</li>
+<li>orientação aos diferentes contextos.</li>
+</ul>
+<p class="indicacao"><strong>Quando procurar:</strong> Necessidades de apoio à comunicação, autonomia e participação nas rotinas, conforme avaliação individual.</p><a class="btn" href="https://wa.me/5561993236099?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Interven%C3%A7%C3%A3o%20ABA%20no%20Espa%C3%A7o%20Montessoriano." rel="noopener noreferrer" target="_blank">Saiba mais</a></article></div><h3 class="grupo-titulo">Corpo, expressão e alimentação</h3><div class="especialidades-grid"><article class="especialidade">
+<div class="numero">06</div>
+<h2>Psicomotricidade</h2>
+<p>
+        A Psicomotricidade trabalha a relação entre
+        corpo, movimento, percepção, organização
+        espacial e temporal e participação nas
+        atividades do cotidiano.
+      </p>
+<h3>O trabalho pode envolver:</h3>
+<ul>
+<li>coordenação motora global;</li>
+<li>coordenação motora fina;</li>
+<li>equilíbrio;</li>
+<li>esquema corporal;</li>
+<li>lateralidade;</li>
+<li>organização espacial;</li>
+<li>organização temporal;</li>
+<li>planejamento e execução motora.</li>
+</ul>
+<p class="indicacao"><strong>Quando procurar:</strong> Dificuldades de coordenação, equilíbrio, organização corporal ou planejamento motor.</p><a class="btn" href="https://wa.me/5561993236099?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Psicomotricidade%20no%20Espa%C3%A7o%20Montessoriano." rel="noopener noreferrer" target="_blank">Saiba mais</a></article><article class="especialidade">
+<div class="numero">07</div>
+<h2>Musicoterapia</h2>
+<p>
         A Musicoterapia utiliza profissionalmente
         a música e seus elementos dentro de um
         processo terapêutico orientado por objetivos
         individualizados.
       </p>
-
-      <h3>Conforme os objetivos, pode favorecer:</h3>
-
-      <ul>
-        <li>comunicação;</li>
-        <li>expressão;</li>
-        <li>interação;</li>
-        <li>participação;</li>
-        <li>atenção compartilhada;</li>
-        <li>organização da atividade;</li>
-        <li>experiências relacionais;</li>
-        <li>desenvolvimento de habilidades específicas.</li>
-      </ul>
-
-    </article>
-
-    <article class="especialidade">
-
-      <div class="numero">08</div>
-
-      <h2>Nutrição</h2>
-
-      <p>
+<h3>Conforme os objetivos, pode favorecer:</h3>
+<ul>
+<li>comunicação;</li>
+<li>expressão;</li>
+<li>interação;</li>
+<li>participação;</li>
+<li>atenção compartilhada;</li>
+<li>organização da atividade;</li>
+<li>experiências relacionais;</li>
+<li>desenvolvimento de habilidades específicas.</li>
+</ul>
+<p class="indicacao"><strong>Quando procurar:</strong> Necessidades de apoio à expressão, interação e participação, conforme objetivos terapêuticos.</p><a class="btn" href="https://wa.me/5561993236099?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Musicoterapia%20no%20Espa%C3%A7o%20Montessoriano." rel="noopener noreferrer" target="_blank">Saiba mais</a></article><article class="especialidade">
+<div class="numero">08</div>
+<h2>Nutrição</h2>
+<p>
         O acompanhamento nutricional considera
         alimentação, desenvolvimento, rotina e
         necessidades individuais da criança ou
         adolescente.
       </p>
-
-      <h3>O trabalho pode envolver:</h3>
-
-      <ul>
-        <li>avaliação da rotina alimentar;</li>
-        <li>orientação nutricional;</li>
-        <li>organização das refeições;</li>
-        <li>educação alimentar;</li>
-        <li>acompanhamento do desenvolvimento;</li>
-        <li>orientação familiar;</li>
-        <li>necessidades alimentares específicas;</li>
-        <li>articulação com outros profissionais quando necessária.</li>
-      </ul>
-
-    </article>
-
-  </div>
-
-</section>
-
+<h3>O trabalho pode envolver:</h3>
+<ul>
+<li>avaliação da rotina alimentar;</li>
+<li>orientação nutricional;</li>
+<li>organização das refeições;</li>
+<li>educação alimentar;</li>
+<li>acompanhamento do desenvolvimento;</li>
+<li>orientação familiar;</li>
+<li>necessidades alimentares específicas;</li>
+<li>articulação com outros profissionais quando necessária.</li>
+</ul>
+<p class="indicacao"><strong>Quando procurar:</strong> Seletividade alimentar, dificuldades na rotina das refeições ou necessidades nutricionais específicas.</p><a class="btn" href="https://wa.me/5561993236099?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Nutri%C3%A7%C3%A3o%20no%20Espa%C3%A7o%20Montessoriano." rel="noopener noreferrer" target="_blank">Saiba mais</a></article></div></section>
 <!-- TRABALHO INTERDISCIPLINAR -->
-
 <section class="interdisciplinar">
-
-  <div class="subtitulo">
+<div class="subtitulo">
     Trabalho interdisciplinar
   </div>
-
-  <h2 class="titulo">
-    Profissionais diferentes.
-    Objetivos que podem se conectar.
-  </h2>
-
-  <p class="descricao">
-    Quando uma criança é acompanhada por mais de uma
-    especialidade, o compartilhamento responsável de
-    informações pode contribuir para objetivos mais
-    coerentes entre os diferentes atendimentos.
-  </p>
-
-  <div class="fluxo">
-
-    <div class="fluxo-item">Observar</div>
-    <div class="seta">→</div>
-
-    <div class="fluxo-item">Avaliar</div>
-    <div class="seta">→</div>
-
-    <div class="fluxo-item">Planejar</div>
-    <div class="seta">→</div>
-
-    <div class="fluxo-item">Intervir</div>
-    <div class="seta">→</div>
-
-    <div class="fluxo-item">Monitorar</div>
-
-  </div>
-
+<h2 class="titulo">Um plano, uma equipe.</h2>
+<p class="descricao">Quando há acompanhamento por mais de uma especialidade, os profissionais alinham metas comuns em reunião clínica, respeitando suas atribuições e a confidencialidade das informações.</p>
+<div class="fluxo">
+<div class="fluxo-item">Observar</div>
+<div class="seta">→</div>
+<div class="fluxo-item">Avaliar</div>
+<div class="seta">→</div>
+<div class="fluxo-item">Planejar</div>
+<div class="seta">→</div>
+<div class="fluxo-item">Intervir</div>
+<div class="seta">→</div>
+<div class="fluxo-item">Monitorar</div>
+</div>
 </section>
-
 <!-- COMO DEFINIMOS -->
-
 <section class="definicao">
-
-  <div class="subtitulo">
+<div class="subtitulo">
     Como definimos o acompanhamento
   </div>
-
-  <h2 class="titulo">
+<h2 class="titulo">
     Nem toda criança precisa do mesmo caminho.
   </h2>
-
-  <p class="descricao">
+<p class="descricao">
     A indicação das áreas e dos objetivos depende
     da compreensão individual de cada caso.
   </p>
-
-  <div class="passos">
-
-    <div class="passo">
-      <div class="passo-numero">1</div>
-      <h3>Demanda inicial</h3>
-      <p>
+<div class="passos">
+<div class="passo">
+<div class="passo-numero">1</div>
+<h3>Demanda inicial</h3>
+<p>
         Compreendemos as principais preocupações
         e necessidades apresentadas.
       </p>
-    </div>
-
-    <div class="passo">
-      <div class="passo-numero">2</div>
-      <h3>História</h3>
-      <p>
+</div>
+<div class="passo">
+<div class="passo-numero">2</div>
+<h3>História</h3>
+<p>
         Consideramos desenvolvimento, aprendizagem,
         rotina, família e contexto escolar.
       </p>
-    </div>
-
-    <div class="passo">
-      <div class="passo-numero">3</div>
-      <h3>Avaliação</h3>
-      <p>
+</div>
+<div class="passo">
+<div class="passo-numero">3</div>
+<h3>Avaliação</h3>
+<p>
         Quando indicada, a avaliação contribui
         para compreender habilidades e dificuldades.
       </p>
-    </div>
-
-    <div class="passo">
-      <div class="passo-numero">4</div>
-      <h3>Plano individualizado</h3>
-      <p>
+</div>
+<div class="passo">
+<div class="passo-numero">4</div>
+<h3>Plano individualizado</h3>
+<p>
         Definimos prioridades, objetivos e
         estratégias de acompanhamento.
       </p>
-    </div>
-
-  </div>
-
+</div>
+</div>
 </section>
-
 <!-- PARA ALÉM DO DIAGNÓSTICO -->
-
 <section class="singularidade">
-
-  <div>
-
-    <div class="subtitulo">
+<div>
+<div class="subtitulo">
       A criança antes do diagnóstico
     </div>
-
-    <h2 class="titulo">
+<h2 class="titulo">
       Um diagnóstico não conta toda a história.
     </h2>
-
-    <p class="descricao">
+<p class="descricao">
       Crianças com o mesmo diagnóstico podem
       apresentar perfis, habilidades, necessidades
       e formas de participação muito diferentes.
     </p>
-
-    <br>
-
-    <p class="descricao">
+<br/>
+<p class="descricao">
       Por isso, nosso planejamento considera
       o funcionamento individual, o contexto,
       as demandas atuais e os objetivos relevantes
       para aquela criança e sua família.
     </p>
-
-  </div>
-
-  <div class="singularidade-box">
-
-    <h3>
+</div>
+<div class="singularidade-box">
+<h3>
       A pergunta não é apenas:
       “Qual é o diagnóstico?”
     </h3>
-
-    <p>
+<p>
       Também buscamos compreender o que a criança
       já consegue fazer, onde encontra dificuldades,
       quais recursos utiliza, o que precisa aprender
       e quais mudanças podem ampliar sua autonomia
       e participação.
     </p>
-
-  </div>
-
-</section>
-
+</div>
+</section><section class="introducao"><div><div class="subtitulo">Infância e adolescência</div><h2 class="titulo">Apoio em cada etapa do desenvolvimento.</h2><p class="descricao">Na infância, valorizamos a comunicação, a brincadeira, a aprendizagem e a autonomia. Na adolescência, consideramos também a organização dos estudos, as relações sociais, a participação nas decisões e os desafios próprios dessa fase.</p><img alt="Imagem ilustrativa de acompanhamento de adolescente" class="faixa-imagem" loading="lazy" src="home-adolescente.png"/></div><div class="intro-box"><h3>Família e escola no mesmo caminho.</h3><p>Com autorização da família, compartilhamos orientações pertinentes com a escola e alinhamos estratégias para o cotidiano. O acompanhamento inclui revisão de metas e orientação familiar conforme o plano individual.</p><br/><a href="familia-escola.html" style="color:white;text-decoration:underline">Conheça a integração com família e escola</a></div></section>
 <!-- CTA -->
-
-<section class="cta">
-
-  <div class="subtitulo">
+<section class="direcao"><img alt="Vanessa Oliveira, diretora técnica" loading="lazy" src="vanessa-oliveira.jpg"/><div><div class="subtitulo">Direção técnica</div><h2 class="titulo">Vanessa Oliveira</h2><p class="descricao"><strong>Fonoaudióloga — CRFa 13925/5</strong></p><p class="descricao">Fonoaudióloga, psicopedagoga e pedagoga, com mais de 25 anos de atuação entre clínica e escola. Cada modalidade de avaliação é conduzida pelos profissionais habilitados em sua respectiva área.</p><br/><a class="btn" href="o-espaco.html">Conheça o Espaço</a></div></section><section class="cta">
+<div class="subtitulo">
     Por onde começar?
   </div>
-
-  <h2 class="titulo">
+<h2 class="titulo">
     Não sabe qual especialidade procurar?
   </h2>
-
-  <p class="descricao">
+<p class="descricao">
     A família não precisa chegar com essa resposta.
     O primeiro contato pode ajudar a compreender
     a demanda e orientar os próximos passos.
   </p>
-
-  <a
-    class="btn"
-    href="https://wa.me/5561993236099?text=Olá%2C%20gostaria%20de%20receber%20orientações%20sobre%20as%20especialidades%20do%20Espaço%20Montessoriano."
-    target="_blank"
-    rel="noopener noreferrer"
-  >
+<a class="btn" href="https://wa.me/5561993236099?text=Olá%2C%20gostaria%20de%20receber%20orientações%20sobre%20as%20especialidades%20do%20Espaço%20Montessoriano." rel="noopener noreferrer" target="_blank">
     Falar com nossa equipe
   </a>
-
-  <a
-    class="btn btn-claro"
-    href="index.html"
-  >
+<a class="btn btn-claro" href="index.html">
     Voltar à página inicial
   </a>
-
 </section>
-
 </main>
-
 <!-- RODAPÉ -->
-
 <footer>
-
-  <div class="footer-grid">
-
-    <div>
-
-      <h3>ESPAÇO MONTESSORIANO</h3>
-
-      <p>
-        Neurodesenvolvimento, aprendizagem,
-        Montessori e tecnologia.
-      </p>
-
-      <p>
-        Brasília — Distrito Federal
-      </p>
-
-      <p>
-        <a
-          href="https://wa.me/5561993236099"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          (61) 99323-6099
+<div class="footer-grid">
+<div>
+<h3>Espaço Montessoriano Vanessa Oliveira</h3>
+<p>Desenvolvimento infantil integrado. Compreender para desenvolver.</p>
+<p>
+        SEPS 712/912, Bloco I, Sala 312<br/>Edifício Pasteur I — Asa Sul<br/>Brasília — DF
+      </p><p>Direção técnica: Vanessa Oliveira — CRFa 13925/5.</p>
+<p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=-15.8158961%2C-47.9174868" rel="noopener noreferrer" style="display:inline-block;margin-top:10px;padding:9px 18px;border:1px solid #42bca8;border-radius:30px;color:#fff;font-weight:bold" target="_blank">Como chegar</a></p>
+</div>
+<div>
+<h3>Contato</h3><p><a href="mailto:contato@espacomontessoriano.com" style="overflow-wrap:anywhere">contato@espacomontessoriano.com</a></p>
+<p>
+<a href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
+          WhatsApp: (61) 99323-6099
         </a>
-      </p>
-
-    </div>
-
-    <div>
-
-      <h3>Conheça</h3>
-
-      <p><a href="o-espaco.html">O Espaço</a></p>
-      <p><a href="especialidades.html">Especialidades</a></p>
-      <p><a href="avaliacoes.html">Avaliações</a></p>
-      <p><a href="tecnologia.html">Tecnologia</a></p>
-
-    </div>
-
-    <div>
-
-      <h3>Integração</h3>
-
-      <p>
-        <a href="familia-escola.html">
-          Família e Escola
+</p>
+<p>
+<a href="https://www.instagram.com/espaco.montessoriano/" rel="noopener noreferrer" target="_blank">
+          @espaco.montessoriano
         </a>
-      </p>
-
-      <p>
-        <a href="formacao-consultoria.html">
-          Formação e Consultoria
-        </a>
-      </p>
-
-      <p>
-        <a href="aplicativo.html">
-          Aplicativo
-        </a>
-      </p>
-
-      <p>
-        <a href="contato.html">
-          Contato
-        </a>
-      </p>
-
-    </div>
-
-    <div>
-
-      <h3>Institucional</h3>
-
-      <p>
-        <a href="privacidade.html">
-          Política de Privacidade
-        </a>
-      </p>
-
-      <p>
-        <a href="termos.html">
-          Termos de Uso
-        </a>
-      </p>
-
-      <p>
-        <a
-          href="https://www.instagram.com/espaco.montessoriano/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Instagram
-        </a>
-      </p>
-
-      <p>
-        <a
-          href="https://app.espacomontessoriano.com"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Acessar aplicativo
-        </a>
-      </p>
-
-    </div>
-
-  </div>
-
-  <div class="copyright">
-    © 2026 Espaço Montessoriano.
-    Todos os direitos reservados.
-  </div>
-
+</p>
+</div>
+<div>
+<h3>Navegação</h3>
+<p><a href="o-espaco.html">O Espaço</a></p><p><a href="index.html#identidade">Missão, visão e valores</a></p>
+<p><a href="especialidades.html">Especialidades</a></p>
+<p><a href="avaliacoes.html">Avaliações</a></p>
+<p><a href="familia-escola.html">Família e Escola</a></p>
+<p><a href="index.html#recursos">Recursos complementares</a></p>
+<p><a href="formacao-consultoria.html">Formação e Consultoria</a></p>
+<p><a href="aplicativo.html">Aplicativo</a></p>
+<p><a href="contato.html">Contato</a></p>
+<p><a href="privacidade.html">Privacidade</a></p>
+<p><a href="termos.html">Termos de Uso</a></p>
+</div>
+</div>
+<div class="copyright">
+    © 2026 Espaço Montessoriano. Todos os direitos reservados.
+  <p>Imagens ilustrativas.</p></div>
 </footer>
-
 <!-- WHATSAPP FIXO -->
-
-<a
-  class="whatsapp"
-  href="https://wa.me/5561993236099"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Falar com o Espaço Montessoriano pelo WhatsApp"
->
+<a aria-label="Falar com o Espaço Montessoriano pelo WhatsApp" class="whatsapp" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
   WhatsApp
 </a>
-
-<script>
-
-  const abrirMenu = document.getElementById("abrirMenu");
-  const fecharMenu = document.getElementById("fecharMenu");
-  const menuMobile = document.getElementById("menuMobile");
-  const overlay = document.getElementById("overlay");
-  const linksMobile = document.querySelectorAll(".menu-mobile a");
-
-  function abrirNavegacao() {
-    menuMobile.classList.add("aberto");
-    overlay.classList.add("ativo");
-    document.body.classList.add("menu-aberto");
-
-    menuMobile.setAttribute("aria-hidden", "false");
-    abrirMenu.setAttribute("aria-expanded", "true");
-  }
-
-  function fecharNavegacao() {
-    menuMobile.classList.remove("aberto");
-    overlay.classList.remove("ativo");
-    document.body.classList.remove("menu-aberto");
-
-    menuMobile.setAttribute("aria-hidden", "true");
-    abrirMenu.setAttribute("aria-expanded", "false");
-  }
-
-  abrirMenu.addEventListener("click", abrirNavegacao);
-  fecharMenu.addEventListener("click", fecharNavegacao);
-  overlay.addEventListener("click", fecharNavegacao);
-
-  linksMobile.forEach(function(link) {
-    link.addEventListener("click", fecharNavegacao);
-  });
-
-  document.addEventListener("keydown", function(event) {
-    if (event.key === "Escape") {
-      fecharNavegacao();
-    }
-  });
-
-</script>
-
+<script>const toggle=document.querySelector('.menu-toggle'),menu=document.querySelector('#menu-principal');function closeMenu(){menu.querySelectorAll('details').forEach(d=>d.open=false);menu.classList.remove('aberto');toggle.setAttribute('aria-expanded','false')}toggle.addEventListener('click',()=>{const open=menu.classList.toggle('aberto');toggle.setAttribute('aria-expanded',String(open))});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));menu.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)menu.querySelectorAll('details').forEach(o=>{if(o!==d)o.open=false})}));document.addEventListener('click',e=>{if(!e.target.closest('nav'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});</script>
 </body>
 </html>
