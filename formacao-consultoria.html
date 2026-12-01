@@ -1,18 +1,12 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Formação e Consultoria | Espaço Montessoriano</title>
-
-  <meta
-    name="description"
-    content="Formação Montessori, formação para escolas, consultoria educacional, PEI e inclusão, supervisão e mentoria profissional no Espaço Montessoriano, em Brasília."
-  >
-
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Consultoria e Supervisão | Espaço Montessoriano</title>
+<meta content="Consultoria Montessori, educacional, inclusão escolar, supervisão e mentoria profissional em Brasília. Conheça as propostas do Espaço Montessoriano." name="description"/>
+<style>
     :root {
       --verde-escuro: #075f59;
       --verde: #087b70;
@@ -700,748 +694,105 @@
         font-size: 14px;
       }
     }
-  </style>
-</head>
+  /* Cabeçalho definitivo: navegação agrupada e responsiva */
+nav{padding:10px 3%;flex-wrap:nowrap;gap:16px;min-height:96px}
+.logo{height:86px;max-width:260px;width:auto}
+.menu{flex:1;flex-wrap:nowrap;gap:clamp(8px,1vw,18px);min-width:0}
+.menu a,.menu summary{font-size:13px;color:var(--texto);white-space:nowrap}
+nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
+.menu-grupo{position:relative;flex-shrink:0}
+.menu-grupo summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:5px}
+.menu-grupo summary::-webkit-details-marker{display:none}
+.menu-grupo summary::after{content:'▾';color:var(--verde)}
+.menu-grupo[open] summary::after{content:'▴'}
+.submenu{position:absolute;top:calc(100% + 12px);left:0;min-width:245px;background:white;border:1px solid #dce9e4;border-radius:14px;padding:8px;box-shadow:0 12px 30px #173b3a22;z-index:1001}
+.submenu a{display:block;padding:10px 12px;border-radius:8px;white-space:normal}
+.submenu a:hover{background:var(--menta);color:var(--verde-escuro)}
+.menu a:focus-visible,.menu summary:focus-visible,.menu-toggle:focus-visible{outline:2px solid var(--verde);outline-offset:4px}
+@media(max-width:1450px){nav{flex-wrap:wrap;gap:12px}.menu-toggle{display:block;margin-left:auto}.menu{display:none;flex-basis:100%;order:5;max-height:65vh;overflow:auto}.menu.aberto{display:flex;flex-direction:column;align-items:stretch}.menu a,.menu summary{padding:10px 12px}.submenu{position:static;box-shadow:none;margin:4px 12px;min-width:0}.submenu a{padding-left:18px}}
+@media(max-width:600px){nav{min-height:76px;padding:8px 4%}.logo{height:62px;max-width:210px}nav>.btn{display:none}}
 
+
+
+.hero{gap:40px}.hero-conteudo{flex:1;min-width:0}.hero-foto{width:40%;border-radius:28px;object-fit:cover;max-height:420px}.formadora-foto{width:100%;max-width:280px;border-radius:24px;display:block;margin:auto}.footer-grid{grid-template-columns:1.4fr 1fr 1fr}.area-card h3{color:var(--verde-escuro);font-size:23px;margin-bottom:12px}.area-card a,.referencia a{color:var(--verde-escuro);text-decoration:underline}.faq details{background:white;padding:20px;margin:12px 0;border-radius:16px}.faq summary{cursor:pointer;font-weight:bold}.faq p{margin-top:12px;color:var(--cinza)}@media(max-width:900px){.hero{flex-direction:column;align-items:flex-start}.hero-foto{width:100%}.footer-grid{grid-template-columns:1fr}}
+</style>
+<link href="https://www.espacomontessoriano.com/formacao-consultoria.html" rel="canonical"/></head>
 <body>
-
 <nav>
-
-  <a
-    class="marca"
-    href="index.html"
-    aria-label="Espaço Montessoriano - Início"
-  >
-    <img
-      src="logo-espaco-montessoriano.jpg"
-      alt="Espaço Montessoriano"
-      class="logo"
-    >
-  </a>
-
-  <div class="menu">
-    <a href="index.html">Início</a>
-    <a href="o-espaco.html">O Espaço</a>
-    <a href="especialidades.html">Especialidades</a>
-    <a href="avaliacoes.html">Avaliações</a>
-    <a href="tecnologia.html">Tecnologia</a>
-    <a href="familia-escola.html">Família e Escola</a>
-    <a href="formacao-consultoria.html" class="ativo">Formação</a>
-    <a href="aplicativo.html">Aplicativo</a>
-    <a href="contato.html">Contato</a>
-  </div>
-
-  <div class="acoes-nav">
-
-    <a
-      class="btn"
-      href="https://wa.me/5561993236099"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Fale conosco
-    </a>
-
-    <button
-      class="menu-toggle"
-      id="abrirMenu"
-      type="button"
-      aria-label="Abrir menu"
-      aria-expanded="false"
-      aria-controls="menuMobile"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-  </div>
-
-</nav>
-
-<div class="overlay" id="overlay"></div>
-
-<div
-  class="menu-mobile"
-  id="menuMobile"
-  aria-hidden="true"
->
-
-  <div class="menu-mobile-topo">
-
-    <img
-      src="logo-espaco-montessoriano.jpg"
-      alt="Espaço Montessoriano"
-    >
-
-    <button
-      class="fechar-menu"
-      id="fecharMenu"
-      type="button"
-      aria-label="Fechar menu"
-    >
-      ×
-    </button>
-
-  </div>
-
-  <div class="menu-mobile-links">
-    <a href="index.html">Início</a>
-    <a href="o-espaco.html">O Espaço</a>
-    <a href="especialidades.html">Especialidades</a>
-    <a href="avaliacoes.html">Avaliações</a>
-    <a href="tecnologia.html">Neurodesenvolvimento e Tecnologia</a>
-    <a href="familia-escola.html">Família e Escola</a>
-    <a href="formacao-consultoria.html" class="ativo">Formação e Consultoria</a>
-    <a href="aplicativo.html">Aplicativo</a>
-    <a href="contato.html">Contato</a>
-    <a href="privacidade.html">Política de Privacidade</a>
-    <a href="termos.html">Termos de Uso</a>
-  </div>
-
-  <a
-    class="btn-mobile"
-    href="https://wa.me/5561993236099"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Falar pelo WhatsApp
-  </a>
-
+<a aria-label="Espaço Montessoriano - Início" class="marca" href="index.html">
+<img alt="Espaço Montessoriano" class="logo" src="logo-espaco-montessoriano.jpg"/>
+</a>
+<button aria-controls="menu-principal" aria-expanded="false" class="menu-toggle" type="button">☰ Menu</button><div class="menu" id="menu-principal">
+<a href="index.html">Início</a><a href="o-espaco.html">O Espaço</a>
+<details class="menu-grupo"><summary>Atendimentos</summary><div class="submenu"><a href="avaliacoes.html">Avaliação</a><a href="especialidades.html">Acompanhamento integrado</a><a href="familia-escola.html">Escola e família</a><a href="index.html#especialidades">Especialidades</a></div></details>
+<details class="menu-grupo"><summary>Programas</summary><div class="submenu"><a href="expedicao-de-ferias.html">Expedição de Férias</a><a href="contraturno.html">Contraturno Bilíngue Montessori</a><a href="habilidades-sociais.html">Conectar — Habilidades Sociais</a></div></details>
+<a href="cursos-formacoes.html">Cursos e Formações</a><a aria-current="page" href="formacao-consultoria.html">Consultoria e Supervisão</a><a href="aplicativo.html">Portal da Família</a><a href="contato.html">Contato</a>
 </div>
-
-<main>
-
-<section class="hero">
-
-  <div class="hero-conteudo">
-
-    <div class="tag">
-      Formação e Consultoria
-    </div>
-
-    <h1>
-      Conhecimento que se
-      <span>transforma em prática.</span>
-    </h1>
-
-    <p>
-      Formação, consultoria, supervisão e mentoria
-      voltadas a profissionais e instituições que buscam
-      aprofundar práticas educacionais e de desenvolvimento
-      com intencionalidade, individualização e aplicação
-      no cotidiano.
-    </p>
-
-  </div>
-
-</section>
-
-<section class="introducao">
-
-  <div>
-
-    <div class="subtitulo">
-      Da teoria à prática
-    </div>
-
-    <h2 class="titulo">
-      Formação precisa produzir transformação no cotidiano.
-    </h2>
-
-    <p class="descricao">
-      Conhecer conceitos é importante. Compreender como
-      observá-los, planejá-los e aplicá-los em situações
-      reais é o que aproxima a formação da prática.
-    </p>
-
-    <br>
-
-    <p class="descricao">
-      As propostas do Espaço Montessoriano podem ser
-      organizadas de acordo com o público, a necessidade
-      da instituição ou do profissional e os objetivos
-      definidos para cada formação ou consultoria.
-    </p>
-
-  </div>
-
-  <div class="intro-box">
-
-    <h3>
-      Formação conectada à realidade.
-    </h3>
-
-    <p>
-      O trabalho parte das demandas apresentadas para
-      organizar conteúdos, estratégias e discussões que
-      possam dialogar com os desafios encontrados por
-      profissionais, equipes e instituições.
-    </p>
-
-  </div>
-
-</section>
-
-<section class="areas">
-
-  <div class="subtitulo">
-    Áreas de atuação
-  </div>
-
-  <h2 class="titulo">
-    Formação, consultoria e acompanhamento profissional.
-  </h2>
-
-  <p class="descricao">
-    As propostas podem ser desenvolvidas de forma
-    individualizada ou direcionadas a equipes e instituições.
-  </p>
-
-  <div class="areas-grid">
-
-    <article class="area-card">
-
-      <div class="numero">01</div>
-
-      <h2>Formação Montessori</h2>
-
-      <p>
-        Formação voltada à compreensão dos princípios
-        Montessori e à sua aplicação coerente no contexto
-        educacional.
-      </p>
-
-      <ul>
-        <li>princípios da abordagem Montessori;</li>
-        <li>ambiente preparado;</li>
-        <li>papel do adulto;</li>
-        <li>observação da criança;</li>
-        <li>autonomia e independência;</li>
-        <li>organização de materiais e propostas;</li>
-        <li>aplicações no cotidiano escolar.</li>
-      </ul>
-
-    </article>
-
-    <article class="area-card">
-
-      <div class="numero">02</div>
-
-      <h2>Formação para Escolas</h2>
-
-      <p>
-        Encontros formativos construídos a partir das
-        necessidades da equipe e da realidade da instituição.
-      </p>
-
-      <ul>
-        <li>aprendizagem e desenvolvimento;</li>
-        <li>inclusão escolar;</li>
-        <li>funções executivas;</li>
-        <li>alfabetização e dificuldades de aprendizagem;</li>
-        <li>organização de estratégias pedagógicas;</li>
-        <li>adaptações e participação do estudante;</li>
-        <li>integração entre escola, família e profissionais.</li>
-      </ul>
-
-    </article>
-
-    <article class="area-card">
-
-      <div class="numero">03</div>
-
-      <h2>Consultoria Educacional</h2>
-
-      <p>
-        Acompanhamento direcionado à análise de demandas
+<a class="btn" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
+    Agende uma conversa
+  </a>
+</nav>
+<main><section class="hero"><div class="hero-conteudo"><div class="tag">Consultoria e Supervisão</div><h1>Conhecimento que <span>orienta a prática.</span></h1><p>Assessoria a instituições e profissionais para construir práticas educacionais e clínicas mais organizadas, individualizadas e coerentes com seus objetivos.</p><a class="btn" href="#areas" style="margin-top:24px">Conheça as áreas de atuação</a></div><img alt="Imagem ilustrativa de formação profissional" class="hero-foto" src="home-formacao.png"/></section>
+<section class="introducao"><div><div class="subtitulo">Da análise à ação</div><h2 class="titulo">Cada instituição tem sua realidade.</h2><p class="descricao">Partimos das necessidades apresentadas para organizar estratégias, discutir prioridades e apoiar a aplicação de conhecimentos no cotidiano.</p></div><div class="intro-box"><h3>Orientação com propósito.</h3><p>Consultoria, supervisão e mentoria têm objetivos distintos. A proposta é definida em conjunto, respeitando as competências de cada profissional.</p></div></section>
+<section class="areas" id="areas"><div class="subtitulo">Áreas de atuação</div><h2 class="titulo">Apoio especializado para profissionais e instituições</h2><p class="descricao">Conheça as possibilidades de acompanhamento. Escopo, disponibilidade e condições são definidos após análise da demanda.</p><div class="areas-grid"><article class="area-card"><div class="numero">01</div><h3>Consultoria Montessori</h3><p>Assessoria para instituições interessadas em implantar ou aprimorar a abordagem Montessori, respeitando seu contexto e projeto pedagógico.</p><ul><li>princípios da abordagem Montessori;</li><li>ambiente preparado;</li><li>papel do adulto;</li><li>observação da criança;</li><li>autonomia e independência;</li><li>organização de materiais e propostas;</li><li>aplicações no cotidiano escolar.</li></ul><p style="margin-top:18px"><a href="https://wa.me/5561993236099?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Consultoria%20Montessori." rel="noopener noreferrer" target="_blank">Consultar proposta</a></p></article><article class="area-card"><div class="numero">02</div><h3>Consultoria educacional</h3><p>Acompanhamento direcionado à análise de demandas
         institucionais e ao desenvolvimento de estratégias
-        aplicáveis ao contexto escolar.
-      </p>
-
-      <ul>
-        <li>análise de práticas e rotinas;</li>
-        <li>organização de ambientes;</li>
-        <li>planejamento de estratégias;</li>
-        <li>discussão de casos educacionais;</li>
-        <li>orientação de equipes;</li>
-        <li>acompanhamento da implementação.</li>
-      </ul>
-
-    </article>
-
-    <article class="area-card">
-
-      <div class="numero">04</div>
-
-      <h2>PEI e Inclusão</h2>
-
-      <p>
-        Formação e consultoria para apoiar equipes na
-        organização de práticas individualizadas e na
-        compreensão do Plano Educacional Individualizado.
-      </p>
-
-      <ul>
-        <li>identificação de necessidades educacionais;</li>
-        <li>definição de objetivos;</li>
-        <li>estratégias e recursos de acesso;</li>
-        <li>adaptações pertinentes;</li>
-        <li>acompanhamento de objetivos;</li>
-        <li>articulação entre os envolvidos.</li>
-      </ul>
-
-    </article>
-
-    <article class="area-card">
-
-      <div class="numero">05</div>
-
-      <h2>Supervisão Profissional</h2>
-
-      <p>
-        Espaço estruturado para análise de práticas,
+        aplicáveis ao contexto escolar.</p><ul><li>análise de práticas e rotinas;</li><li>organização de ambientes;</li><li>planejamento de estratégias;</li><li>discussão de casos educacionais;</li><li>orientação de equipes;</li><li>acompanhamento da implementação.</li></ul><p style="margin-top:18px"><a href="https://wa.me/5561993236099?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Consultoria%20educacional." rel="noopener noreferrer" target="_blank">Consultar proposta</a></p></article><article class="area-card"><div class="numero">03</div><h3>PEI e inclusão escolar</h3><p>Orientação técnica para apoiar a escola na elaboração e revisão do PEI, sem substituir suas atribuições educacionais.</p><ul><li>identificação de necessidades educacionais;</li><li>definição de objetivos;</li><li>estratégias e recursos de acesso;</li><li>adaptações pertinentes;</li><li>acompanhamento de objetivos;</li><li>articulação entre os envolvidos.</li></ul><p style="margin-top:18px"><a href="https://wa.me/5561993236099?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20PEI%20e%20inclus%C3%A3o%20escolar." rel="noopener noreferrer" target="_blank">Consultar proposta</a></p></article><article class="area-card"><div class="numero">04</div><h3>Consultoria para clínicas</h3><p>Proposta sob consulta para organização de serviços, comunicação interdisciplinar e fluxos de acompanhamento.</p><ul><li>organização de processos</li><li>definição de responsabilidades</li><li>comunicação entre equipes</li></ul><p style="margin-top:18px"><a href="https://wa.me/5561993236099?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Consultoria%20para%20cl%C3%ADnicas." rel="noopener noreferrer" target="_blank">Consultar proposta</a></p></article><article class="area-card"><div class="numero">05</div><h3>Supervisão psicopedagógica</h3><p>Discussão de demandas de aprendizagem, objetivos e estratégias de intervenção psicopedagógica.</p><ul><li>análise de casos com dados protegidos</li><li>planejamento e monitoramento</li><li>reflexão sobre a prática</li></ul><p style="margin-top:18px"><a href="https://wa.me/5561993236099?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Supervis%C3%A3o%20psicopedag%C3%B3gica." rel="noopener noreferrer" target="_blank">Consultar proposta</a></p></article><article class="area-card"><div class="numero">06</div><h3>Supervisão profissional</h3><p>Espaço estruturado para análise de práticas,
         planejamento e discussão de situações profissionais
-        dentro da área de atuação pertinente.
-      </p>
-
-      <ul>
-        <li>discussão de casos;</li>
-        <li>organização de objetivos;</li>
-        <li>análise de estratégias;</li>
-        <li>planejamento de intervenções;</li>
-        <li>reflexão sobre a prática profissional.</li>
-      </ul>
-
-    </article>
-
-    <article class="area-card">
-
-      <div class="numero">06</div>
-
-      <h2>Mentoria</h2>
-
-      <p>
-        Acompanhamento voltado ao desenvolvimento
+        dentro da área de atuação pertinente.</p><ul><li>discussão de casos;</li><li>organização de objetivos;</li><li>análise de estratégias;</li><li>planejamento de intervenções;</li><li>reflexão sobre a prática profissional.</li></ul><p style="margin-top:18px"><a href="https://wa.me/5561993236099?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Supervis%C3%A3o%20profissional." rel="noopener noreferrer" target="_blank">Consultar proposta</a></p></article><article class="area-card"><div class="numero">07</div><h3>Mentoria profissional</h3><p>Acompanhamento voltado ao desenvolvimento
         profissional, à organização da prática e à
         construção de projetos relacionados à área
-        de atuação do participante.
-      </p>
-
-      <ul>
-        <li>organização profissional;</li>
-        <li>planejamento de projetos;</li>
-        <li>estruturação de serviços;</li>
-        <li>desenvolvimento de materiais;</li>
-        <li>análise e aprimoramento de processos.</li>
-      </ul>
-
-    </article>
-
-  </div>
-
-</section>
-
-<section class="montessori">
-
-  <div>
-
-    <div class="subtitulo">
-      Montessori
-    </div>
-
-    <h2 class="titulo">
-      Mais do que materiais:
-      uma forma de compreender o desenvolvimento.
-    </h2>
-
-    <p class="descricao">
-      A formação Montessori envolve a compreensão do
-      ambiente, da observação, da autonomia, do papel
-      do adulto e da relação entre desenvolvimento,
-      experiência e aprendizagem.
-    </p>
-
-    <br>
-
-    <p class="descricao">
-      A proposta é favorecer uma aplicação coerente
-      dos princípios Montessori, evitando reduzir a
-      abordagem ao uso isolado de materiais.
-    </p>
-
-  </div>
-
-  <div class="montessori-box">
-
-    <h3>
-      Observar antes de intervir.
-    </h3>
-
-    <p>
-      A observação intencional ajuda o adulto a compreender
-      necessidades, interesses, níveis de autonomia e
-      possibilidades de participação.
-    </p>
-
-    <p>
-      A partir dessa compreensão, o ambiente e as propostas
-      podem ser organizados com maior intencionalidade.
-    </p>
-
-  </div>
-
-</section>
-
-<section class="publico">
-
-  <div class="subtitulo">
-    Para quem
-  </div>
-
-  <h2 class="titulo">
-    Diferentes profissionais. Objetivos em comum.
-  </h2>
-
-  <p class="descricao">
-    Os formatos podem ser adequados ao perfil e às
-    necessidades do público participante.
-  </p>
-
-  <div class="publico-grid">
-
-    <article class="publico-card">
-      <h3>Professores</h3>
-      <p>
-        Formação e estratégias relacionadas ao desenvolvimento,
-        aprendizagem e prática em sala de aula.
-      </p>
-    </article>
-
-    <article class="publico-card">
-      <h3>Equipes escolares</h3>
-      <p>
-        Trabalho com professores, coordenação, orientação,
-        gestão e demais profissionais envolvidos.
-      </p>
-    </article>
-
-    <article class="publico-card">
-      <h3>Profissionais</h3>
-      <p>
-        Supervisão, formação e mentoria relacionadas às
-        respectivas práticas e campos de atuação.
-      </p>
-    </article>
-
-    <article class="publico-card">
-      <h3>Instituições</h3>
-      <p>
-        Consultorias e formações construídas a partir
-        de demandas institucionais específicas.
-      </p>
-    </article>
-
-  </div>
-
-</section>
-
-<section class="processo">
-
-  <div class="subtitulo">
-    Como organizamos
-  </div>
-
-  <h2 class="titulo">
-    Cada formação começa pela necessidade.
-  </h2>
-
-  <p class="descricao">
-    O conteúdo e o formato são definidos a partir dos
-    objetivos e do contexto em que a proposta será realizada.
-  </p>
-
-  <div class="processo-grid">
-
-    <div class="etapa">
-      <div class="etapa-numero">1</div>
-      <h3>Escuta</h3>
-      <p>
-        Compreensão das necessidades, desafios e objetivos
-        apresentados pelo profissional ou instituição.
-      </p>
-    </div>
-
-    <div class="etapa">
-      <div class="etapa-numero">2</div>
-      <h3>Planejamento</h3>
-      <p>
-        Organização dos temas, objetivos, estratégias
-        e formato mais adequado à proposta.
-      </p>
-    </div>
-
-    <div class="etapa">
-      <div class="etapa-numero">3</div>
-      <h3>Desenvolvimento</h3>
-      <p>
-        Realização da formação, consultoria, supervisão
-        ou mentoria conforme o planejamento definido.
-      </p>
-    </div>
-
-    <div class="etapa">
-      <div class="etapa-numero">4</div>
-      <h3>Aplicação</h3>
-      <p>
-        Discussão de possibilidades para transformar
-        o conteúdo trabalhado em ações no cotidiano.
-      </p>
-    </div>
-
-  </div>
-
-</section>
-
-<section class="formatos">
-
-  <div>
-
-    <div class="subtitulo">
-      Formatos
-    </div>
-
-    <h2 class="titulo">
-      Propostas construídas conforme cada demanda.
-    </h2>
-
-    <p class="descricao">
-      O formato, a duração, os conteúdos e a organização
-      dos encontros podem variar conforme o objetivo,
-      o público e o projeto desenvolvido.
-    </p>
-
-  </div>
-
-  <div class="formatos-box">
-
-    <h3>
-      Possibilidades
-    </h3>
-
-    <p>• Formações para equipes.</p>
-    <p>• Encontros temáticos.</p>
-    <p>• Consultoria educacional.</p>
-    <p>• Supervisão profissional.</p>
-    <p>• Mentoria individual ou em grupo.</p>
-    <p>• Projetos formativos personalizados para instituições.</p>
-
-  </div>
-
-</section>
-
-<section class="cta">
-
-  <div class="subtitulo">
-    Formação e Consultoria
-  </div>
-
-  <h2 class="titulo">
-    Vamos construir uma proposta para sua necessidade?
-  </h2>
-
-  <p class="descricao">
-    Entre em contato para apresentar sua demanda,
-    seu público e os objetivos da formação, consultoria,
-    supervisão ou mentoria.
-  </p>
-
-  <a
-    class="btn"
-    href="https://wa.me/5561993236099?text=Olá%2C%20gostaria%20de%20receber%20informações%20sobre%20formação%2C%20consultoria%2C%20supervisão%20ou%20mentoria%20do%20Espaço%20Montessoriano."
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Solicitar informações
-  </a>
-
-  <a
-    class="btn btn-claro"
-    href="contato.html"
-  >
-    Ver formas de contato
-  </a>
-
-</section>
-
-</main>
-
+        de atuação do participante.</p><ul><li>organização profissional;</li><li>planejamento de projetos;</li><li>estruturação de serviços;</li><li>desenvolvimento de materiais;</li><li>análise e aprimoramento de processos.</li></ul><p style="margin-top:18px"><a href="https://wa.me/5561993236099?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Mentoria%20profissional." rel="noopener noreferrer" target="_blank">Consultar proposta</a></p></article></div></section>
+<section class="montessori"><div><div class="subtitulo">Montessori na prática</div><h2 class="titulo">Mais do que organizar materiais.</h2><p class="descricao">A implantação envolve ambiente preparado, observação, papel do adulto, autonomia e coerência entre práticas e projeto pedagógico.</p></div><div class="montessori-box"><h3>Da observação à implementação</h3><p>O acompanhamento pode incluir análise do ambiente, orientação de equipes e revisão das estratégias acordadas.</p></div></section>
+<section class="publico"><h2 class="titulo">Para quem</h2><div class="publico-grid"><article class="publico-card"><h3>Escolas</h3><p>Gestores, coordenadores e professores.</p></article><article class="publico-card"><h3>Clínicas</h3><p>Equipes e responsáveis pela organização dos serviços.</p></article><article class="publico-card"><h3>Profissionais</h3><p>Educadores, psicopedagogos e profissionais da saúde, conforme suas atribuições.</p></article><article class="publico-card"><h3>Instituições</h3><p>Projetos educacionais e de desenvolvimento infantil.</p></article></div></section>
+<section class="processo"><h2 class="titulo">Como funciona</h2><div class="processo-grid"><div class="etapa"><div class="etapa-numero">1</div><h3>Escuta</h3><p>Compreender necessidades e contexto.</p></div><div class="etapa"><div class="etapa-numero">2</div><h3>Proposta</h3><p>Definir objetivos, escopo e condições.</p></div><div class="etapa"><div class="etapa-numero">3</div><h3>Acompanhamento</h3><p>Desenvolver as ações acordadas.</p></div><div class="etapa"><div class="etapa-numero">4</div><h3>Revisão</h3><p>Analisar avanços e ajustar estratégias.</p></div></div></section>
+<section class="formatos"><div><h2 class="titulo">Entregas definidas em conjunto</h2><p class="descricao">A proposta pode contemplar reuniões, observações, orientações escritas, planos de ação e acompanhamento da implementação, conforme contratação.</p></div><div class="formatos-box"><h3>Ética e confidencialidade</h3><p>Discussões de casos devem preservar dados pessoais e sigilo. A supervisão não transfere a responsabilidade técnica do profissional nem substitui habilitação exigida para sua atuação.</p></div></section><section class="introducao"><img alt="Vanessa Oliveira" class="formadora-foto" loading="lazy" src="vanessa-oliveira.jpg"><div><div class="subtitulo">Direção técnica</div><h2 class="titulo">Vanessa Oliveira</h2><p class="descricao">Fonoaudióloga, psicopedagoga e pedagoga, com mais de 25 anos de experiência entre clínica e escola. Diretora técnica do Espaço Montessoriano — CRFa 13925/5.</p></div></img></section><section class="areas referencia"><div class="subtitulo">Fundamentação científica</div><h2 class="titulo">Montessori e evidências</h2><article class="area-card"><h3>Campbell Systematic Reviews · 2023</h3><p>Randolph et al. Montessori education’s impact on academic and nonacademic outcomes: A systematic review.</p><p>A revisão de 32 estudos encontrou efeitos médios modestos favoráveis à educação Montessori em resultados acadêmicos e não acadêmicos. A certeza varia entre os desfechos; os estudos pesquisados foram publicados até 2020. Os resultados não avaliam os cursos desta instituição.</p><a href="https://doi.org/10.1002/cl2.1330" rel="noopener noreferrer" target="_blank">Consultar publicação original</a></article><p class="descricao">Esta revisão aborda resultados educacionais Montessori, não a eficácia dos serviços de consultoria ou supervisão do Espaço Montessoriano.</p></section>
+<section class="faq"><h2 class="titulo">Perguntas frequentes</h2><details><summary>A consultoria pode ser personalizada?</summary><p>Sim. O escopo será definido após análise da demanda.</p></details><details><summary>A clínica elabora o PEI no lugar da escola?</summary><p>Não. A assessoria oferece contribuições técnicas; a escola permanece responsável pelo planejamento educacional.</p></details><details><summary>Qual o valor e a duração?</summary><p>Consulte a equipe para receber uma proposta adequada ao serviço solicitado.</p></details><details><summary>Qual a diferença entre curso e supervisão?</summary><p>O curso desenvolve conhecimentos e competências; a supervisão discute práticas e demandas profissionais específicas.</p></details></section>
+<section class="cta"><h2 class="titulo">Vamos construir uma proposta para sua necessidade?</h2><p class="descricao">Apresente sua demanda e converse com nossa equipe.</p><a class="btn" href="https://wa.me/5561993236099?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20consultoria%2C%20supervis%C3%A3o%20ou%20mentoria." rel="noopener noreferrer" target="_blank">Falar com a equipe</a> <a class="btn btn-claro" href="cursos-formacoes.html">Conhecer cursos e formações</a></section></main>
 <footer>
-
-  <div class="footer-grid">
-
-    <div>
-
-      <h3>ESPAÇO MONTESSORIANO</h3>
-
-      <p>
-        Neurodesenvolvimento, aprendizagem,
-        Montessori e tecnologia.
-      </p>
-
-      <p>
-        Brasília — Distrito Federal
-      </p>
-
-      <p>
-        <a
-          href="https://wa.me/5561993236099"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          (61) 99323-6099
+<div class="footer-grid">
+<div>
+<h3>Espaço Montessoriano Vanessa Oliveira</h3>
+<p>Desenvolvimento infantil integrado. Compreender para desenvolver.</p>
+<p>
+        SEPS 712/912, Bloco I, Sala 312<br/>Edifício Pasteur I — Asa Sul<br/>Brasília — DF
+      </p><p>Direção técnica: Vanessa Oliveira — CRFa 13925/5.</p>
+<p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=-15.8158961%2C-47.9174868" rel="noopener noreferrer" style="display:inline-block;margin-top:10px;padding:9px 18px;border:1px solid #42bca8;border-radius:30px;color:#fff;font-weight:bold" target="_blank">Como chegar</a></p>
+</div>
+<div>
+<h3>Contato</h3><p><a href="mailto:contato@espacomontessoriano.com" style="overflow-wrap:anywhere">contato@espacomontessoriano.com</a></p>
+<p>
+<a href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
+          WhatsApp: (61) 99323-6099
         </a>
-      </p>
-
-    </div>
-
-    <div>
-
-      <h3>Conheça</h3>
-
-      <p><a href="o-espaco.html">O Espaço</a></p>
-      <p><a href="especialidades.html">Especialidades</a></p>
-      <p><a href="avaliacoes.html">Avaliações</a></p>
-      <p><a href="tecnologia.html">Tecnologia</a></p>
-
-    </div>
-
-    <div>
-
-      <h3>Integração</h3>
-
-      <p>
-        <a href="familia-escola.html">
-          Família e Escola
+</p>
+<p>
+<a href="https://www.instagram.com/espaco.montessoriano/" rel="noopener noreferrer" target="_blank">
+          @espaco.montessoriano
         </a>
-      </p>
-
-      <p>
-        <a href="formacao-consultoria.html">
-          Formação e Consultoria
-        </a>
-      </p>
-
-      <p>
-        <a href="aplicativo.html">
-          Aplicativo
-        </a>
-      </p>
-
-      <p>
-        <a href="contato.html">
-          Contato
-        </a>
-      </p>
-
-    </div>
-
-    <div>
-
-      <h3>Institucional</h3>
-
-      <p>
-        <a href="privacidade.html">
-          Política de Privacidade
-        </a>
-      </p>
-
-      <p>
-        <a href="termos.html">
-          Termos de Uso
-        </a>
-      </p>
-
-      <p>
-        <a
-          href="https://www.instagram.com/espaco.montessoriano/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Instagram
-        </a>
-      </p>
-
-      <p>
-        <a
-          href="https://app.espacomontessoriano.com"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Acessar aplicativo
-        </a>
-      </p>
-
-    </div>
-
-  </div>
-
-  <div class="copyright">
-    © 2026 Espaço Montessoriano.
-    Todos os direitos reservados.
-  </div>
-
+</p>
+</div>
+<div>
+<h3>Navegação</h3>
+<p><a href="o-espaco.html">O Espaço</a></p><p><a href="index.html#identidade">Missão, visão e valores</a></p>
+<p><a href="especialidades.html">Especialidades</a></p>
+<p><a href="avaliacoes.html">Avaliações</a></p>
+<p><a href="familia-escola.html">Família e Escola</a></p>
+<p><a href="expedicao-de-ferias.html">Expedição de Férias</a></p><p><a href="contraturno.html">Contraturno Bilíngue Montessori</a></p><p><a href="habilidades-sociais.html">Conectar — Habilidades Sociais</a></p>
+<p><a href="tecnologia.html">Recursos complementares</a></p>
+<p><a href="cursos-formacoes.html">Cursos e Formações</a></p><p><a href="formacao-consultoria.html">Consultoria e Supervisão</a></p>
+<p><a href="aplicativo.html">Aplicativo</a></p>
+<p><a href="contato.html">Contato</a></p>
+<p><a href="privacidade.html">Privacidade</a></p>
+<p><a href="termos.html">Termos de Uso</a></p>
+</div>
+</div>
+<div class="copyright">
+    © 2026 Espaço Montessoriano. Todos os direitos reservados.
+  <p>Imagens ilustrativas.</p></div>
 </footer>
-
-<a
-  class="whatsapp"
-  href="https://wa.me/5561993236099"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Falar com o Espaço Montessoriano pelo WhatsApp"
->
+<a aria-label="Falar com o Espaço Montessoriano pelo WhatsApp" class="whatsapp" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
   WhatsApp
 </a>
-
-<script>
-  const abrirMenu = document.getElementById("abrirMenu");
-  const fecharMenu = document.getElementById("fecharMenu");
-  const menuMobile = document.getElementById("menuMobile");
-  const overlay = document.getElementById("overlay");
-  const linksMobile = document.querySelectorAll(".menu-mobile a");
-
-  function abrirNavegacao() {
-    menuMobile.classList.add("aberto");
-    overlay.classList.add("ativo");
-    document.body.classList.add("menu-aberto");
-
-    menuMobile.setAttribute("aria-hidden", "false");
-    abrirMenu.setAttribute("aria-expanded", "true");
-  }
-
-  function fecharNavegacao() {
-    menuMobile.classList.remove("aberto");
-    overlay.classList.remove("ativo");
-    document.body.classList.remove("menu-aberto");
-
-    menuMobile.setAttribute("aria-hidden", "true");
-    abrirMenu.setAttribute("aria-expanded", "false");
-  }
-
-  abrirMenu.addEventListener("click", abrirNavegacao);
-  fecharMenu.addEventListener("click", fecharNavegacao);
-  overlay.addEventListener("click", fecharNavegacao);
-
-  linksMobile.forEach(function(link) {
-    link.addEventListener("click", fecharNavegacao);
-  });
-
-  document.addEventListener("keydown", function(event) {
-    if (event.key === "Escape") {
-      fecharNavegacao();
-    }
-  });
-</script>
-
+<script>const toggle=document.querySelector('.menu-toggle'),menu=document.querySelector('#menu-principal');function closeMenu(){menu.querySelectorAll('details').forEach(d=>d.open=false);menu.classList.remove('aberto');toggle.setAttribute('aria-expanded','false')}toggle.addEventListener('click',()=>{const open=menu.classList.toggle('aberto');toggle.setAttribute('aria-expanded',String(open))});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));menu.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)menu.querySelectorAll('details').forEach(o=>{if(o!==d)o.open=false})}));document.addEventListener('click',e=>{if(!e.target.closest('nav'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});</script>
 </body>
 </html>
