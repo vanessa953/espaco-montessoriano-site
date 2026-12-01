@@ -1,18 +1,12 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Espaço Montessoriano | Neurodesenvolvimento e Aprendizagem</title>
-
-  <meta
-    name="description"
-    content="Espaço Montessoriano em Brasília. Neurodesenvolvimento, aprendizagem e desenvolvimento integral conectando ciência, educação, família e escola."
-  >
-
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Espaço Montessoriano | Desenvolvimento infantil integrado em Brasília</title>
+<meta content="Espaço Montessoriano na Asa Sul, Brasília: avaliação, acompanhamento integrado, Montessori, escola e família, contraturno bilíngue e cursos e formações." name="description"/>
+<style>
 
     :root {
       --verde-escuro:#075f59;
@@ -943,921 +937,556 @@
 
     }
 
-  </style>
-</head>
-
+  
+.menu-toggle{display:none;background:white;border:1px solid var(--verde-escuro);border-radius:12px;padding:10px;color:var(--verde-escuro);font:inherit;cursor:pointer}
+nav{flex-wrap:wrap;gap:12px}.menu{flex:1;flex-wrap:wrap;gap:8px 15px}.menu a{font-size:13px}.novos-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:30px}.portas,.direcao,.cursos{background:white}.programas,.compromissos{background:var(--menta)}.programas .descricao,.direcao .descricao{margin:16px 0 24px}.ferias{margin-top:35px;padding:25px;border-top:1px solid #bdd9d2}.ferias p{margin:12px 0}.sobre .btn,.integracao .btn{background:white;color:var(--verde-escuro)}.cursos .lista-suave span{background:var(--menta)}
+@media(max-width:1100px){.menu-toggle{display:block;margin-left:auto}.menu{display:none;flex-basis:100%;order:5;max-height:65vh;overflow:auto}.menu.aberto{display:flex;flex-direction:column;align-items:stretch}.menu a{padding:9px 12px}.sobre{grid-template-columns:1fr}.novos-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.novos-grid{grid-template-columns:1fr}.logo{max-width:155px}nav>.btn{display:none}.hero h1{font-size:clamp(36px,10vw,43px)}.app-box{padding:25px 10px}.hero-botoes{gap:8px}.hero-botoes .btn-claro{margin:0}.etapa{min-width:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+<link href="https://www.espacomontessoriano.com/" rel="canonical"/></head>
 <body>
-
 <!-- CABEÇALHO -->
-
 <nav>
-
-  <a class="marca" href="index.html" aria-label="Espaço Montessoriano - Início">
-    <img
-      src="logo-espaco-montessoriano.jpg"
-      alt="Espaço Montessoriano"
-      class="logo"
-    >
-  </a>
-
-  <div class="menu">
-    <a href="index.html">Início</a>
-    <a href="o-espaco.html">O Espaço</a>
-    <a href="especialidades.html">Especialidades</a>
-    <a href="avaliacoes.html">Avaliações</a>
-    <a href="familia-escola.html">Família e Escola</a>
-    <a href="tecnologia.html">Tecnologia</a>
-    <a href="formacao-consultoria.html">Formação</a>
-    <a href="aplicativo.html">Aplicativo</a>
-    <a href="contato.html">Contato</a>
-  </div>
-
-  <a
-    class="btn"
-    href="https://wa.me/5561993236099"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
+<a aria-label="Espaço Montessoriano - Início" class="marca" href="index.html">
+<img alt="Espaço Montessoriano" class="logo" src="logo-espaco-montessoriano.jpg"/>
+</a>
+<button aria-controls="menu-principal" aria-expanded="false" class="menu-toggle" type="button">☰ Menu</button><div class="menu" id="menu-principal"><a href="index.html">Início</a><a href="o-espaco.html">O Espaço</a><a href="avaliacoes.html">Avaliação</a><a href="especialidades.html">Acompanhamento integrado</a><a href="familia-escola.html">Escola e família</a><a href="#contraturno">Contraturno</a><a href="#ferias">Expedição de Férias</a><a href="#cursos">Cursos e Formações</a><a href="#consultoria">Consultoria e Supervisão</a><a href="aplicativo.html">Portal da Família</a><a href="contato.html">Contato</a></div>
+<a class="btn" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
     Agende uma conversa
   </a>
-
 </nav>
-
 <main>
-
 <!-- HERO -->
-
 <section class="hero" id="inicio">
-
-  <div class="hero-texto">
-
-    <div class="tag">
-      Desenvolvimento com sentido
-    </div>
-
-    <h1>
-      Cada criança é única.
-      <br>
-      <span>O cuidado também precisa ser.</span>
-    </h1>
-
-    <p>
-      Neurodesenvolvimento, aprendizagem e desenvolvimento
-      integral conectando ciência, educação, família e escola.
-    </p>
-
-    <div class="hero-botoes">
-
-      <a
-        class="btn"
-        href="https://wa.me/5561993236099"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Agende uma conversa
-      </a>
-
-      <a class="btn btn-claro" href="o-espaco.html">
+<div class="hero-texto">
+<div class="tag">Desenvolvimento infantil integrado · Asa Sul, Brasília</div>
+<h1>Compreender <br/><span>para desenvolver.</span></h1>
+<p>Educação e saúde no mesmo plano: avaliamos, cuidamos e acompanhamos o desenvolvimento da criança junto com a família e a escola.</p>
+<div class="hero-botoes">
+<a class="btn" href="https://wa.me/5561993236099?text=Ol%C3%A1%21%20Gostaria%20de%20orienta%C3%A7%C3%A3o%20sobre%20o%20atendimento%20no%20Espa%C3%A7o%20Montessoriano." rel="noopener noreferrer" target="_blank">Encontre o atendimento ideal</a>
+<a class="btn btn-claro" href="o-espaco.html">
         Conheça o Espaço
       </a>
-
-    </div>
-
-  </div>
-
-  <div class="hero-visual">
-
-    <div class="hero-foto">
-
-      <img
-        src="home-montessori.png"
-        alt="Criança em ambiente de aprendizagem inspirado nos princípios Montessori"
-        fetchpriority="high"
-      >
-
-      <div class="hero-selo">
+</div>
+</div>
+<div class="hero-visual">
+<div class="hero-foto">
+<img alt="Criança em ambiente de aprendizagem inspirado nos princípios Montessori" fetchpriority="high" src="home-montessori.png"/>
+<div class="hero-selo">
         Aprender, desenvolver-se e conquistar autonomia.
       </div>
-
-    </div>
-
-  </div>
-
+</div>
+</div>
 </section>
-
 <!-- DIFERENCIAIS -->
-
 <div class="diferenciais">
-
-  <div class="diferencial">
-    <div class="icone">♡</div>
+<div class="diferencial">
+<div class="icone">♡</div>
     Atendimento individualizado
   </div>
-
-  <div class="diferencial">
-    <div class="icone">◎</div>
+<div class="diferencial">
+<div class="icone">◎</div>
     Olhar interdisciplinar
   </div>
-
-  <div class="diferencial">
-    <div class="icone">❧</div>
+<div class="diferencial">
+<div class="icone">❧</div>
     Princípios Montessori
   </div>
-
-  <div class="diferencial">
-    <div class="icone">⌂</div>
+<div class="diferencial">
+<div class="icone">⌂</div>
     Família, escola e clínica
   </div>
-
-  <div class="diferencial">
-    <div class="icone">◫</div>
+<div class="diferencial">
+<div class="icone">◫</div>
     Tecnologia a serviço do cuidado
   </div>
-
 </div>
-
 <!-- SOBRE -->
-
-<section class="sobre">
-
-  <div>
-
-    <div class="subtitulo">
-      O Espaço Montessoriano
-    </div>
-
-    <h2 class="titulo">
-      Mais do que atender uma dificuldade,
-      compreender uma história.
-    </h2>
-
-    <p class="descricao">
-      Aprendizagem, linguagem, comportamento, emoções,
-      funções executivas, autonomia, desenvolvimento motor
-      e relações sociais fazem parte de um mesmo percurso.
-    </p>
-
-    <br>
-
-    <a class="btn" href="o-espaco.html">
+<section class="portas"><div class="subtitulo">Por onde começar?</div><h2 class="titulo">Três caminhos para o desenvolvimento</h2><div class="novos-grid"><article class="card"><h3>Avaliação</h3><p>Compreender habilidades, necessidades e potencialidades.</p><a class="link-card" href="avaliacoes.html">Conheça →</a></article><article class="card"><h3>Acompanhamento integrado</h3><p>Especialidades articuladas em um plano individualizado.</p><a class="link-card" href="especialidades.html">Conheça →</a></article><article class="card"><h3>Escola e família</h3><p>Orientação, inclusão e programas educacionais.</p><a class="link-card" href="familia-escola.html">Conheça →</a></article></div></section><section class="programas" id="contraturno"><div class="subtitulo">Novidade de 2027</div><h2 class="titulo">Contraturno Bilíngue Montessori</h2><h3>Duas línguas, um jeito montessoriano de crescer.</h3><p class="descricao">A rotina montessoriana em português e inglês, com acompanhamento pedagógico incluso.</p><p class="descricao">Programa bilíngue, não uma escola regular. O inglês entra pela rotina, na vida prática, nas artes, na música e nas descobertas do dia.</p><a class="btn" href="https://wa.me/5561993236099?text=Ol%C3%A1%21%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20Contraturno%20Bil%C3%ADngue%20Montessori%202027.">Manifestar interesse</a><div class="ferias" id="ferias"><h3>Expedição de Férias</h3><p>Conheça a proposta de experiências de férias e consulte a programação com nossa equipe.</p><a class="btn" href="https://wa.me/5561993236099?text=Ol%C3%A1%21%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20Expedi%C3%A7%C3%A3o%20de%20F%C3%A9rias.">Consultar programação</a></div></section><section class="sobre">
+<div>
+<div class="subtitulo">Espaço Montessoriano Vanessa Oliveira · Desde 2020</div>
+<h2 class="titulo">Educação e saúde no mesmo plano.</h2>
+<p class="descricao">Montessori, fonoaudiologia e psicopedagogia sob a mesma direção técnica, com ponte real com a escola, sistema próprio de acompanhamento da família e, a partir de 2027, um contraturno bilíngue.</p>
+<br/>
+<a class="btn" href="o-espaco.html">
       Conheça nossa história
     </a>
-
-  </div>
-
-  <div class="sobre-box">
-
-    <blockquote>
+</div>
+<div class="sobre-box">
+<blockquote>
       “Ajude-me a fazer por mim mesmo.”
     </blockquote>
-
-    <p>— Maria Montessori</p>
-
-  </div>
-
+<p>— Maria Montessori</p>
+</div>
 </section>
-
 <!-- ESPECIALIDADES -->
-
-<section class="servicos" id="especialidades">
-
-  <div class="cabecalho-com-foto">
-
-    <div>
-
-      <div class="subtitulo">
+<section class="compromissos"><div class="subtitulo">Nosso compromisso</div><h2 class="titulo">Cinco compromissos com o desenvolvimento</h2><div class="novos-grid"><article class="card"><h3>Uma avaliação que explica</h3><p>Prazo informado no início, devolutiva presencial e relatório que a família entende e a escola usa.</p></article><article class="card"><h3>Um plano, uma equipe</h3><p>As áreas trabalham com metas comuns, discutidas em reunião clínica.</p></article><article class="card"><h3>Ponte com a escola</h3><p>Devolutiva escrita e conversa com a professora, com autorização da família.</p></article><article class="card"><h3>Ambiente montessoriano</h3><p>Salas preparadas, materiais concretos e autonomia como objetivo.</p></article><article class="card"><h3>Família por perto</h3><p>Portal da família, orientação para casa e reavaliação a cada trimestre.</p></article></div></section><section class="servicos" id="especialidades">
+<div class="cabecalho-com-foto">
+<div>
+<div class="subtitulo">
         Áreas de atuação
       </div>
-
-      <h2 class="titulo">
+<h2 class="titulo">
         Diferentes especialidades.
-        <br>
+        <br/>
         Um mesmo propósito.
       </h2>
-
-      <p class="descricao">
+<p class="descricao">
         O acompanhamento é construído a partir das
         necessidades de cada criança ou adolescente,
         articulando diferentes áreas quando indicado.
       </p>
-
-      <br>
-
-      <a class="btn" href="especialidades.html">
+<br/>
+<a class="btn" href="especialidades.html">
         Conheça as especialidades
       </a>
-
-    </div>
-
-    <div class="foto foto-especialidades">
-
-      <img
-        src="home-especialidades.png"
-        alt="Criança participando de atividade mediada por profissional"
-        loading="lazy"
-      >
-
-    </div>
-
-  </div>
-
-  <div class="grid">
-
-    <div class="card">
-      <div class="icone">📖</div>
-      <h3>Psicopedagogia</h3>
-      <p>
+</div>
+<div class="foto foto-especialidades">
+<img alt="Criança participando de atividade mediada por profissional" loading="lazy" src="home-especialidades.png"/>
+</div>
+</div>
+<div class="grid">
+<div class="card">
+<div class="icone">📖</div>
+<h3>Psicopedagogia</h3>
+<p>
         Aprendizagem, alfabetização, leitura,
         escrita, matemática e funções executivas.
       </p>
-      <a class="link-card" href="especialidades.html">
+<a class="link-card" href="especialidades.html">
         Saiba mais →
       </a>
-    </div>
-
-    <div class="card">
-      <div class="icone">💬</div>
-      <h3>Fonoaudiologia</h3>
-      <p>
+</div>
+<div class="card">
+<div class="icone">💬</div>
+<h3>Fonoaudiologia</h3>
+<p>
         Linguagem, fala, comunicação, leitura,
         escrita e habilidades relacionadas à aprendizagem.
       </p>
-      <a class="link-card" href="especialidades.html">
+<a class="link-card" href="especialidades.html">
         Saiba mais →
       </a>
-    </div>
-
-    <div class="card">
-      <div class="icone">♡</div>
-      <h3>Psicologia</h3>
-      <p>
+</div>
+<div class="card">
+<div class="icone">♡</div>
+<h3>Psicologia</h3>
+<p>
         Desenvolvimento emocional, comportamental
         e habilidades necessárias à participação cotidiana.
       </p>
-      <a class="link-card" href="especialidades.html">
+<a class="link-card" href="especialidades.html">
         Saiba mais →
       </a>
-    </div>
-
-    <div class="card">
-      <div class="icone">◯</div>
-      <h3>Psicomotricidade</h3>
-      <p>
+</div>
+<div class="card">
+<div class="icone">◯</div>
+<h3>Psicomotricidade</h3>
+<p>
         Desenvolvimento corporal, motor,
         perceptivo, espacial e organização da ação.
       </p>
-      <a class="link-card" href="especialidades.html">
+<a class="link-card" href="especialidades.html">
         Saiba mais →
       </a>
-    </div>
-
-    <div class="card">
-      <div class="icone">◇</div>
-      <h3>Intervenções baseadas em ABA</h3>
-      <p>
+</div>
+<div class="card">
+<div class="icone">◇</div>
+<h3>Intervenções baseadas em ABA</h3>
+<p>
         Estratégias fundamentadas nos princípios
         da Análise do Comportamento Aplicada,
         conforme necessidades individuais.
       </p>
-      <a class="link-card" href="especialidades.html">
+<a class="link-card" href="especialidades.html">
         Saiba mais →
       </a>
-    </div>
-
-    <div class="card">
-      <div class="icone">✎</div>
-      <h3>Acompanhamento Pedagógico</h3>
-      <p>
+</div>
+<div class="card">
+<div class="icone">✎</div>
+<h3>Acompanhamento Pedagógico</h3>
+<p>
         Apoio acadêmico individualizado,
         estratégias de aprendizagem e organização dos estudos.
       </p>
-      <a class="link-card" href="especialidades.html">
+<a class="link-card" href="especialidades.html">
         Saiba mais →
       </a>
-    </div>
-
-    <div class="card">
-      <div class="icone">♫</div>
-      <h3>Musicoterapia</h3>
-      <p>
+</div>
+<div class="card">
+<div class="icone">♫</div>
+<h3>Musicoterapia</h3>
+<p>
         Utilização terapêutica da música e de seus
         elementos dentro de objetivos individualizados.
       </p>
-      <a class="link-card" href="especialidades.html">
+<a class="link-card" href="especialidades.html">
         Saiba mais →
       </a>
-    </div>
-
-    <div class="card">
-      <div class="icone">◉</div>
-      <h3>Nutrição</h3>
-      <p>
+</div>
+<div class="card">
+<div class="icone">◉</div>
+<h3>Nutrição</h3>
+<p>
         Acompanhamento nutricional considerando
         desenvolvimento, alimentação, rotina
         e necessidades individuais.
       </p>
-      <a class="link-card" href="especialidades.html">
+<a class="link-card" href="especialidades.html">
         Saiba mais →
       </a>
-    </div>
-
-  </div>
-
+</div>
+</div>
 </section>
-
 <!-- APRENDIZAGEM -->
-
 <section class="aprendizagem">
-
-  <div class="foto foto-aprendizagem">
-
-    <img
-      src="home-aprendizagem.png"
-      alt="Criança desenvolvendo habilidades acadêmicas com mediação profissional"
-      loading="lazy"
-    >
-
-  </div>
-
-  <div>
-
-    <div class="subtitulo">
+<div class="foto foto-aprendizagem">
+<img alt="Criança desenvolvendo habilidades acadêmicas com mediação profissional" loading="lazy" src="home-aprendizagem.png"/>
+</div>
+<div>
+<div class="subtitulo">
       Aprendizagem
     </div>
-
-    <h2 class="titulo">
+<h2 class="titulo">
       Aprender envolve muito mais do que realizar tarefas.
     </h2>
-
-    <p class="descricao">
+<p class="descricao">
       Leitura, escrita e matemática dialogam com atenção,
       memória, planejamento, linguagem, organização,
       raciocínio e autorregulação.
     </p>
-
-    <div class="lista-suave">
-      <span>Alfabetização</span>
-      <span>Leitura</span>
-      <span>Escrita</span>
-      <span>Matemática</span>
-      <span>Raciocínio lógico</span>
-      <span>Funções executivas</span>
-      <span>Autonomia acadêmica</span>
-    </div>
-
-  </div>
-
+<div class="lista-suave">
+<span>Alfabetização</span>
+<span>Leitura</span>
+<span>Escrita</span>
+<span>Matemática</span>
+<span>Raciocínio lógico</span>
+<span>Funções executivas</span>
+<span>Autonomia acadêmica</span>
+</div>
+</div>
 </section>
-
 <!-- AVALIAÇÕES -->
-
 <section class="avaliacoes" id="avaliacoes">
-
-  <div class="avaliacoes-grid">
-
-    <div>
-
-      <div class="subtitulo">
+<div class="avaliacoes-grid">
+<div>
+<div class="subtitulo">
         Avaliar para compreender
       </div>
-
-      <h2 class="titulo">
+<h2 class="titulo">
         Compreender antes de intervir.
       </h2>
-
-      <p class="descricao">
+<p class="descricao">
         O processo avaliativo busca compreender habilidades,
         dificuldades, potencialidades e fatores relacionados
         ao desenvolvimento e à aprendizagem.
       </p>
-
-      <br>
-
-      <p class="descricao">
+<br/>
+<p class="descricao">
         As informações obtidas contribuem para orientações,
         encaminhamentos e planejamento individualizado.
       </p>
-
-      <br>
-
-      <a class="btn" href="avaliacoes.html">
+<br/>
+<a class="btn" href="avaliacoes.html">
         Conheça nossas avaliações
       </a>
-
-    </div>
-
-    <div class="avaliacao-visual">
-
-      <div class="foto foto-avaliacao">
-
-        <img
-          src="home-avaliacao.png"
-          alt="Criança participando de processo avaliativo com profissional"
-          loading="lazy"
-        >
-
-      </div>
-
-      <div class="avaliacao-box">
-
-        <div class="avaliacao-item">
+</div>
+<div class="avaliacao-visual">
+<div class="foto foto-avaliacao">
+<img alt="Criança participando de processo avaliativo com profissional" loading="lazy" src="home-avaliacao.png"/>
+</div>
+<div class="avaliacao-box">
+<div class="avaliacao-item">
           Avaliação Neuropsicológica
         </div>
-
-        <div class="avaliacao-item">
+<div class="avaliacao-item">
           Avaliação Psicopedagógica
         </div>
-
-        <div class="avaliacao-item">
+<div class="avaliacao-item">
           Avaliações de linguagem e aprendizagem
         </div>
 
-        <div class="avaliacao-item">
-          Mapeamento por qEEG, quando indicado
-        </div>
-
-        <div class="avaliacao-item">
+<div class="avaliacao-item">
           Integração de informações da família,
           escola e profissionais
         </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
+</div>
+</div>
+</div>
 </section>
-
 <!-- PSICOMOTRICIDADE -->
-
 <section class="movimento">
-
-  <div>
-
-    <div class="subtitulo">
+<div>
+<div class="subtitulo">
       Corpo e desenvolvimento
     </div>
-
-    <h2 class="titulo">
+<h2 class="titulo">
       Movimento também é aprendizagem.
     </h2>
-
-    <p class="descricao">
+<p class="descricao">
       O desenvolvimento corporal participa da construção
       da autonomia, da percepção, da organização espacial,
       do planejamento da ação e da participação da criança
       em diferentes experiências do cotidiano.
     </p>
-
-    <br>
-
-    <a class="btn" href="especialidades.html">
+<br/>
+<a class="btn" href="especialidades.html">
       Conheça a Psicomotricidade
     </a>
-
-  </div>
-
-  <div class="foto foto-movimento">
-
-    <img
-      src="home-psicomotricidade.png"
-      alt="Criança realizando atividade de equilíbrio e desenvolvimento psicomotor"
-      loading="lazy"
-    >
-
-  </div>
-
+</div>
+<div class="foto foto-movimento">
+<img alt="Criança realizando atividade de equilíbrio e desenvolvimento psicomotor" loading="lazy" src="home-psicomotricidade.png"/>
+</div>
 </section>
-
 <!-- JORNADA -->
-
-<section class="jornada" id="jornada">
-
-  <div class="subtitulo">
+<section class="direcao"><div class="subtitulo">Direção técnica</div><h2 class="titulo">Vanessa Oliveira</h2><p class="descricao">Fonoaudióloga, psicopedagoga e pedagoga montessoriana que há mais de 25 anos une clínica e escola para que a criança aprenda e se desenvolva por inteiro.</p><a class="btn" href="o-espaco.html">Conheça nossa história</a></section><section class="jornada" id="jornada">
+<div class="subtitulo">
     Nossa forma de cuidar
   </div>
-
-  <h2 class="titulo">
+<h2 class="titulo">
     Uma jornada construída para cada criança.
   </h2>
-
-  <div class="etapas">
-
-    <div class="etapa">
-      <div class="numero">1</div>
-      <h3>Acolher</h3>
-      <p>Escutamos a família e compreendemos a demanda inicial.</p>
-    </div>
-
-    <div class="etapa">
-      <div class="numero">2</div>
-      <h3>Conhecer</h3>
-      <p>Investigamos história, desenvolvimento e contexto.</p>
-    </div>
-
-    <div class="etapa">
-      <div class="numero">3</div>
-      <h3>Avaliar</h3>
-      <p>Utilizamos procedimentos específicos quando necessários.</p>
-    </div>
-
-    <div class="etapa">
-      <div class="numero">4</div>
-      <h3>Planejar</h3>
-      <p>Definimos objetivos e construímos um plano individualizado.</p>
-    </div>
-
-    <div class="etapa">
-      <div class="numero">5</div>
-      <h3>Intervir</h3>
-      <p>Realizamos intervenções orientadas pelos objetivos definidos.</p>
-    </div>
-
-    <div class="etapa">
-      <div class="numero">6</div>
-      <h3>Acompanhar</h3>
-      <p>Monitoramos a evolução e ajustamos as estratégias.</p>
-    </div>
-
-    <div class="etapa">
-      <div class="numero">7</div>
-      <h3>Conectar</h3>
-      <p>Família, escola e profissionais trabalhando de forma integrada.</p>
-    </div>
-
-  </div>
-
+<div class="etapas">
+<div class="etapa">
+<div class="numero">1</div>
+<h3>Acolher</h3>
+<p>Escutamos a família e compreendemos a demanda inicial.</p>
+</div>
+<div class="etapa">
+<div class="numero">2</div>
+<h3>Conhecer</h3>
+<p>Investigamos história, desenvolvimento e contexto.</p>
+</div>
+<div class="etapa">
+<div class="numero">3</div>
+<h3>Avaliar</h3>
+<p>Utilizamos procedimentos específicos quando necessários.</p>
+</div>
+<div class="etapa">
+<div class="numero">4</div>
+<h3>Planejar</h3>
+<p>Definimos objetivos e construímos um plano individualizado.</p>
+</div>
+<div class="etapa">
+<div class="numero">5</div>
+<h3>Intervir</h3>
+<p>Realizamos intervenções orientadas pelos objetivos definidos.</p>
+</div>
+<div class="etapa">
+<div class="numero">6</div>
+<h3>Acompanhar</h3>
+<p>Monitoramos a evolução e ajustamos as estratégias.</p>
+</div>
+<div class="etapa">
+<div class="numero">7</div>
+<h3>Conectar</h3>
+<p>Família, escola e profissionais trabalhando de forma integrada.</p>
+</div>
+</div>
 </section>
-
 <!-- FAMÍLIA ESCOLA CLÍNICA -->
-
 <section class="integracao">
-
-  <div class="integracao-grid">
-
-    <div>
-
-      <div class="subtitulo">
+<div class="integracao-grid">
+<div>
+<div class="subtitulo">
         Cuidado integrado
       </div>
-
-      <h2 class="titulo">
+<h2 class="titulo">
         Família, escola e clínica conectadas.
       </h2>
-
-      <p class="descricao">
+<p class="descricao">
         O desenvolvimento não acontece apenas durante
         uma sessão. Quando indicado, aproximamos os
         diferentes contextos da criança para favorecer
         alinhamento de objetivos e estratégias.
       </p>
-
-      <div class="integracao-itens">
-        <span>Orientação familiar</span>
-        <span>Contato com a escola</span>
-        <span>Visitas escolares</span>
-        <span>PEI</span>
-        <span>Reuniões interdisciplinares</span>
-        <span>Relatórios</span>
-        <span>Devolutivas</span>
-      </div>
-
-      <br>
-
-      <a class="btn" href="familia-escola.html">
+<div class="integracao-itens">
+<span>Orientação familiar</span>
+<span>Contato com a escola</span>
+<span>Visitas escolares</span>
+<span>PEI</span>
+<span>Reuniões interdisciplinares</span>
+<span>Relatórios</span>
+<span>Devolutivas</span>
+</div>
+<br/>
+<a class="btn" href="familia-escola.html">
         Conheça essa integração
       </a>
-
-    </div>
-
-    <div class="foto foto-integracao">
-
-      <img
-        src="home-familia-escola.png"
-        alt="Família, criança e profissional compartilhando uma atividade"
-        loading="lazy"
-      >
-
-    </div>
-
-  </div>
-
+</div>
+<div class="foto foto-integracao">
+<img alt="Família, criança e profissional compartilhando uma atividade" loading="lazy" src="home-familia-escola.png"/>
+</div>
+</div>
 </section>
-
 <!-- ADOLESCENTES -->
-
 <section class="adolescentes">
-
-  <div class="foto foto-adolescente">
-
-    <img
-      src="home-adolescente.png"
-      alt="Adolescente em atividade de estudo e organização da aprendizagem"
-      loading="lazy"
-    >
-
-  </div>
-
-  <div>
-
-    <div class="subtitulo">
+<div class="foto foto-adolescente">
+<img alt="Adolescente em atividade de estudo e organização da aprendizagem" loading="lazy" src="casa-adolescente.png"/>
+</div>
+<div>
+<div class="subtitulo">
       Infância e adolescência
     </div>
-
-    <h2 class="titulo">
+<h2 class="titulo">
       O desenvolvimento continua em cada nova etapa.
     </h2>
-
-    <p class="descricao">
+<p class="descricao">
       Na adolescência, demandas acadêmicas, autonomia,
       organização, planejamento, funções executivas,
       comunicação e participação social assumem novos desafios.
     </p>
-
-    <br>
-
-    <p class="descricao">
+<br/>
+<p class="descricao">
       O acompanhamento considera a etapa de desenvolvimento
       e os objetivos relevantes para cada adolescente.
     </p>
-
-  </div>
-
+</div>
 </section>
-
 <!-- TECNOLOGIA -->
-
-<section class="tecnologia" id="tecnologia">
-
-  <div class="tecnologia-grid">
-
-    <div>
-
-      <div class="subtitulo">
+<section class="tecnologia" id="recursos">
+<div class="tecnologia-grid">
+<div>
+<div class="subtitulo">
         Neurodesenvolvimento e tecnologia
       </div>
-
-      <h2 class="titulo">
+<h2 class="titulo">
         Tecnologia como recurso, não como fim.
       </h2>
+<p class="descricao">Recursos complementares podem integrar o plano de acompanhamento, conforme avaliação individualizada e indicação profissional.</p>
 
-      <p class="descricao">
-        Recursos tecnológicos podem integrar o acompanhamento
-        quando houver indicação e objetivos definidos,
-        sempre dentro de uma compreensão individualizada.
-      </p>
 
-      <div class="tecnologias">
-        <span>qEEG</span>
-        <span>Neurofeedback</span>
-        <span>HEG</span>
-        <span>tDCS</span>
-      </div>
-
-      <a class="btn" href="tecnologia.html">
-        Conheça essa área
-      </a>
-
-    </div>
-
-    <div class="foto foto-tecnologia">
-
-      <img
-        src="home-tecnologia.png"
-        alt="Uso de tecnologia aplicada ao acompanhamento do neurodesenvolvimento"
-        loading="lazy"
-      >
-
-    </div>
-
-  </div>
-
+</div>
+<div class="foto foto-tecnologia">
+<img alt="Uso de tecnologia aplicada ao acompanhamento do neurodesenvolvimento" loading="lazy" src="home-tecnologia.png"/>
+</div>
+</div>
 </section>
-
 <!-- APLICATIVO -->
-
 <section class="aplicativo">
-
-  <div>
-
-    <div class="subtitulo">
+<div>
+<div class="subtitulo">
       Aplicativo Espaço Montessoriano
     </div>
-
-    <h2 class="titulo">
+<h2 class="titulo">
       Informação organizada.
       Comunicação mais próxima.
     </h2>
-
-    <p class="descricao">
+<p class="descricao">
       Nossa plataforma conecta informações importantes
       do acompanhamento e aproxima clínica, família e escola.
     </p>
-
-    <br>
-
-    <p class="descricao">
+<br/>
+<p class="descricao">
       Agenda, confirmação e desmarcação de atendimentos,
       registros, evolução, relatórios, comunicação,
       cadastro, informações iniciais e avaliação.
     </p>
-
-    <br>
-
-    <a class="btn" href="aplicativo.html">
+<br/>
+<a class="btn" href="aplicativo.html">
       Conheça o aplicativo
     </a>
-
-  </div>
-
-  <div class="app-box">
-
-    <div class="phone">
-
-      <div class="phone-tela">
-
-        <strong>
+</div>
+<div class="app-box">
+<div class="phone">
+<div class="phone-tela">
+<strong>
           Espaço Montessoriano
         </strong>
-
-        <div class="phone-item">Agenda</div>
-        <div class="phone-item">Atendimentos</div>
-        <div class="phone-item">Evolução</div>
-        <div class="phone-item">Relatórios</div>
-        <div class="phone-item">Comunicação</div>
-        <div class="phone-item">Avaliação</div>
-
-      </div>
-
-    </div>
-
-    <a
-      class="btn"
-      href="https://app.espacomontessoriano.com"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
+<div class="phone-item">Agenda</div>
+<div class="phone-item">Atendimentos</div>
+<div class="phone-item">Evolução</div>
+<div class="phone-item">Relatórios</div>
+<div class="phone-item">Comunicação</div>
+<div class="phone-item">Avaliação</div>
+</div>
+</div>
+<a class="btn" href="https://app.espacomontessoriano.com" rel="noopener noreferrer" target="_blank">
       Acessar aplicativo
     </a>
-
-  </div>
-
+</div>
 </section>
-
 <!-- FORMAÇÃO -->
-
-<section class="formacao">
-
-  <div>
-
-    <div class="subtitulo">
-      Formação e consultoria
-    </div>
-
-    <h2 class="titulo">
+<section class="cursos" id="cursos"><div class="subtitulo">Educação continuada</div><h2 class="titulo">Cursos e Formações</h2><p class="descricao">Uma frente de desenvolvimento profissional para educadores, equipes clínicas, escolas e famílias. Consulte os temas e as próximas oportunidades de formação.</p><div class="lista-suave"><span>Montessori</span><span>Neurodesenvolvimento e aprendizagem</span><span>Educação inclusiva</span><span>Formação de famílias</span></div><br/><a class="btn" href="https://wa.me/5561993236099?text=Ol%C3%A1%21%20Gostaria%20de%20receber%20informa%C3%A7%C3%B5es%20sobre%20Cursos%20e%20Forma%C3%A7%C3%B5es.">Receber informações sobre cursos</a></section><section class="formacao" id="consultoria">
+<div>
+<div class="subtitulo">Consultoria e Supervisão</div>
+<h2 class="titulo">
       Conhecimento que também chega às escolas e aos profissionais.
     </h2>
-
-    <p class="descricao">
+<p class="descricao">
       O Espaço Montessoriano desenvolve ações de formação,
       consultoria, supervisão e mentoria relacionadas à
       educação, inclusão, desenvolvimento e princípios Montessori.
     </p>
-
-    <br>
-
-    <a class="btn" href="formacao-consultoria.html">
-      Conheça Formação e Consultoria
-    </a>
-
-  </div>
-
-  <div class="foto foto-formacao">
-
-    <img
-      src="home-formacao.png"
-      alt="Formação de profissionais com materiais e princípios Montessori"
-      loading="lazy"
-    >
-
-  </div>
-
+<br/>
+<a class="btn" href="formacao-consultoria.html">Conheça Consultoria e Supervisão</a>
+</div>
+<div class="foto foto-formacao">
+<img alt="Formação de profissionais com materiais e princípios Montessori" loading="lazy" src="home-formacao.png"/>
+</div>
 </section>
-
 <!-- CTA FINAL -->
-
 <section class="cta" id="contato">
-
-  <div class="subtitulo">
+<div class="subtitulo">
     Vamos conversar?
   </div>
-
-  <h2 class="titulo">
+<h2 class="titulo">
     Cada desenvolvimento tem uma história.
   </h2>
-
-  <p class="descricao">
+<p class="descricao">
     O primeiro passo pode ser compreender a necessidade.
     Nossa equipe pode orientar sua família sobre o caminho inicial.
   </p>
-
-  <a
-    class="btn"
-    href="https://wa.me/5561993236099"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
+<a class="btn" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
     Falar com a equipe
   </a>
-
 </section>
-
 </main>
-
 <!-- RODAPÉ -->
-
 <footer>
-
-  <div class="footer-grid">
-
-    <div>
-
-      <h3>ESPAÇO MONTESSORIANO</h3>
-
-      <p>
-        Neurodesenvolvimento, aprendizagem,
-        Montessori e tecnologia.
-      </p>
-
-      <p>
+<div class="footer-grid">
+<div>
+<h3>ESPAÇO MONTESSORIANO</h3>
+<p>Desenvolvimento infantil integrado. Compreender para desenvolver.</p>
+<p>
         Brasília — Distrito Federal
       </p>
-
-    </div>
-
-    <div>
-
-      <h3>Contato</h3>
-
-      <p>
-        <a
-          href="https://wa.me/5561993236099"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+</div>
+<div>
+<h3>Contato</h3>
+<p>
+<a href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
           WhatsApp: (61) 99323-6099
         </a>
-      </p>
-
-      <p>
-        <a
-          href="https://www.instagram.com/espaco.montessoriano/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+</p>
+<p>
+<a href="https://www.instagram.com/espaco.montessoriano/" rel="noopener noreferrer" target="_blank">
           @espaco.montessoriano
         </a>
-      </p>
-
-    </div>
-
-    <div>
-
-      <h3>Navegação</h3>
-
-      <p><a href="o-espaco.html">O Espaço</a></p>
-      <p><a href="especialidades.html">Especialidades</a></p>
-      <p><a href="avaliacoes.html">Avaliações</a></p>
-      <p><a href="familia-escola.html">Família e Escola</a></p>
-      <p><a href="tecnologia.html">Tecnologia</a></p>
-      <p><a href="formacao-consultoria.html">Formação e Consultoria</a></p>
-      <p><a href="aplicativo.html">Aplicativo</a></p>
-      <p><a href="contato.html">Contato</a></p>
-      <p><a href="privacidade.html">Privacidade</a></p>
-      <p><a href="termos.html">Termos de Uso</a></p>
-
-    </div>
-
-  </div>
-
-  <div class="copyright">
+</p>
+</div>
+<div>
+<h3>Navegação</h3>
+<p><a href="o-espaco.html">O Espaço</a></p>
+<p><a href="especialidades.html">Especialidades</a></p>
+<p><a href="avaliacoes.html">Avaliações</a></p>
+<p><a href="familia-escola.html">Família e Escola</a></p>
+<p><a href="#recursos">Recursos complementares</a></p>
+<p><a href="formacao-consultoria.html">Formação e Consultoria</a></p>
+<p><a href="aplicativo.html">Aplicativo</a></p>
+<p><a href="contato.html">Contato</a></p>
+<p><a href="privacidade.html">Privacidade</a></p>
+<p><a href="termos.html">Termos de Uso</a></p>
+</div>
+</div>
+<div class="copyright">
     © 2026 Espaço Montessoriano. Todos os direitos reservados.
-  </div>
-
+  <p>Imagens ilustrativas.</p></div>
 </footer>
-
 <!-- WHATSAPP FIXO -->
-
-<a
-  class="whatsapp"
-  href="https://wa.me/5561993236099"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Falar com o Espaço Montessoriano pelo WhatsApp"
->
+<a aria-label="Falar com o Espaço Montessoriano pelo WhatsApp" class="whatsapp" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
   WhatsApp
 </a>
-
-</body>
+<script>const toggle=document.querySelector('.menu-toggle'),menu=document.querySelector('#menu-principal');function closeMenu(){menu.classList.remove('aberto');toggle.setAttribute('aria-expanded','false')}toggle.addEventListener('click',()=>{const open=menu.classList.toggle('aberto');toggle.setAttribute('aria-expanded',String(open))});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});</script></body>
 </html>
