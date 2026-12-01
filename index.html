@@ -943,6 +943,27 @@ nav{flex-wrap:wrap;gap:12px}.menu{flex:1;flex-wrap:wrap;gap:8px 15px}.menu a{fon
 @media(max-width:1100px){.menu-toggle{display:block;margin-left:auto}.menu{display:none;flex-basis:100%;order:5;max-height:65vh;overflow:auto}.menu.aberto{display:flex;flex-direction:column;align-items:stretch}.menu a{padding:9px 12px}.sobre{grid-template-columns:1fr}.novos-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.novos-grid{grid-template-columns:1fr}.logo{max-width:155px}nav>.btn{display:none}.hero h1{font-size:clamp(36px,10vw,43px)}.app-box{padding:25px 10px}.hero-botoes{gap:8px}.hero-botoes .btn-claro{margin:0}.etapa{min-width:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Cabeçalho definitivo: navegação agrupada e responsiva */
+nav{padding:10px 3%;flex-wrap:nowrap;gap:16px;min-height:96px}
+.logo{height:86px;max-width:260px;width:auto}
+.menu{flex:1;flex-wrap:nowrap;gap:clamp(8px,1vw,18px);min-width:0}
+.menu a,.menu summary{font-size:13px;color:var(--texto);white-space:nowrap}
+nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
+.menu-grupo{position:relative;flex-shrink:0}
+.menu-grupo summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:5px}
+.menu-grupo summary::-webkit-details-marker{display:none}
+.menu-grupo summary::after{content:'▾';color:var(--verde)}
+.menu-grupo[open] summary::after{content:'▴'}
+.submenu{position:absolute;top:calc(100% + 12px);left:0;min-width:245px;background:white;border:1px solid #dce9e4;border-radius:14px;padding:8px;box-shadow:0 12px 30px #173b3a22;z-index:1001}
+.submenu a{display:block;padding:10px 12px;border-radius:8px;white-space:normal}
+.submenu a:hover{background:var(--menta);color:var(--verde-escuro)}
+.menu a:focus-visible,.menu summary:focus-visible,.menu-toggle:focus-visible{outline:2px solid var(--verde);outline-offset:4px}
+@media(max-width:1450px){nav{flex-wrap:wrap;gap:12px}.menu-toggle{display:block;margin-left:auto}.menu{display:none;flex-basis:100%;order:5;max-height:65vh;overflow:auto}.menu.aberto{display:flex;flex-direction:column;align-items:stretch}.menu a,.menu summary{padding:10px 12px}.submenu{position:static;box-shadow:none;margin:4px 12px;min-width:0}.submenu a{padding-left:18px}}
+@media(max-width:600px){nav{min-height:76px;padding:8px 4%}.logo{height:62px;max-width:210px}nav>.btn{display:none}}
+
+
+.identidade{background:var(--creme)}.identidade .card{background:white;min-height:0;border-top:3px solid var(--turquesa)}.identidade .card h3{margin-top:0}.identidade .card p{font-size:16px}.valores-titulo{font-family:Georgia,serif;font-size:30px;font-weight:400;margin-top:45px;color:var(--verde-escuro)}
 </style>
 <link href="https://www.espacomontessoriano.com/" rel="canonical"/></head>
 <body>
@@ -951,7 +972,12 @@ nav{flex-wrap:wrap;gap:12px}.menu{flex:1;flex-wrap:wrap;gap:8px 15px}.menu a{fon
 <a aria-label="Espaço Montessoriano - Início" class="marca" href="index.html">
 <img alt="Espaço Montessoriano" class="logo" src="logo-espaco-montessoriano.jpg"/>
 </a>
-<button aria-controls="menu-principal" aria-expanded="false" class="menu-toggle" type="button">☰ Menu</button><div class="menu" id="menu-principal"><a href="index.html">Início</a><a href="o-espaco.html">O Espaço</a><a href="avaliacoes.html">Avaliação</a><a href="especialidades.html">Acompanhamento integrado</a><a href="familia-escola.html">Escola e família</a><a href="#contraturno">Contraturno</a><a href="#ferias">Expedição de Férias</a><a href="#cursos">Cursos e Formações</a><a href="#consultoria">Consultoria e Supervisão</a><a href="aplicativo.html">Portal da Família</a><a href="contato.html">Contato</a></div>
+<button aria-controls="menu-principal" aria-expanded="false" class="menu-toggle" type="button">☰ Menu</button><div class="menu" id="menu-principal">
+<a href="index.html" aria-current="page">Início</a><a href="o-espaco.html">O Espaço</a>
+<details class="menu-grupo"><summary>Atendimentos</summary><div class="submenu"><a href="avaliacoes.html">Avaliação</a><a href="especialidades.html">Acompanhamento integrado</a><a href="familia-escola.html">Escola e família</a><a href="#especialidades">Especialidades</a></div></details>
+<details class="menu-grupo"><summary>Programas</summary><div class="submenu"><a href="#contraturno">Contraturno Bilíngue Montessori</a><a href="#ferias">Expedição de Férias</a></div></details>
+<a href="#cursos">Cursos e Formações</a><a href="#consultoria">Consultoria e Supervisão</a><a href="aplicativo.html">Portal da Família</a><a href="contato.html">Contato</a>
+</div>
 <a class="btn" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
     Agende uma conversa
   </a>
@@ -964,7 +990,7 @@ nav{flex-wrap:wrap;gap:12px}.menu{flex:1;flex-wrap:wrap;gap:8px 15px}.menu a{fon
 <h1>Compreender <br/><span>para desenvolver.</span></h1>
 <p>Educação e saúde no mesmo plano: avaliamos, cuidamos e acompanhamos o desenvolvimento da criança junto com a família e a escola.</p>
 <div class="hero-botoes">
-<a class="btn" href="https://wa.me/5561993236099?text=Ol%C3%A1%21%20Gostaria%20de%20orienta%C3%A7%C3%A3o%20sobre%20o%20atendimento%20no%20Espa%C3%A7o%20Montessoriano." rel="noopener noreferrer" target="_blank">Encontre o atendimento ideal</a>
+<a class="btn" href="https://wa.me/5561993236099?text=Ol%C3%A1%21%20Gostaria%20de%20orienta%C3%A7%C3%A3o%20sobre%20o%20atendimento%20no%20Espa%C3%A7o%20Montessoriano." rel="noopener noreferrer" target="_blank">Encontre o atendimento adequado</a>
 <a class="btn btn-claro" href="o-espaco.html">
         Conheça o Espaço
       </a>
@@ -1020,6 +1046,20 @@ nav{flex-wrap:wrap;gap:12px}.menu{flex:1;flex-wrap:wrap;gap:8px 15px}.menu a{fon
 <p>— Maria Montessori</p>
 </div>
 </section>
+<section class="identidade" id="identidade">
+<div class="subtitulo">Nossa identidade institucional</div><h2 class="titulo">Propósito, missão, visão e valores</h2>
+<div class="novos-grid identidade-principios">
+<article class="card"><h3>Propósito</h3><p>Compreender cada criança por inteiro para que ela aprenda, se desenvolva e participe do mundo com autonomia.</p></article>
+<article class="card"><h3>Missão</h3><p>Avaliar, cuidar e acompanhar o desenvolvimento de crianças e adolescentes, unindo educação e saúde em um plano único, construído com a família e a escola e inspirado na abordagem montessoriana.</p></article>
+<article class="card"><h3>Visão de futuro</h3><p>Ser, em Brasília, a referência em desenvolvimento infantil integrado, onde clínica, escola e família trabalham juntas e onde crianças crescem em duas línguas, com ciência e afeto.</p></article>
+</div><h3 class="valores-titulo">Nossos valores</h3><div class="novos-grid">
+<article class="card"><h3>Singularidade</h3><p>Cada criança tem história, ritmo e necessidades próprios; o plano parte dela, não do diagnóstico.</p></article>
+<article class="card"><h3>Integração</h3><p>Desenvolvimento e aprendizagem são vistos juntos; as áreas trabalham com metas comuns.</p></article>
+<article class="card"><h3>Autonomia</h3><p>O objetivo é a participação e a independência progressiva, em casa, na escola e na vida.</p></article>
+<article class="card"><h3>Conexão</h3><p>Família, escola e profissionais compartilham informações, com autorização, para a criança ter um caminho só.</p></article>
+<article class="card"><h3>Ciência com afeto</h3><p>Práticas baseadas em evidência, aplicadas com escuta, vínculo e respeito ao tempo da criança.</p></article>
+<article class="card"><h3>Ética e transparência</h3><p>Explicamos o que fazemos, quanto tempo leva e o que a família recebe; não prometemos cura nem resultado em prazo fixo.</p></article>
+</div></section>
 <!-- ESPECIALIDADES -->
 <section class="compromissos"><div class="subtitulo">Nosso compromisso</div><h2 class="titulo">Cinco compromissos com o desenvolvimento</h2><div class="novos-grid"><article class="card"><h3>Uma avaliação que explica</h3><p>Prazo informado no início, devolutiva presencial e relatório que a família entende e a escola usa.</p></article><article class="card"><h3>Um plano, uma equipe</h3><p>As áreas trabalham com metas comuns, discutidas em reunião clínica.</p></article><article class="card"><h3>Ponte com a escola</h3><p>Devolutiva escrita e conversa com a professora, com autorização da família.</p></article><article class="card"><h3>Ambiente montessoriano</h3><p>Salas preparadas, materiais concretos e autonomia como objetivo.</p></article><article class="card"><h3>Família por perto</h3><p>Portal da família, orientação para casa e reavaliação a cada trimestre.</p></article></div></section><section class="servicos" id="especialidades">
 <div class="cabecalho-com-foto">
@@ -1323,7 +1363,7 @@ nav{flex-wrap:wrap;gap:12px}.menu{flex:1;flex-wrap:wrap;gap:8px 15px}.menu a{fon
 <!-- ADOLESCENTES -->
 <section class="adolescentes">
 <div class="foto foto-adolescente">
-<img alt="Adolescente em atividade de estudo e organização da aprendizagem" loading="lazy" src="casa-adolescente.png"/>
+<img alt="Adolescente em atividade de estudo e organização da aprendizagem" loading="lazy" src="home-adolescente.png"/>
 </div>
 <div>
 <div class="subtitulo">
@@ -1468,7 +1508,7 @@ nav{flex-wrap:wrap;gap:12px}.menu{flex:1;flex-wrap:wrap;gap:8px 15px}.menu a{fon
 </div>
 <div>
 <h3>Navegação</h3>
-<p><a href="o-espaco.html">O Espaço</a></p>
+<p><a href="o-espaco.html">O Espaço</a></p><p><a href="#identidade">Missão, visão e valores</a></p>
 <p><a href="especialidades.html">Especialidades</a></p>
 <p><a href="avaliacoes.html">Avaliações</a></p>
 <p><a href="familia-escola.html">Família e Escola</a></p>
@@ -1488,5 +1528,5 @@ nav{flex-wrap:wrap;gap:12px}.menu{flex:1;flex-wrap:wrap;gap:8px 15px}.menu a{fon
 <a aria-label="Falar com o Espaço Montessoriano pelo WhatsApp" class="whatsapp" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
   WhatsApp
 </a>
-<script>const toggle=document.querySelector('.menu-toggle'),menu=document.querySelector('#menu-principal');function closeMenu(){menu.classList.remove('aberto');toggle.setAttribute('aria-expanded','false')}toggle.addEventListener('click',()=>{const open=menu.classList.toggle('aberto');toggle.setAttribute('aria-expanded',String(open))});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});</script></body>
+<script>const toggle=document.querySelector('.menu-toggle'),menu=document.querySelector('#menu-principal');function closeMenu(){menu.querySelectorAll('details').forEach(d=>d.open=false);menu.classList.remove('aberto');toggle.setAttribute('aria-expanded','false')}toggle.addEventListener('click',()=>{const open=menu.classList.toggle('aberto');toggle.setAttribute('aria-expanded',String(open))});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));menu.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)menu.querySelectorAll('details').forEach(o=>{if(o!==d)o.open=false})}));document.addEventListener('click',e=>{if(!e.target.closest('nav'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});</script></body>
 </html>
