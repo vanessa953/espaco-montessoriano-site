@@ -1,18 +1,12 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Aplicativo | Espaço Montessoriano</title>
-
-  <meta
-    name="description"
-    content="Conheça o aplicativo do Espaço Montessoriano: agenda, registros, relatórios, comunicação e acompanhamento conectando clínica, família e escola."
-  >
-
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Plataforma Digital | Espaço Montessoriano</title>
+<meta content="Conheça a plataforma digital do Espaço Montessoriano e os acessos para clínica, profissionais, família e escola." name="description"/>
+<style>
     :root {
       --verde-escuro: #075f59;
       --verde: #087b70;
@@ -1330,811 +1324,389 @@
         transform: none;
       }
     }
-  </style>
-</head>
+  
+/* Cabeçalho definitivo: navegação agrupada e responsiva */
+nav{padding:10px 3%;flex-wrap:nowrap;gap:16px;min-height:96px}
+.logo{height:86px;max-width:260px;width:auto}
+.menu{flex:1;flex-wrap:nowrap;gap:clamp(8px,1vw,18px);min-width:0}
+.menu a,.menu summary{font-size:13px;color:var(--texto);white-space:nowrap}
+nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
+.menu-grupo{position:relative;flex-shrink:0}
+.menu-grupo summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:5px}
+.menu-grupo summary::-webkit-details-marker{display:none}
+.menu-grupo summary::after{content:'▾';color:var(--verde)}
+.menu-grupo[open] summary::after{content:'▴'}
+.submenu{position:absolute;top:calc(100% + 12px);left:0;min-width:245px;background:white;border:1px solid #dce9e4;border-radius:14px;padding:8px;box-shadow:0 12px 30px #173b3a22;z-index:1001}
+.submenu a{display:block;padding:10px 12px;border-radius:8px;white-space:normal}
+.submenu a:hover{background:var(--menta);color:var(--verde-escuro)}
+.menu a:focus-visible,.menu summary:focus-visible,.menu-toggle:focus-visible{outline:2px solid var(--verde);outline-offset:4px}
+@media(max-width:1450px){nav{flex-wrap:wrap;gap:12px}.menu-toggle{display:block;margin-left:auto}.menu{display:none;flex-basis:100%;order:5;max-height:65vh;overflow:auto}.menu.aberto{display:flex;flex-direction:column;align-items:stretch}.menu a,.menu summary{padding:10px 12px}.submenu{position:static;box-shadow:none;margin:4px 12px;min-width:0}.submenu a{padding-left:18px}}
+@media(max-width:600px){nav{min-height:76px;padding:8px 4%}.logo{height:62px;max-width:210px}nav>.btn{display:none}}
 
+
+
+.menu-toggle{width:auto;height:auto;padding:10px;border-radius:12px;color:var(--verde-escuro);font:inherit}.menu a[aria-current=page]{font-weight:bold;color:var(--verde)}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}.hero img{width:100%;max-height:450px;object-fit:cover;border-radius:28px}.footer-grid{grid-template-columns:2fr 1fr 1fr;gap:35px}footer a{overflow-wrap:anywhere}.servico .btn{margin-top:20px;font-size:14px}.servico p+p{margin-top:12px}.faq details{padding:18px 0;border-bottom:1px solid #ddd}.faq summary{cursor:pointer;font-weight:bold;color:var(--verde-escuro)}.faq details p{margin-top:10px;color:var(--cinza)}@media(max-width:900px){.hero,.footer-grid{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.hero-app{min-height:0;transform:none;margin:0;flex-direction:column;gap:12px}.captura-real{display:block;width:min(100%,380px);height:auto;border-radius:24px;box-shadow:var(--sombra);border:7px solid #173b3a}.captura-legenda{font-size:13px;color:var(--cinza);text-align:center}.login-real{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;background:var(--bege)}.login-real figure{display:grid;justify-items:center;gap:12px}.login-real ol{padding-left:22px;margin:20px 0}.login-real li{margin-bottom:10px}.reveal{opacity:1;transform:none}@media(max-width:800px){.login-real{grid-template-columns:1fr;gap:30px}.hero-app{min-height:0;transform:none;margin:0}}</style>
+<link href="https://www.espacomontessoriano.com/aplicativo.html" rel="canonical"/></head>
 <body>
-
 <nav>
-
-  <a
-    class="marca"
-    href="index.html"
-    aria-label="Espaço Montessoriano - Início"
-  >
-    <img
-      src="logo-espaco-montessoriano.jpg"
-      alt="Espaço Montessoriano"
-      class="logo"
-    >
+<a aria-label="Espaço Montessoriano - Início" class="marca" href="index.html">
+<img alt="Espaço Montessoriano" class="logo" src="logo-espaco-montessoriano.jpg"/>
+</a>
+<button aria-controls="menu-principal" aria-expanded="false" class="menu-toggle" type="button">☰ Menu</button><div class="menu" id="menu-principal">
+<a href="index.html">Início</a><a href="o-espaco.html">O Espaço</a>
+<details class="menu-grupo"><summary>Atendimentos</summary><div class="submenu"><a href="avaliacoes.html">Avaliação</a><a href="especialidades.html">Acompanhamento integrado</a><a href="familia-escola.html">Escola e família</a><a href="index.html#especialidades">Especialidades</a></div></details>
+<details class="menu-grupo"><summary>Programas</summary><div class="submenu"><a href="expedicao-de-ferias.html">Expedição de Férias</a><a href="contraturno.html">Contraturno Bilíngue Montessori</a><a href="habilidades-sociais.html">Conectar — Habilidades Sociais</a></div></details>
+<a href="cursos-formacoes.html">Cursos e Formações</a><a href="formacao-consultoria.html">Consultoria e Supervisão</a><a aria-current="page" href="aplicativo.html">Plataforma Digital</a><a href="contato.html">Contato</a>
+</div>
+<a class="btn" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
+    Agende uma conversa
   </a>
-
-  <div class="menu">
-    <a href="index.html">Início</a>
-    <a href="o-espaco.html">O Espaço</a>
-    <a href="especialidades.html">Especialidades</a>
-    <a href="avaliacoes.html">Avaliações</a>
-    <a href="tecnologia.html">Tecnologia</a>
-    <a href="familia-escola.html">Família e Escola</a>
-    <a href="formacao-consultoria.html">Formação</a>
-    <a href="aplicativo.html" class="ativo">Aplicativo</a>
-    <a href="contato.html">Contato</a>
-  </div>
-
-  <div class="acoes-nav">
-
-    <a
-      class="btn"
-      href="https://app.espacomontessoriano.com"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Acessar aplicativo
-    </a>
-
-    <button
-      class="menu-toggle"
-      id="abrirMenu"
-      type="button"
-      aria-label="Abrir menu"
-      aria-expanded="false"
-      aria-controls="menuMobile"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-  </div>
-
 </nav>
 
-<div class="overlay" id="overlay"></div>
-
-<div
-  class="menu-mobile"
-  id="menuMobile"
-  aria-hidden="true"
->
-
-  <div class="menu-mobile-topo">
-
-    <img
-      src="logo-espaco-montessoriano.jpg"
-      alt="Espaço Montessoriano"
-    >
-
-    <button
-      class="fechar-menu"
-      id="fecharMenu"
-      type="button"
-      aria-label="Fechar menu"
-    >
-      ×
-    </button>
-
-  </div>
-
-  <div class="menu-mobile-links">
-    <a href="index.html">Início</a>
-    <a href="o-espaco.html">O Espaço</a>
-    <a href="especialidades.html">Especialidades</a>
-    <a href="avaliacoes.html">Avaliações</a>
-    <a href="tecnologia.html">Neurodesenvolvimento e Tecnologia</a>
-    <a href="familia-escola.html">Família e Escola</a>
-    <a href="formacao-consultoria.html">Formação e Consultoria</a>
-    <a href="aplicativo.html" class="ativo">Aplicativo</a>
-    <a href="contato.html">Contato</a>
-    <a href="privacidade.html">Política de Privacidade</a>
-    <a href="termos.html">Termos de Uso</a>
-  </div>
-
-  <a
-    class="btn-mobile"
-    href="https://app.espacomontessoriano.com"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Acessar aplicativo
-  </a>
-
-</div>
 
 <main>
-
 <section class="hero">
-
-  <div class="hero-conteudo">
-
-    <div class="tag">
-      Tecnologia que aproxima
-    </div>
-
-    <h1>
-      O acompanhamento continua
-      <span>além da sessão.</span>
-    </h1>
-
-    <p class="hero-texto">
-      O aplicativo do Espaço Montessoriano conecta informações
-      importantes do acompanhamento em um ambiente digital,
-      fortalecendo a comunicação e a continuidade entre
-      clínica, família e escola.
-    </p>
-
-    <div class="hero-acoes">
-
-      <a
-        class="btn"
-        href="https://app.espacomontessoriano.com"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Acessar o aplicativo →
-      </a>
-
-      <a
-        class="btn btn-claro"
-        href="#recursos"
-      >
+<div class="hero-conteudo">
+<div class="tag">Plataforma Digital Espaço Montessoriano</div>
+<h1>Mais perto de cada etapa <span>do desenvolvimento.</span></h1>
+<p class="hero-texto">Ciência e afeto, integrando clínica, família e escola. Conheça os ambientes digitais que apoiam a organização e a continuidade do acompanhamento.</p>
+<div class="hero-acoes">
+<a class="btn" href="https://app.espacomontessoriano.com" rel="noopener noreferrer" target="_blank">Acessar a plataforma</a>
+<a class="btn btn-claro" href="#recursos">
         Conhecer os recursos
       </a>
-
-    </div>
-
-    <div class="hero-indicador">
-      <span>↓</span>
+</div>
+<div class="hero-indicador">
+<span>↓</span>
       Explore como funciona
     </div>
-
-  </div>
-
-  <div class="hero-app">
-
-    <div class="orbita"></div>
-
-    <div class="flutuante f1">
-      Agenda
-      <small>Organização dos atendimentos</small>
-    </div>
-
-    <div class="flutuante f2">
-      Comunicação
-      <small>Informações conectadas</small>
-    </div>
-
-    <div class="flutuante f3">
-      Relatórios
-      <small>Acompanhamento organizado</small>
-    </div>
-
-    <div class="telefone">
-
-      <div class="tela">
-
-        <div class="app-logo">
-          <img
-            src="logo-espaco-montessoriano.jpg"
-            alt="Espaço Montessoriano"
-          >
-        </div>
-
-        <div class="boas-vindas">
-          Acompanhamento conectado.
-        </div>
-
-        <div class="tela-sub">
-          Clínica • Família • Escola
-        </div>
-
-        <div class="app-cards">
-
-          <div class="app-card">
-            <div class="icone">◷</div>
-            <strong>Agenda</strong>
-            <small>Atendimentos</small>
-          </div>
-
-          <div class="app-card">
-            <div class="icone">✓</div>
-            <strong>Confirmações</strong>
-            <small>Organização</small>
-          </div>
-
-          <div class="app-card">
-            <div class="icone">≡</div>
-            <strong>Registros</strong>
-            <small>Continuidade</small>
-          </div>
-
-          <div class="app-card">
-            <div class="icone">↗</div>
-            <strong>Evolução</strong>
-            <small>Acompanhamento</small>
-          </div>
-
-        </div>
-
-        <div class="app-progresso">
-          <small>Integração</small>
-          <strong>Informação que acompanha o processo</strong>
-
-          <div class="linha-progresso">
-            <span></span>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
+</div>
+<figure class="hero-app"><img alt="Tela real do aplicativo com os quatro perfis de acesso" class="captura-real" height="851" src="app-acessos.webp" width="581"/><figcaption class="captura-legenda">Tela real de seleção dos perfis de acesso.</figcaption></figure>
 </section>
-
-<section class="conexao reveal">
-
-  <div class="subtitulo">
+<section class="recursos"><div class="subtitulo">Perfis de acesso</div><h2 class="titulo">Quatro ambientes, diferentes responsabilidades.</h2><div class="recursos-grid"><article class="recurso"><h3>Clínica / Admin</h3><p>Equipe e gestão institucional.</p></article><article class="recurso"><h3>Profissional</h3><p>Atendimentos e prontuários.</p></article><article class="recurso"><h3>Família</h3><p>Acompanhamento do tratamento.</p></article><article class="recurso"><h3>Escola</h3><p>Registros pedagógicos.</p></article></div></section><section class="conexao reveal">
+<div class="subtitulo">
     Integração
   </div>
-
-  <h2 class="titulo">
+<h2 class="titulo">
     Três contextos. Um acompanhamento mais conectado.
   </h2>
-
-  <p class="descricao">
+<p class="descricao">
     O desenvolvimento não acontece em um único ambiente.
     O aplicativo apoia a organização das informações e a
     comunicação entre os diferentes contextos que participam
     do acompanhamento.
   </p>
-
-  <div class="conexao-grid">
-
-    <article class="conexao-card">
-      <div class="conexao-icone">⌂</div>
-      <h3>Família</h3>
-      <p>
+<div class="conexao-grid">
+<article class="conexao-card">
+<div class="conexao-icone">⌂</div>
+<h3>Família</h3>
+<p>
         Acesso a informações importantes para acompanhar
         a rotina e o processo de atendimento.
       </p>
-    </article>
-
-    <div class="linha-conexao"></div>
-
-    <article class="conexao-card">
-      <div class="conexao-icone">◎</div>
-      <h3>Clínica</h3>
-      <p>
+</article>
+<div class="linha-conexao"></div>
+<article class="conexao-card">
+<div class="conexao-icone">◎</div>
+<h3>Clínica</h3>
+<p>
         Organização de registros e informações que apoiam
         a continuidade do acompanhamento.
       </p>
-    </article>
-
-    <div class="linha-conexao"></div>
-
-    <article class="conexao-card">
-      <div class="conexao-icone">⌘</div>
-      <h3>Escola</h3>
-      <p>
+</article>
+<div class="linha-conexao"></div>
+<article class="conexao-card">
+<div class="conexao-icone">⌘</div>
+<h3>Escola</h3>
+<p>
         Comunicação e compartilhamento de informações
         pertinentes ao acompanhamento, quando aplicável.
       </p>
-    </article>
-
-  </div>
-
+</article>
+</div>
 </section>
-
 <section class="recursos" id="recursos">
-
-  <div class="recursos-topo reveal">
-
-    <div>
-      <div class="subtitulo">
+<div class="recursos-topo reveal">
+<div>
+<div class="subtitulo">
         Recursos
       </div>
-
-      <h2 class="titulo">
+<h2 class="titulo">
         Tudo mais organizado em um único ambiente.
       </h2>
-    </div>
-
-    <p class="descricao">
-      Recursos digitais que apoiam organização,
-      acompanhamento e comunicação durante a jornada.
-    </p>
-
-  </div>
-
-  <div class="recursos-grid">
-
-    <article class="recurso reveal">
-      <div class="recurso-icone">◷</div>
-      <h3>Agenda</h3>
-      <p>
+</div>
+<p class="descricao">Os recursos variam conforme o perfil, as permissões e as funcionalidades disponibilizadas pela equipe.</p>
+</div>
+<div class="recursos-grid">
+<article class="recurso reveal">
+<div class="recurso-icone">◷</div>
+<h3>Agenda</h3>
+<p>
         Visualização e organização das informações
         relacionadas aos atendimentos.
       </p>
-    </article>
-
-    <article class="recurso reveal">
-      <div class="recurso-icone">✓</div>
-      <h3>Confirmação e desmarcação</h3>
-      <p>
+</article>
+<article class="recurso reveal">
+<div class="recurso-icone">✓</div>
+<h3>Confirmação e desmarcação</h3>
+<p>
         Recurso para facilitar a organização e a comunicação
         relacionada aos atendimentos agendados.
       </p>
-    </article>
-
-    <article class="recurso reveal">
-      <div class="recurso-icone">≡</div>
-      <h3>Registros</h3>
-      <p>
+</article>
+<article class="recurso reveal">
+<div class="recurso-icone">≡</div>
+<h3>Registros</h3>
+<p>
         Informações do acompanhamento organizadas para
         favorecer continuidade e consulta.
       </p>
-    </article>
-
-    <article class="recurso reveal">
-      <div class="recurso-icone">↗</div>
-      <h3>Acompanhamento da evolução</h3>
-      <p>
+</article>
+<article class="recurso reveal">
+<div class="recurso-icone">↗</div>
+<h3>Acompanhamento da evolução</h3>
+<p>
         Organização de informações relacionadas ao
         desenvolvimento do processo de acompanhamento.
       </p>
-    </article>
-
-    <article class="recurso reveal">
-      <div class="recurso-icone">▤</div>
-      <h3>Relatórios</h3>
-      <p>
+</article>
+<article class="recurso reveal">
+<div class="recurso-icone">▤</div>
+<h3>Relatórios</h3>
+<p>
         Acesso a relatórios e informações disponibilizadas
         durante o acompanhamento.
       </p>
-    </article>
-
-    <article class="recurso reveal">
-      <div class="recurso-icone">◇</div>
-      <h3>Comunicação</h3>
-      <p>
+</article>
+<article class="recurso reveal">
+<div class="recurso-icone">◇</div>
+<h3>Comunicação</h3>
+<p>
         Um canal digital para apoiar a comunicação entre
         clínica, família e escola, conforme cada contexto.
       </p>
-    </article>
-
-    <article class="recurso reveal">
-      <div class="recurso-icone">＋</div>
-      <h3>Cadastro e anamnese</h3>
-      <p>
+</article>
+<article class="recurso reveal">
+<div class="recurso-icone">＋</div>
+<h3>Cadastro e anamnese</h3>
+<p>
         Organização de informações iniciais importantes
         para o início e a compreensão do acompanhamento.
       </p>
-    </article>
-
-    <article class="recurso reveal">
-      <div class="recurso-icone">◎</div>
-      <h3>Avaliação</h3>
-      <p>
+</article>
+<article class="recurso reveal">
+<div class="recurso-icone">◎</div>
+<h3>Avaliação</h3>
+<p>
         Recursos relacionados ao processo de avaliação
         e à organização das informações pertinentes.
       </p>
-    </article>
-
-    <article class="recurso reveal">
-      <div class="recurso-icone">∞</div>
-      <h3>Continuidade</h3>
-      <p>
+</article>
+<article class="recurso reveal">
+<div class="recurso-icone">∞</div>
+<h3>Continuidade</h3>
+<p>
         Informações organizadas para que o acompanhamento
         não fique restrito ao momento da sessão.
       </p>
-    </article>
-
-  </div>
-
+</article>
+</div>
 </section>
-
 <section class="destaque">
-
-  <div class="destaque-grid">
-
-    <div class="reveal">
-
-      <div class="subtitulo">
+<div class="destaque-grid">
+<div class="reveal">
+<div class="subtitulo">
         Mais do que agenda
       </div>
-
-      <h2 class="titulo">
+<h2 class="titulo">
         Tecnologia a serviço da continuidade do cuidado.
       </h2>
-
-      <p class="descricao">
+<p class="descricao">
         O aplicativo faz parte da proposta de integração
         do Espaço Montessoriano. Ele não substitui o contato
         profissional ou as orientações individualizadas:
         funciona como um recurso de apoio à organização,
         à comunicação e ao acompanhamento.
       </p>
-
-    </div>
-
-    <div class="painel reveal">
-
-      <div class="painel-item">
-        <div class="painel-numero">01</div>
-        <div>
-          <strong>Organizar</strong>
-          <span>Informações importantes em um só ambiente.</span>
-        </div>
-      </div>
-
-      <div class="painel-item">
-        <div class="painel-numero">02</div>
-        <div>
-          <strong>Comunicar</strong>
-          <span>Aproximar os contextos envolvidos.</span>
-        </div>
-      </div>
-
-      <div class="painel-item">
-        <div class="painel-numero">03</div>
-        <div>
-          <strong>Acompanhar</strong>
-          <span>Favorecer continuidade ao longo do processo.</span>
-        </div>
-      </div>
-
-      <div class="painel-item">
-        <div class="painel-numero">04</div>
-        <div>
-          <strong>Conectar</strong>
-          <span>Clínica, família e escola em uma mesma jornada.</span>
-        </div>
-      </div>
-
-    </div>
-
-  </div>
-
+</div>
+<div class="painel reveal">
+<div class="painel-item">
+<div class="painel-numero">01</div>
+<div>
+<strong>Organizar</strong>
+<span>Informações importantes em um só ambiente.</span>
+</div>
+</div>
+<div class="painel-item">
+<div class="painel-numero">02</div>
+<div>
+<strong>Comunicar</strong>
+<span>Aproximar os contextos envolvidos.</span>
+</div>
+</div>
+<div class="painel-item">
+<div class="painel-numero">03</div>
+<div>
+<strong>Acompanhar</strong>
+<span>Favorecer continuidade ao longo do processo.</span>
+</div>
+</div>
+<div class="painel-item">
+<div class="painel-numero">04</div>
+<div>
+<strong>Conectar</strong>
+<span>Clínica, família e escola em uma mesma jornada.</span>
+</div>
+</div>
+</div>
+</div>
 </section>
-
 <section class="jornada">
-
-  <div class="reveal">
-
-    <div class="subtitulo">
+<div class="reveal">
+<div class="subtitulo">
       Jornada digital
     </div>
-
-    <h2 class="titulo">
+<h2 class="titulo">
       Informação disponível nos diferentes momentos do processo.
     </h2>
-
-    <p class="descricao">
+<p class="descricao">
       O aplicativo acompanha etapas importantes da relação
       entre a família e o Espaço Montessoriano.
     </p>
-
-  </div>
-
-  <div class="jornada-grid">
-
-    <article class="jornada-card reveal">
-      <div class="jornada-numero">01</div>
-      <h3>Início</h3>
-      <p>
+</div>
+<div class="jornada-grid">
+<article class="jornada-card reveal">
+<div class="jornada-numero">01</div>
+<h3>Início</h3>
+<p>
         Cadastro e informações iniciais ajudam a organizar
         o começo do acompanhamento.
       </p>
-    </article>
-
-    <article class="jornada-card reveal">
-      <div class="jornada-numero">02</div>
-      <h3>Rotina</h3>
-      <p>
+</article>
+<article class="jornada-card reveal">
+<div class="jornada-numero">02</div>
+<h3>Rotina</h3>
+<p>
         Agenda, confirmações e desmarcações apoiam
         a organização dos atendimentos.
       </p>
-    </article>
-
-    <article class="jornada-card reveal">
-      <div class="jornada-numero">03</div>
-      <h3>Acompanhamento</h3>
-      <p>
+</article>
+<article class="jornada-card reveal">
+<div class="jornada-numero">03</div>
+<h3>Acompanhamento</h3>
+<p>
         Registros, evolução e relatórios ajudam a reunir
         informações ao longo do processo.
       </p>
-    </article>
-
-    <article class="jornada-card reveal">
-      <div class="jornada-numero">04</div>
-      <h3>Integração</h3>
-      <p>
+</article>
+<article class="jornada-card reveal">
+<div class="jornada-numero">04</div>
+<h3>Integração</h3>
+<p>
         A comunicação contribui para aproximar os contextos
         envolvidos no desenvolvimento.
       </p>
-    </article>
-
-  </div>
-
+</article>
+</div>
 </section>
-
 <section class="privacidade">
-
-  <div class="reveal">
-
-    <div class="subtitulo">
+<div class="reveal">
+<div class="subtitulo">
       Uso responsável
     </div>
-
-    <h2 class="titulo">
+<h2 class="titulo">
       Informação exige cuidado.
     </h2>
-
-    <p class="descricao">
+<p class="descricao">
       O uso de informações relacionadas a crianças e
       adolescentes exige atenção à privacidade, à
       confidencialidade e à finalidade do acompanhamento.
     </p>
-
-  </div>
-
-  <div class="privacidade-box reveal">
-
-    <h3>
+</div>
+<div class="privacidade-box reveal">
+<h3>
       Comunicação com propósito.
     </h3>
-
-    <p>
+<p>
       O compartilhamento de informações deve estar
       relacionado às necessidades do acompanhamento
       e respeitar as autorizações e os contextos aplicáveis.
     </p>
-
-    <p>
+<p>
       Para saber mais sobre o tratamento de informações
       no site e nos canais digitais, consulte nossa
       Política de Privacidade.
     </p>
-
-    <a
-      href="privacidade.html"
-      class="btn btn-claro"
-    >
+<a class="btn btn-claro" href="privacidade.html">
       Política de Privacidade
     </a>
-
-  </div>
-
+</div>
 </section>
-
-<section class="cta-app reveal">
-
-  <div class="subtitulo">
+<section class="login-real" id="acesso"><div><div class="subtitulo">Portal Família</div><h2 class="titulo">Como acessar o portal</h2><ol><li>Abra a plataforma digital.</li><li>Selecione Família.</li><li>Informe seu código de acesso e senha.</li><li>Selecione Entrar no sistema.</li></ol><p class="descricao">Caso não tenha suas credenciais ou precise de ajuda, entre em contato com a equipe administrativa.</p><p style="margin-top:20px"><a class="btn" href="https://app.espacomontessoriano.com" rel="noopener noreferrer" target="_blank">Acessar o portal</a> <a class="btn btn-claro" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">Solicitar suporte</a></p></div><figure><img alt="Tela real de login do Portal Família com campos de código de acesso e senha" class="captura-real" height="830" loading="lazy" src="app-login-familia.webp" width="575"/><figcaption class="captura-legenda">Tela real de login do Portal Família.</figcaption></figure></section><section class="cta-app reveal">
+<div class="subtitulo">
     Espaço Montessoriano
   </div>
-
-  <h2 class="titulo">
+<h2 class="titulo">
     Acesse o aplicativo.
   </h2>
-
-  <p class="descricao">
+<p class="descricao">
     Um ambiente digital para apoiar organização,
     comunicação e continuidade do acompanhamento.
   </p>
-
-  <a
-    class="btn"
-    href="https://app.espacomontessoriano.com"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
+<a class="btn" href="https://app.espacomontessoriano.com" rel="noopener noreferrer" target="_blank">
     Entrar no aplicativo →
   </a>
-
-  <div class="endereco-app">
+<div class="endereco-app">
     app.espacomontessoriano.com
   </div>
-
 </section>
-
 </main>
-
 <footer>
-
-  <div class="footer-grid">
-
-    <div>
-
-      <h3>ESPAÇO MONTESSORIANO</h3>
-
-      <p>
-        Neurodesenvolvimento, aprendizagem,
-        Montessori e tecnologia.
-      </p>
-
-      <p>
-        Brasília — Distrito Federal
-      </p>
-
-      <p>
-        <a
-          href="https://wa.me/5561993236099"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          (61) 99323-6099
+<div class="footer-grid">
+<div>
+<h3>Espaço Montessoriano Vanessa Oliveira</h3>
+<p>Desenvolvimento infantil integrado. Compreender para desenvolver.</p>
+<p>
+        SEPS 712/912, Bloco I, Sala 312<br/>Edifício Pasteur I — Asa Sul<br/>Brasília — DF
+      </p><p>Direção técnica: Vanessa Oliveira — CRFa 13925/5.</p>
+<p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=-15.8158961%2C-47.9174868" rel="noopener noreferrer" style="display:inline-block;margin-top:10px;padding:9px 18px;border:1px solid #42bca8;border-radius:30px;color:#fff;font-weight:bold" target="_blank">Como chegar</a></p>
+</div>
+<div>
+<h3>Contato</h3><p><a href="mailto:contato@espacomontessoriano.com" style="overflow-wrap:anywhere">contato@espacomontessoriano.com</a></p>
+<p>
+<a href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
+          WhatsApp: (61) 99323-6099
         </a>
-      </p>
-
-    </div>
-
-    <div>
-
-      <h3>Conheça</h3>
-
-      <p><a href="o-espaco.html">O Espaço</a></p>
-      <p><a href="especialidades.html">Especialidades</a></p>
-      <p><a href="avaliacoes.html">Avaliações</a></p>
-      <p><a href="tecnologia.html">Tecnologia</a></p>
-
-    </div>
-
-    <div>
-
-      <h3>Integração</h3>
-
-      <p>
-        <a href="familia-escola.html">
-          Família e Escola
+</p>
+<p>
+<a href="https://www.instagram.com/espaco.montessoriano/" rel="noopener noreferrer" target="_blank">
+          @espaco.montessoriano
         </a>
-      </p>
-
-      <p>
-        <a href="formacao-consultoria.html">
-          Formação e Consultoria
-        </a>
-      </p>
-
-      <p>
-        <a href="aplicativo.html">
-          Aplicativo
-        </a>
-      </p>
-
-      <p>
-        <a href="contato.html">
-          Contato
-        </a>
-      </p>
-
-    </div>
-
-    <div>
-
-      <h3>Institucional</h3>
-
-      <p>
-        <a href="privacidade.html">
-          Política de Privacidade
-        </a>
-      </p>
-
-      <p>
-        <a href="termos.html">
-          Termos de Uso
-        </a>
-      </p>
-
-      <p>
-        <a
-          href="https://www.instagram.com/espaco.montessoriano/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Instagram
-        </a>
-      </p>
-
-      <p>
-        <a
-          href="https://app.espacomontessoriano.com"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Acessar aplicativo
-        </a>
-      </p>
-
-    </div>
-
-  </div>
-
-  <div class="copyright">
-    © 2026 Espaço Montessoriano.
-    Todos os direitos reservados.
-  </div>
-
+</p>
+</div>
+<div>
+<h3>Navegação</h3>
+<p><a href="o-espaco.html">O Espaço</a></p><p><a href="index.html#identidade">Missão, visão e valores</a></p>
+<p><a href="especialidades.html">Especialidades</a></p>
+<p><a href="avaliacoes.html">Avaliações</a></p>
+<p><a href="familia-escola.html">Família e Escola</a></p>
+<p><a href="expedicao-de-ferias.html">Expedição de Férias</a></p><p><a href="contraturno.html">Contraturno Bilíngue Montessori</a></p><p><a href="habilidades-sociais.html">Conectar — Habilidades Sociais</a></p>
+<p><a href="tecnologia.html">Recursos complementares</a></p>
+<p><a href="formacao-consultoria.html">Formação e Consultoria</a></p>
+<p><a aria-current="page" href="aplicativo.html">Plataforma Digital</a></p>
+<p><a href="contato.html">Contato</a></p>
+<p><a href="privacidade.html">Privacidade</a></p>
+<p><a href="termos.html">Termos de Uso</a></p>
+</div>
+</div>
+<div class="copyright">
+    © 2026 Espaço Montessoriano. Todos os direitos reservados.
+  <p>Imagens ilustrativas.</p></div>
 </footer>
-
-<a
-  class="whatsapp"
-  href="https://wa.me/5561993236099"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Falar com o Espaço Montessoriano pelo WhatsApp"
->
+<a aria-label="Falar com o Espaço Montessoriano pelo WhatsApp" class="whatsapp" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
   WhatsApp
 </a>
-
-<script>
-  const abrirMenu = document.getElementById("abrirMenu");
-  const fecharMenu = document.getElementById("fecharMenu");
-  const menuMobile = document.getElementById("menuMobile");
-  const overlay = document.getElementById("overlay");
-  const linksMobile = document.querySelectorAll(".menu-mobile a");
-
-  function abrirNavegacao() {
-    menuMobile.classList.add("aberto");
-    overlay.classList.add("ativo");
-    document.body.classList.add("menu-aberto");
-
-    menuMobile.setAttribute("aria-hidden", "false");
-    abrirMenu.setAttribute("aria-expanded", "true");
-  }
-
-  function fecharNavegacao() {
-    menuMobile.classList.remove("aberto");
-    overlay.classList.remove("ativo");
-    document.body.classList.remove("menu-aberto");
-
-    menuMobile.setAttribute("aria-hidden", "true");
-    abrirMenu.setAttribute("aria-expanded", "false");
-  }
-
-  abrirMenu.addEventListener("click", abrirNavegacao);
-  fecharMenu.addEventListener("click", fecharNavegacao);
-  overlay.addEventListener("click", fecharNavegacao);
-
-  linksMobile.forEach(function(link) {
-    link.addEventListener("click", fecharNavegacao);
-  });
-
-  document.addEventListener("keydown", function(event) {
-    if (event.key === "Escape") {
-      fecharNavegacao();
-    }
-  });
-
-  const elementosReveal = document.querySelectorAll(".reveal");
-
-  if ("IntersectionObserver" in window) {
-    const observador = new IntersectionObserver(
-      function(entradas) {
-        entradas.forEach(function(entrada) {
-          if (entrada.isIntersecting) {
-            entrada.target.classList.add("visivel");
-            observador.unobserve(entrada.target);
-          }
-        });
-      },
-      {
-        threshold: 0.12
-      }
-    );
-
-    elementosReveal.forEach(function(elemento, indice) {
-      elemento.style.transitionDelay =
-        Math.min((indice % 4) * 80, 240) + "ms";
-
-      observador.observe(elemento);
-    });
-  } else {
-    elementosReveal.forEach(function(elemento) {
-      elemento.classList.add("visivel");
-    });
-  }
-</script>
-
+<script>const toggle=document.querySelector('.menu-toggle'),menu=document.querySelector('#menu-principal');function closeMenu(){menu.querySelectorAll('details').forEach(d=>d.open=false);menu.classList.remove('aberto');toggle.setAttribute('aria-expanded','false')}toggle.addEventListener('click',()=>{const open=menu.classList.toggle('aberto');toggle.setAttribute('aria-expanded',String(open))});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));menu.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)menu.querySelectorAll('details').forEach(o=>{if(o!==d)o.open=false})}));document.addEventListener('click',e=>{if(!e.target.closest('nav'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});</script>
 </body>
 </html>
