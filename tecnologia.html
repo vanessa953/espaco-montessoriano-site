@@ -1,18 +1,12 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Neurodesenvolvimento e Tecnologia | Espaço Montessoriano</title>
-
-  <meta
-    name="description"
-    content="Conheça os recursos de neurodesenvolvimento e tecnologia do Espaço Montessoriano em Brasília, incluindo qEEG, Neurofeedback, HEG e tDCS, utilizados de forma individualizada quando indicados."
-  >
-
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tecnologia e evidências científicas | Espaço Montessoriano</title>
+<meta content="Conheça pesquisas recentes sobre qEEG, neurofeedback, HEG e tDCS, seus resultados e limitações no neurodesenvolvimento." name="description"/>
+<style>
     :root {
       --verde-escuro: #075f59;
       --verde: #087b70;
@@ -705,723 +699,389 @@
         font-size: 14px;
       }
     }
-  </style>
-</head>
+  /* Cabeçalho definitivo: navegação agrupada e responsiva */
+nav{padding:10px 3%;flex-wrap:nowrap;gap:16px;min-height:96px}
+.logo{height:86px;max-width:260px;width:auto}
+.menu{flex:1;flex-wrap:nowrap;gap:clamp(8px,1vw,18px);min-width:0}
+.menu a,.menu summary{font-size:13px;color:var(--texto);white-space:nowrap}
+nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
+.menu-grupo{position:relative;flex-shrink:0}
+.menu-grupo summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:5px}
+.menu-grupo summary::-webkit-details-marker{display:none}
+.menu-grupo summary::after{content:'▾';color:var(--verde)}
+.menu-grupo[open] summary::after{content:'▴'}
+.submenu{position:absolute;top:calc(100% + 12px);left:0;min-width:245px;background:white;border:1px solid #dce9e4;border-radius:14px;padding:8px;box-shadow:0 12px 30px #173b3a22;z-index:1001}
+.submenu a{display:block;padding:10px 12px;border-radius:8px;white-space:normal}
+.submenu a:hover{background:var(--menta);color:var(--verde-escuro)}
+.menu a:focus-visible,.menu summary:focus-visible,.menu-toggle:focus-visible{outline:2px solid var(--verde);outline-offset:4px}
+@media(max-width:1450px){nav{flex-wrap:wrap;gap:12px}.menu-toggle{display:block;margin-left:auto}.menu{display:none;flex-basis:100%;order:5;max-height:65vh;overflow:auto}.menu.aberto{display:flex;flex-direction:column;align-items:stretch}.menu a,.menu summary{padding:10px 12px}.submenu{position:static;box-shadow:none;margin:4px 12px;min-width:0}.submenu a{padding-left:18px}}
+@media(max-width:600px){nav{min-height:76px;padding:8px 4%}.logo{height:62px;max-width:210px}nav>.btn{display:none}}
 
+
+
+.menu-toggle{width:auto;height:auto;border-radius:12px;padding:10px;font:inherit;color:var(--verde-escuro)}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}.hero img{width:100%;border-radius:28px;object-fit:cover}.footer-grid{grid-template-columns:2fr 1fr 1fr}footer a{overflow-wrap:anywhere}.evidencias{background:var(--menta)}.referencia{background:white;border-radius:20px;padding:25px;margin-top:18px;overflow-wrap:anywhere}.referencia h3{color:var(--verde-escuro)}.referencia p{margin:10px 0}.referencia a{color:var(--verde-escuro);text-decoration:underline}.referencia small{color:var(--cinza)}@media(max-width:900px){.hero,.footer-grid{grid-template-columns:1fr}}</style>
+<link href="https://www.espacomontessoriano.com/tecnologia.html" rel="canonical"/></head>
 <body>
-
 <!-- CABEÇALHO -->
-
 <nav>
-
-  <a
-    class="marca"
-    href="index.html"
-    aria-label="Espaço Montessoriano - Início"
-  >
-    <img
-      src="logo-espaco-montessoriano.jpg"
-      alt="Espaço Montessoriano"
-      class="logo"
-    >
+<a aria-label="Espaço Montessoriano - Início" class="marca" href="index.html">
+<img alt="Espaço Montessoriano" class="logo" src="logo-espaco-montessoriano.jpg"/>
+</a>
+<button aria-controls="menu-principal" aria-expanded="false" class="menu-toggle" type="button">☰ Menu</button><div class="menu" id="menu-principal">
+<a href="index.html">Início</a><a href="o-espaco.html">O Espaço</a>
+<details class="menu-grupo"><summary>Atendimentos</summary><div class="submenu"><a href="avaliacoes.html">Avaliação</a><a href="especialidades.html">Acompanhamento integrado</a><a href="familia-escola.html">Escola e família</a><a href="index.html#especialidades">Especialidades</a></div></details>
+<details class="menu-grupo"><summary>Programas</summary><div class="submenu"><a href="expedicao-de-ferias.html">Expedição de Férias</a><a href="contraturno.html">Contraturno Bilíngue Montessori</a><a href="habilidades-sociais.html">Conectar — Habilidades Sociais</a></div></details>
+<a href="index.html#cursos">Cursos e Formações</a><a href="index.html#consultoria">Consultoria e Supervisão</a><a href="aplicativo.html">Portal da Família</a><a href="contato.html">Contato</a>
+</div>
+<a class="btn" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
+    Agende uma conversa
   </a>
-
-  <div class="menu">
-    <a href="index.html">Início</a>
-    <a href="o-espaco.html">O Espaço</a>
-    <a href="especialidades.html">Especialidades</a>
-    <a href="avaliacoes.html">Avaliações</a>
-    <a href="tecnologia.html" class="ativo">Tecnologia</a>
-    <a href="familia-escola.html">Família e Escola</a>
-    <a href="formacao-consultoria.html">Formação</a>
-    <a href="aplicativo.html">Aplicativo</a>
-    <a href="contato.html">Contato</a>
-  </div>
-
-  <div class="acoes-nav">
-
-    <a
-      class="btn"
-      href="https://wa.me/5561993236099"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Fale conosco
-    </a>
-
-    <button
-      class="menu-toggle"
-      id="abrirMenu"
-      type="button"
-      aria-label="Abrir menu"
-      aria-expanded="false"
-      aria-controls="menuMobile"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-  </div>
-
 </nav>
-
 <!-- MENU MOBILE -->
 
-<div class="overlay" id="overlay"></div>
-
-<div
-  class="menu-mobile"
-  id="menuMobile"
-  aria-hidden="true"
->
-
-  <div class="menu-mobile-topo">
-
-    <img
-      src="logo-espaco-montessoriano.jpg"
-      alt="Espaço Montessoriano"
-    >
-
-    <button
-      class="fechar-menu"
-      id="fecharMenu"
-      type="button"
-      aria-label="Fechar menu"
-    >
-      ×
-    </button>
-
-  </div>
-
-  <div class="menu-mobile-links">
-    <a href="index.html">Início</a>
-    <a href="o-espaco.html">O Espaço</a>
-    <a href="especialidades.html">Especialidades</a>
-    <a href="avaliacoes.html">Avaliações</a>
-    <a href="tecnologia.html" class="ativo">Neurodesenvolvimento e Tecnologia</a>
-    <a href="familia-escola.html">Família e Escola</a>
-    <a href="formacao-consultoria.html">Formação e Consultoria</a>
-    <a href="aplicativo.html">Aplicativo</a>
-    <a href="contato.html">Contato</a>
-    <a href="privacidade.html">Política de Privacidade</a>
-    <a href="termos.html">Termos de Uso</a>
-  </div>
-
-  <a
-    class="btn-mobile"
-    href="https://wa.me/5561993236099"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Falar pelo WhatsApp
-  </a>
-
-</div>
 
 <main>
-
 <!-- HERO -->
-
 <section class="hero">
-
-  <div class="hero-conteudo">
-
-    <div class="tag">
+<div class="hero-conteudo">
+<div class="tag">
       Neurodesenvolvimento e Tecnologia
     </div>
-
-    <h1>
+<h1>
       Tecnologia
       <span>com propósito.</span>
-    </h1>
-
-    <p>
+</h1>
+<p>
       Recursos tecnológicos podem ampliar as informações
       disponíveis para o acompanhamento e integrar estratégias
       específicas ao plano individualizado, quando houver
       indicação e objetivos claramente definidos.
     </p>
-
-  </div>
-
-</section>
-
+</div>
+<img alt="Imagem ilustrativa de tecnologia aplicada ao desenvolvimento" src="home-tecnologia.png"/></section>
 <!-- INTRODUÇÃO -->
-
 <section class="introducao">
-
-  <div>
-
-    <div class="subtitulo">
+<div>
+<div class="subtitulo">
       Tecnologia a serviço do cuidado
     </div>
-
-    <h2 class="titulo">
+<h2 class="titulo">
       O recurso não substitui o olhar profissional.
     </h2>
-
-    <p class="descricao">
+<p class="descricao">
       No Espaço Montessoriano, a tecnologia é compreendida
       como uma ferramenta complementar. Sua utilização
       depende da demanda, dos objetivos estabelecidos,
       da análise profissional e das características
       individuais de cada criança ou adolescente.
     </p>
-
-    <br>
-
-    <p class="descricao">
+<br/>
+<p class="descricao">
       Nenhum equipamento, protocolo ou resultado isolado
       deve definir, sozinho, a compreensão de um caso.
     </p>
-
-  </div>
-
-  <div class="intro-box">
-
-    <h3>
+</div>
+<div class="intro-box">
+<h3>
       Ciência, contexto e individualização.
     </h3>
-
-    <p>
+<p>
       A decisão de utilizar um recurso tecnológico deve
       estar vinculada a uma finalidade específica e ser
       integrada às demais informações relevantes para
       o acompanhamento.
     </p>
-
-  </div>
-
+</div>
 </section>
-
 <!-- RECURSOS -->
-
 <section class="recursos">
-
-  <div class="subtitulo">
-    Recursos disponíveis
-  </div>
-
-  <h2 class="titulo">
+<div class="subtitulo">Tecnologias estudadas</div>
+<h2 class="titulo">
     Diferentes tecnologias.
     Diferentes finalidades.
   </h2>
-
-  <p class="descricao">
-    Conheça alguns dos recursos que podem fazer parte
-    do processo quando houver indicação.
-  </p>
-
-  <div class="recursos-grid">
-
-    <!-- QEEG -->
-
-    <article class="recurso-card">
-
-      <div class="numero">01</div>
-
-      <h2>qEEG</h2>
-
-      <p>
+<p class="descricao">Conheça recursos investigados na literatura científica. A apresentação tem finalidade informativa e não implica indicação clínica ou oferta irrestrita destes procedimentos.</p>
+<div class="recursos-grid">
+<!-- QEEG -->
+<article class="recurso-card">
+<div class="numero">01</div>
+<h2>qEEG</h2>
+<p>
         O eletroencefalograma quantitativo, conhecido como
         qEEG, permite registrar e analisar quantitativamente
         características da atividade elétrica cerebral.
       </p>
-
-      <h3>Seu uso pode contribuir para:</h3>
-
-      <ul>
-        <li>obtenção de informações complementares;</li>
-        <li>análise de padrões de atividade elétrica cerebral;</li>
-        <li>planejamento de estratégias quando pertinente;</li>
-        <li>acompanhamento dentro de objetivos previamente definidos.</li>
-      </ul>
-
-      <p>
+<h3>Seu uso pode contribuir para:</h3>
+<ul>
+<li>obtenção de informações complementares;</li>
+<li>análise de padrões de atividade elétrica cerebral;</li>
+<li>planejamento de estratégias quando pertinente;</li>
+<li>acompanhamento dentro de objetivos previamente definidos.</li>
+</ul>
+<p>
         O qEEG é um recurso complementar e não deve ser
         interpretado isoladamente como diagnóstico de uma
         condição ou transtorno.
       </p>
-
-    </article>
-
-    <!-- NEUROFEEDBACK -->
-
-    <article class="recurso-card">
-
-      <div class="numero">02</div>
-
-      <h2>Neurofeedback</h2>
-
-      <p>
+<p>A análise quantitativa do EEG é objeto de pesquisa; não há validação suficiente para seu uso como diagnóstico isolado de TDAH.</p></article>
+<!-- NEUROFEEDBACK -->
+<article class="recurso-card">
+<div class="numero">02</div>
+<h2>Neurofeedback</h2>
+<p>
         O Neurofeedback é uma modalidade de treinamento
         baseada no fornecimento de feedback sobre sinais
         relacionados à atividade cerebral durante uma tarefa.
       </p>
-
-      <h3>Quando indicado, o processo envolve:</h3>
-
-      <ul>
-        <li>definição de objetivos individualizados;</li>
-        <li>sessões estruturadas de treinamento;</li>
-        <li>monitoramento da resposta ao processo;</li>
-        <li>reavaliação periódica dos objetivos;</li>
-        <li>integração com outras estratégias quando pertinente.</li>
-      </ul>
-
-      <p>
+<h3>Quando indicado, o processo envolve:</h3>
+<ul>
+<li>definição de objetivos individualizados;</li>
+<li>sessões estruturadas de treinamento;</li>
+<li>monitoramento da resposta ao processo;</li>
+<li>reavaliação periódica dos objetivos;</li>
+<li>integração com outras estratégias quando pertinente.</li>
+</ul>
+<p>
         A indicação e o planejamento dependem das
         características e necessidades de cada caso.
       </p>
-
-    </article>
-
-    <!-- HEG -->
-
-    <article class="recurso-card">
-
-      <div class="numero">03</div>
-
-      <h2>HEG</h2>
-
-      <p>
+<p>A evidência clínica é heterogênea: alguns estudos relatam ganhos cognitivos específicos, mas não demonstram benefício consistente nos sintomas gerais do TDAH.</p></article>
+<!-- HEG -->
+<article class="recurso-card">
+<div class="numero">03</div>
+<h2>HEG</h2>
+<p>
         A hemoencefalografia, ou HEG, pode ser utilizada
         em protocolos de treinamento que fornecem feedback
         relacionado a sinais hemodinâmicos de regiões
         monitoradas durante a atividade.
       </p>
-
-      <h3>O planejamento considera:</h3>
-
-      <ul>
-        <li>objetivos definidos para o acompanhamento;</li>
-        <li>características individuais;</li>
-        <li>tolerância e participação durante as sessões;</li>
-        <li>monitoramento da evolução;</li>
-        <li>necessidade de ajustes ao longo do processo.</li>
-      </ul>
-
-      <p>
+<h3>O planejamento considera:</h3>
+<ul>
+<li>objetivos definidos para o acompanhamento;</li>
+<li>características individuais;</li>
+<li>tolerância e participação durante as sessões;</li>
+<li>monitoramento da evolução;</li>
+<li>necessidade de ajustes ao longo do processo.</li>
+</ul>
+<p>
         Assim como outros recursos, o HEG não substitui
         a avaliação clínica e o acompanhamento profissional.
       </p>
-
-    </article>
-
-    <!-- TDCS -->
-
-    <article class="recurso-card">
-
-      <div class="numero">04</div>
-
-      <h2>tDCS</h2>
-
-      <p>
+<p>A evidência específica de eficácia clínica do HEG em crianças permanece limitada.</p></article>
+<!-- TDCS -->
+<article class="recurso-card">
+<div class="numero">04</div>
+<h2>tDCS</h2>
+<p>
         A estimulação transcraniana por corrente contínua,
         conhecida pela sigla tDCS, é uma técnica de
         neuromodulação não invasiva que utiliza corrente
         elétrica contínua de baixa intensidade.
       </p>
-
-      <h3>Quando considerada, sua utilização requer:</h3>
-
-      <ul>
-        <li>indicação individualizada;</li>
-        <li>objetivos definidos;</li>
-        <li>avaliação de adequação ao caso;</li>
-        <li>protocolo compatível com a finalidade proposta;</li>
-        <li>acompanhamento por profissional habilitado;</li>
-        <li>monitoramento durante o processo.</li>
-      </ul>
-
-      <p>
+<h3>Quando considerada, sua utilização requer:</h3>
+<ul>
+<li>indicação individualizada;</li>
+<li>objetivos definidos;</li>
+<li>avaliação de adequação ao caso;</li>
+<li>protocolo compatível com a finalidade proposta;</li>
+<li>acompanhamento por profissional habilitado;</li>
+<li>monitoramento durante o processo.</li>
+</ul>
+<p>
         A utilização deve respeitar critérios profissionais,
         técnicos e de segurança aplicáveis ao caso.
       </p>
-
-    </article>
-
-  </div>
-
+<p>Em crianças e adolescentes, a eficácia clínica permanece em investigação; benefícios e efeitos adversos dependem do contexto e do protocolo.</p></article>
+</div>
 </section>
-
 <!-- MAPEAR X INTERVIR -->
-
 <section class="diferenca">
-
-  <div class="subtitulo">
+<div class="subtitulo">
     Compreender a diferença
   </div>
-
-  <h2 class="titulo">
+<h2 class="titulo">
     Mapear e intervir não são a mesma coisa.
   </h2>
-
-  <p class="descricao">
+<p class="descricao">
     Cada recurso possui uma finalidade própria.
     Diferenciar avaliação, registro, treinamento
     e neuromodulação é essencial para uma comunicação
     responsável com as famílias.
   </p>
-
-  <div class="diferenca-grid">
-
-    <div class="diferenca-card">
-
-      <h3>
+<div class="diferenca-grid">
+<div class="diferenca-card">
+<h3>
         qEEG: registro e análise
       </h3>
-
-      <p>
+<p>
         O qEEG registra informações relacionadas à
         atividade elétrica cerebral e permite sua análise
         quantitativa. Ele pode fornecer dados complementares,
         mas não constitui, isoladamente, uma intervenção
         terapêutica ou um diagnóstico.
       </p>
-
-    </div>
-
-    <div class="diferenca-card">
-
-      <h3>
+</div>
+<div class="diferenca-card">
+<h3>
         Neurofeedback, HEG e tDCS
       </h3>
-
-      <p>
+<p>
         São recursos com finalidades distintas que podem
         ser considerados em contextos específicos.
         A escolha depende dos objetivos, da indicação
         profissional e da análise individual do caso.
       </p>
-
-    </div>
-
-  </div>
-
+</div>
+</div>
 </section>
-
 <!-- PROCESSO -->
-
 <section class="processo">
-
-  <div class="subtitulo">
+<div class="subtitulo">
     Como definimos o uso
   </div>
-
-  <h2 class="titulo">
+<h2 class="titulo">
     Tecnologia não começa pelo equipamento.
   </h2>
-
-  <p class="descricao">
+<p class="descricao">
     O ponto de partida é compreender a necessidade
     e definir o objetivo do acompanhamento.
   </p>
-
-  <div class="processo-grid">
-
-    <div class="etapa">
-      <div class="etapa-numero">1</div>
-      <h3>Compreender</h3>
-      <p>
+<div class="processo-grid">
+<div class="etapa">
+<div class="etapa-numero">1</div>
+<h3>Compreender</h3>
+<p>
         Analisamos a demanda, a história e as
         necessidades atuais.
       </p>
-    </div>
-
-    <div class="etapa">
-      <div class="etapa-numero">2</div>
-      <h3>Definir objetivos</h3>
-      <p>
+</div>
+<div class="etapa">
+<div class="etapa-numero">2</div>
+<h3>Definir objetivos</h3>
+<p>
         Identificamos quais objetivos são relevantes
         e mensuráveis para o acompanhamento.
       </p>
-    </div>
-
-    <div class="etapa">
-      <div class="etapa-numero">3</div>
-      <h3>Selecionar</h3>
-      <p>
+</div>
+<div class="etapa">
+<div class="etapa-numero">3</div>
+<h3>Selecionar</h3>
+<p>
         Quando pertinente, selecionamos o recurso
         compatível com a finalidade definida.
       </p>
-    </div>
-
-    <div class="etapa">
-      <div class="etapa-numero">4</div>
-      <h3>Monitorar</h3>
-      <p>
+</div>
+<div class="etapa">
+<div class="etapa-numero">4</div>
+<h3>Monitorar</h3>
+<p>
         Acompanhamos o processo e reavaliamos a
         continuidade e os objetivos quando necessário.
       </p>
-    </div>
-
-  </div>
-
+</div>
+</div>
 </section>
-
 <!-- USO RESPONSÁVEL -->
-
 <section class="responsavel">
-
-  <div>
-
-    <div class="subtitulo">
+<div>
+<div class="subtitulo">
       Uso responsável
     </div>
-
-    <h2 class="titulo">
+<h2 class="titulo">
       A tecnologia faz parte de um processo maior.
     </h2>
-
-    <p class="descricao">
+<p class="descricao">
       Recursos tecnológicos não substituem a escuta,
       a avaliação, a observação do desenvolvimento,
       a compreensão do contexto nem a participação
       da família e da escola quando pertinente.
     </p>
-
-    <br>
-
-    <p class="descricao">
+<br/>
+<p class="descricao">
       Também não devem ser apresentados como garantia
       de resultado. A resposta a qualquer intervenção
       pode variar entre indivíduos.
     </p>
-
-  </div>
-
-  <div class="responsavel-box">
-
-    <h3>
+</div>
+<div class="responsavel-box">
+<h3>
       Indicação antes de aplicação.
     </h3>
-
-    <p>
+<p>
       Nem toda criança ou adolescente necessita de
       recursos de neuromodulação ou treinamento.
     </p>
-
-    <p>
+<p>
       A pertinência de cada procedimento deve ser
       analisada individualmente, considerando objetivos,
       contexto, benefícios esperados, limitações e
       cuidados aplicáveis.
     </p>
-
-  </div>
-
+</div>
 </section>
-
 <!-- CTA -->
-
-<section class="cta">
-
-  <div class="subtitulo">
+<section class="evidencias" id="evidencias"><div class="subtitulo">Ciência e transparência</div><h2 class="titulo">Evidências científicas e publicações de referência.</h2><p class="descricao">Seleção de estudos publicados entre 2024 e 2026. Os resultados dizem respeito às populações e protocolos pesquisados, não constituem garantia de benefício individual nem autorização para aplicação clínica. A literatura inclui resultados favoráveis, inconclusivos e desfavoráveis.</p><article class="referencia"><small>Neurofeedback · Zhong et al. (2025). Scientific Reports, 15, 28148.</small><h3>Neurofeedback training for executive function in ADHD children: a systematic review and meta-analysis.</h3><p>17 ensaios, 939 participantes: resultados favoráveis à memória de trabalho e ao controle inibitório; não equivalem à comprovação de melhora clínica global.</p><a href="https://doi.org/10.1038/s41598-025-94242-4" rel="noopener noreferrer" target="_blank">Consultar publicação original</a></article><article class="referencia"><small>Neurofeedback · Westwood et al. (2025). JAMA Psychiatry, 82, 118–129.</small><h3>Neurofeedback for Attention-Deficit/Hyperactivity Disorder: A Systematic Review and Meta-Analysis.</h3><p>38 ensaios, 2.472 participantes de 5 a 40 anos: ausência de benefício clínico significativo nas análises principais; pequenos efeitos em protocolos padronizados e velocidade de processamento.</p><a href="https://doi.org/10.1001/jamapsychiatry.2024.3702" rel="noopener noreferrer" target="_blank">Consultar publicação original</a></article><article class="referencia"><small>tDCS · Chen et al. (2026). Journal of the American Academy of Child &amp; Adolescent Psychiatry, 65, 369–391.</small><h3>Noninvasive Brain Stimulation in Attention-Deficit/Hyperactivity Disorder: A Systematic Review and Meta-Analysis of Treatment Efficacy and Targeting Strategies.</h3><p>33 ensaios de estimulação não invasiva, 1.049 participantes: benefícios específicos da tDCS em controle inibitório e hiperatividade/impulsividade; eficácia geral inconclusiva.</p><a href="https://doi.org/10.1016/j.jaac.2025.07.009" rel="noopener noreferrer" target="_blank">Consultar publicação original</a></article><article class="referencia"><small>tDCS · Zhang et al. (2025). Journal of Psychiatry &amp; Neuroscience, 50, E248–E266.</small><h3>Efficacy and safety of transcranial direct current stimulation for children and adolescents with attention-deficit/hyperactivity disorder: a systematic review and meta-analysis.</h3><p>18 ensaios, 496 participantes: pequenos ganhos em atenção e controle inibitório, sem melhora significativa dos sintomas clínicos gerais.</p><a href="https://doi.org/10.1503/jpn.250032" rel="noopener noreferrer" target="_blank">Consultar publicação original</a></article><article class="referencia"><small>tDCS · Krauel et al. (2025). JAMA Network Open, 8, e2460477.</small><h3>Prefrontal Transcranial Direct Current Stimulation in Pediatric Attention-Deficit/Hyperactivity Disorder: A Randomized Clinical Trial.</h3><p>69 jovens: melhora do controle de interferências em uma condição e piora da memória de trabalho em outra.</p><a href="https://doi.org/10.1001/jamanetworkopen.2024.60477" rel="noopener noreferrer" target="_blank">Consultar publicação original</a></article><article class="referencia"><small>qEEG / EEG · Pediatrics (2024), 153, e2024065854.</small><h3>Tools for the Diagnosis of ADHD in Children and Adolescents: A Systematic Review.</h3><p>231 estudos, 45 sobre EEG: marcadores investigados apresentam desempenho variável e validação insuficiente para diagnóstico isolado.</p><a href="https://doi.org/10.1542/peds.2024-065854" rel="noopener noreferrer" target="_blank">Consultar publicação original</a></article><article class="referencia"><small>HEG · Brain and Behavior (2024), 14, e70194.</small><h3>Comparative Efficacy of Neurofeedback Interventions for Attention-Deficit/Hyperactivity Disorder in Children: A Network Meta-Analysis.</h3><p>13 estudos, 1.370 crianças: resultados de aceitabilidade do HEG, sem comprovação robusta de eficácia específica.</p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11664034/" rel="noopener noreferrer" target="_blank">Consultar publicação original</a></article><p class="descricao" style="margin-top:25px">A seleção é informativa, não uma revisão sistemática própria. A disponibilidade clínica de cada procedimento depende de validação das atribuições profissionais, requisitos regulatórios, segurança e adequação individual.</p></section><section class="cta">
+<div class="subtitulo">
     Neurodesenvolvimento e Tecnologia
   </div>
-
-  <h2 class="titulo">
-    Quer entender se algum desses recursos é pertinente?
-  </h2>
-
-  <p class="descricao">
-    Entre em contato para apresentar a demanda.
-    A orientação sobre os próximos passos depende
-    da análise individual de cada caso.
-  </p>
-
-  <a
-    class="btn"
-    href="https://wa.me/5561993236099?text=Olá%2C%20gostaria%20de%20receber%20informações%20sobre%20neurodesenvolvimento%20e%20tecnologia%20no%20Espaço%20Montessoriano."
-    target="_blank"
-    rel="noopener noreferrer"
-  >
+<h2 class="titulo">Quer conhecer nosso acompanhamento integrado?</h2>
+<p class="descricao">Nossa equipe pode orientar sobre avaliação e acompanhamento. A indicação e a disponibilidade de recursos específicos dependem de análise profissional e regulatória.</p>
+<a class="btn" href="https://wa.me/5561993236099?text=Olá%2C%20gostaria%20de%20receber%20informações%20sobre%20neurodesenvolvimento%20e%20tecnologia%20no%20Espaço%20Montessoriano." rel="noopener noreferrer" target="_blank">
     Falar com nossa equipe
   </a>
-
-  <a
-    class="btn btn-claro"
-    href="avaliacoes.html"
-  >
+<a class="btn btn-claro" href="avaliacoes.html">
     Conhecer as avaliações
   </a>
-
 </section>
-
 </main>
-
 <!-- RODAPÉ -->
-
 <footer>
-
-  <div class="footer-grid">
-
-    <div>
-
-      <h3>ESPAÇO MONTESSORIANO</h3>
-
-      <p>
-        Neurodesenvolvimento, aprendizagem,
-        Montessori e tecnologia.
-      </p>
-
-      <p>
-        Brasília — Distrito Federal
-      </p>
-
-      <p>
-        <a
-          href="https://wa.me/5561993236099"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          (61) 99323-6099
+<div class="footer-grid">
+<div>
+<h3>Espaço Montessoriano Vanessa Oliveira</h3>
+<p>Desenvolvimento infantil integrado. Compreender para desenvolver.</p>
+<p>
+        SEPS 712/912, Bloco I, Sala 312<br/>Edifício Pasteur I — Asa Sul<br/>Brasília — DF
+      </p><p>Direção técnica: Vanessa Oliveira — CRFa 13925/5.</p>
+<p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=-15.8158961%2C-47.9174868" rel="noopener noreferrer" style="display:inline-block;margin-top:10px;padding:9px 18px;border:1px solid #42bca8;border-radius:30px;color:#fff;font-weight:bold" target="_blank">Como chegar</a></p>
+</div>
+<div>
+<h3>Contato</h3><p><a href="mailto:contato@espacomontessoriano.com" style="overflow-wrap:anywhere">contato@espacomontessoriano.com</a></p>
+<p>
+<a href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
+          WhatsApp: (61) 99323-6099
         </a>
-      </p>
-
-    </div>
-
-    <div>
-
-      <h3>Conheça</h3>
-
-      <p><a href="o-espaco.html">O Espaço</a></p>
-      <p><a href="especialidades.html">Especialidades</a></p>
-      <p><a href="avaliacoes.html">Avaliações</a></p>
-      <p><a href="tecnologia.html">Tecnologia</a></p>
-
-    </div>
-
-    <div>
-
-      <h3>Integração</h3>
-
-      <p>
-        <a href="familia-escola.html">
-          Família e Escola
+</p>
+<p>
+<a href="https://www.instagram.com/espaco.montessoriano/" rel="noopener noreferrer" target="_blank">
+          @espaco.montessoriano
         </a>
-      </p>
-
-      <p>
-        <a href="formacao-consultoria.html">
-          Formação e Consultoria
-        </a>
-      </p>
-
-      <p>
-        <a href="aplicativo.html">
-          Aplicativo
-        </a>
-      </p>
-
-      <p>
-        <a href="contato.html">
-          Contato
-        </a>
-      </p>
-
-    </div>
-
-    <div>
-
-      <h3>Institucional</h3>
-
-      <p>
-        <a href="privacidade.html">
-          Política de Privacidade
-        </a>
-      </p>
-
-      <p>
-        <a href="termos.html">
-          Termos de Uso
-        </a>
-      </p>
-
-      <p>
-        <a
-          href="https://www.instagram.com/espaco.montessoriano/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Instagram
-        </a>
-      </p>
-
-      <p>
-        <a
-          href="https://app.espacomontessoriano.com"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Acessar aplicativo
-        </a>
-      </p>
-
-    </div>
-
-  </div>
-
-  <div class="copyright">
-    © 2026 Espaço Montessoriano.
-    Todos os direitos reservados.
-  </div>
-
+</p>
+</div>
+<div>
+<h3>Navegação</h3>
+<p><a href="o-espaco.html">O Espaço</a></p><p><a href="index.html#identidade">Missão, visão e valores</a></p>
+<p><a href="especialidades.html">Especialidades</a></p>
+<p><a href="avaliacoes.html">Avaliações</a></p>
+<p><a href="familia-escola.html">Família e Escola</a></p>
+<p><a href="expedicao-de-ferias.html">Expedição de Férias</a></p><p><a href="contraturno.html">Contraturno Bilíngue Montessori</a></p><p><a href="habilidades-sociais.html">Conectar — Habilidades Sociais</a></p>
+<p><a href="index.html#recursos">Recursos complementares</a></p>
+<p><a href="formacao-consultoria.html">Formação e Consultoria</a></p>
+<p><a href="aplicativo.html">Aplicativo</a></p>
+<p><a href="contato.html">Contato</a></p>
+<p><a href="privacidade.html">Privacidade</a></p>
+<p><a href="termos.html">Termos de Uso</a></p>
+</div>
+</div>
+<div class="copyright">
+    © 2026 Espaço Montessoriano. Todos os direitos reservados.
+  <p>Imagens ilustrativas.</p></div>
 </footer>
-
 <!-- WHATSAPP FIXO -->
-
-<a
-  class="whatsapp"
-  href="https://wa.me/5561993236099"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Falar com o Espaço Montessoriano pelo WhatsApp"
->
+<a aria-label="Falar com o Espaço Montessoriano pelo WhatsApp" class="whatsapp" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
   WhatsApp
 </a>
-
-<script>
-  const abrirMenu = document.getElementById("abrirMenu");
-  const fecharMenu = document.getElementById("fecharMenu");
-  const menuMobile = document.getElementById("menuMobile");
-  const overlay = document.getElementById("overlay");
-  const linksMobile = document.querySelectorAll(".menu-mobile a");
-
-  function abrirNavegacao() {
-    menuMobile.classList.add("aberto");
-    overlay.classList.add("ativo");
-    document.body.classList.add("menu-aberto");
-
-    menuMobile.setAttribute("aria-hidden", "false");
-    abrirMenu.setAttribute("aria-expanded", "true");
-  }
-
-  function fecharNavegacao() {
-    menuMobile.classList.remove("aberto");
-    overlay.classList.remove("ativo");
-    document.body.classList.remove("menu-aberto");
-
-    menuMobile.setAttribute("aria-hidden", "true");
-    abrirMenu.setAttribute("aria-expanded", "false");
-  }
-
-  abrirMenu.addEventListener("click", abrirNavegacao);
-  fecharMenu.addEventListener("click", fecharNavegacao);
-  overlay.addEventListener("click", fecharNavegacao);
-
-  linksMobile.forEach(function(link) {
-    link.addEventListener("click", fecharNavegacao);
-  });
-
-  document.addEventListener("keydown", function(event) {
-    if (event.key === "Escape") {
-      fecharNavegacao();
-    }
-  });
-</script>
-
+<script>const toggle=document.querySelector('.menu-toggle'),menu=document.querySelector('#menu-principal');function closeMenu(){menu.querySelectorAll('details').forEach(d=>d.open=false);menu.classList.remove('aberto');toggle.setAttribute('aria-expanded','false')}toggle.addEventListener('click',()=>{const open=menu.classList.toggle('aberto');toggle.setAttribute('aria-expanded',String(open))});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));menu.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)menu.querySelectorAll('details').forEach(o=>{if(o!==d)o.open=false})}));document.addEventListener('click',e=>{if(!e.target.closest('nav'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});</script>
 </body>
 </html>
