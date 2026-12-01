@@ -1,18 +1,12 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Avaliações | Espaço Montessoriano</title>
-
-  <meta
-    name="description"
-    content="Conheça as avaliações do Espaço Montessoriano em Brasília: avaliação neuropsicológica, psicopedagógica, de linguagem e aprendizagem, desenvolvimento e recursos complementares como qEEG quando indicados."
-  >
-
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Avaliações em Brasília | Espaço Montessoriano Vanessa Oliveira</title>
+<meta content="Avaliações fonoaudiológica, psicopedagógica, neuropsicológica e do desenvolvimento na Asa Sul, Brasília. Devolutiva e orientações à família e à escola." name="description"/>
+<style>
     :root {
       --verde-escuro: #075f59;
       --verde: #087b70;
@@ -702,713 +696,357 @@
         font-size: 14px;
       }
     }
-  </style>
-</head>
+  
+/* Cabeçalho definitivo: navegação agrupada e responsiva */
+nav{padding:10px 3%;flex-wrap:nowrap;gap:16px;min-height:96px}
+.logo{height:86px;max-width:260px;width:auto}
+.menu{flex:1;flex-wrap:nowrap;gap:clamp(8px,1vw,18px);min-width:0}
+.menu a,.menu summary{font-size:13px;color:var(--texto);white-space:nowrap}
+nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
+.menu-grupo{position:relative;flex-shrink:0}
+.menu-grupo summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:5px}
+.menu-grupo summary::-webkit-details-marker{display:none}
+.menu-grupo summary::after{content:'▾';color:var(--verde)}
+.menu-grupo[open] summary::after{content:'▴'}
+.submenu{position:absolute;top:calc(100% + 12px);left:0;min-width:245px;background:white;border:1px solid #dce9e4;border-radius:14px;padding:8px;box-shadow:0 12px 30px #173b3a22;z-index:1001}
+.submenu a{display:block;padding:10px 12px;border-radius:8px;white-space:normal}
+.submenu a:hover{background:var(--menta);color:var(--verde-escuro)}
+.menu a:focus-visible,.menu summary:focus-visible,.menu-toggle:focus-visible{outline:2px solid var(--verde);outline-offset:4px}
+@media(max-width:1450px){nav{flex-wrap:wrap;gap:12px}.menu-toggle{display:block;margin-left:auto}.menu{display:none;flex-basis:100%;order:5;max-height:65vh;overflow:auto}.menu.aberto{display:flex;flex-direction:column;align-items:stretch}.menu a,.menu summary{padding:10px 12px}.submenu{position:static;box-shadow:none;margin:4px 12px;min-width:0}.submenu a{padding-left:18px}}
+@media(max-width:600px){nav{min-height:76px;padding:8px 4%}.logo{height:62px;max-width:210px}nav>.btn{display:none}}
 
+
+
+.menu-toggle{width:auto;height:auto;border-radius:12px;padding:10px;background:white;color:var(--verde-escuro);font:inherit;cursor:pointer}.menu a[aria-current=page]{font-weight:bold;color:var(--verde)}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}.hero img,.direcao img{width:100%;display:block;border-radius:28px;object-fit:cover}.hero img{max-height:460px}.hero .btn{margin-top:24px}.direcao{display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1fr);gap:50px;align-items:center;background:var(--bege)}.direcao img{max-width:330px;margin:auto}.footer-grid{grid-template-columns:2fr 1fr 1fr;gap:35px}footer a{overflow-wrap:anywhere}.avaliacao-card .indicacao{background:var(--menta);padding:15px;border-radius:12px;margin-top:20px}@media(max-width:900px){.hero,.direcao{grid-template-columns:1fr}.hero img{max-height:350px}.footer-grid{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}</style>
+<link href="https://www.espacomontessoriano.com/avaliacoes.html" rel="canonical"/></head>
 <body>
-
 <!-- CABEÇALHO -->
-
 <nav>
-
-  <a
-    class="marca"
-    href="index.html"
-    aria-label="Espaço Montessoriano - Início"
-  >
-    <img
-      src="logo-espaco-montessoriano.jpg"
-      alt="Espaço Montessoriano"
-      class="logo"
-    >
+<a aria-label="Espaço Montessoriano - Início" class="marca" href="index.html">
+<img alt="Espaço Montessoriano" class="logo" src="logo-espaco-montessoriano.jpg"/>
+</a>
+<button aria-controls="menu-principal" aria-expanded="false" class="menu-toggle" type="button">☰ Menu</button><div class="menu" id="menu-principal">
+<a href="index.html">Início</a><a href="o-espaco.html">O Espaço</a>
+<details class="menu-grupo"><summary>Atendimentos</summary><div class="submenu"><a aria-current="page" href="avaliacoes.html">Avaliação</a><a href="especialidades.html">Acompanhamento integrado</a><a href="familia-escola.html">Escola e família</a><a href="index.html#especialidades">Especialidades</a></div></details>
+<details class="menu-grupo"><summary>Programas</summary><div class="submenu"><a href="index.html#contraturno">Contraturno Bilíngue Montessori</a><a href="index.html#ferias">Expedição de Férias</a></div></details>
+<a href="index.html#cursos">Cursos e Formações</a><a href="index.html#consultoria">Consultoria e Supervisão</a><a href="aplicativo.html">Portal da Família</a><a href="contato.html">Contato</a>
+</div>
+<a class="btn" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
+    Agende uma conversa
   </a>
-
-  <div class="menu">
-    <a href="index.html">Início</a>
-    <a href="o-espaco.html">O Espaço</a>
-    <a href="especialidades.html">Especialidades</a>
-    <a href="avaliacoes.html" class="ativo">Avaliações</a>
-    <a href="tecnologia.html">Tecnologia</a>
-    <a href="familia-escola.html">Família e Escola</a>
-    <a href="formacao-consultoria.html">Formação</a>
-    <a href="aplicativo.html">Aplicativo</a>
-    <a href="contato.html">Contato</a>
-  </div>
-
-  <div class="acoes-nav">
-
-    <a
-      class="btn"
-      href="https://wa.me/5561993236099"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Fale conosco
-    </a>
-
-    <button
-      class="menu-toggle"
-      id="abrirMenu"
-      type="button"
-      aria-label="Abrir menu"
-      aria-expanded="false"
-      aria-controls="menuMobile"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-  </div>
-
 </nav>
-
 <!-- MENU MOBILE -->
 
-<div class="overlay" id="overlay"></div>
-
-<div
-  class="menu-mobile"
-  id="menuMobile"
-  aria-hidden="true"
->
-
-  <div class="menu-mobile-topo">
-
-    <img
-      src="logo-espaco-montessoriano.jpg"
-      alt="Espaço Montessoriano"
-    >
-
-    <button
-      class="fechar-menu"
-      id="fecharMenu"
-      type="button"
-      aria-label="Fechar menu"
-    >
-      ×
-    </button>
-
-  </div>
-
-  <div class="menu-mobile-links">
-    <a href="index.html">Início</a>
-    <a href="o-espaco.html">O Espaço</a>
-    <a href="especialidades.html">Especialidades</a>
-    <a href="avaliacoes.html" class="ativo">Avaliações</a>
-    <a href="tecnologia.html">Neurodesenvolvimento e Tecnologia</a>
-    <a href="familia-escola.html">Família e Escola</a>
-    <a href="formacao-consultoria.html">Formação e Consultoria</a>
-    <a href="aplicativo.html">Aplicativo</a>
-    <a href="contato.html">Contato</a>
-    <a href="privacidade.html">Política de Privacidade</a>
-    <a href="termos.html">Termos de Uso</a>
-  </div>
-
-  <a
-    class="btn-mobile"
-    href="https://wa.me/5561993236099"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Falar pelo WhatsApp
-  </a>
-
-</div>
 
 <main>
-
 <!-- ABERTURA -->
-
 <section class="hero">
-
-  <div class="hero-conteudo">
-
-    <div class="tag">
+<div class="hero-conteudo">
+<div class="tag">
       Avaliações
     </div>
-
-    <h1>
+<h1>
       Avaliar não é apenas medir.
-      <br>
-      <span>É compreender.</span>
-    </h1>
-
-    <p>
+      <br/>
+<span>É compreender.</span>
+</h1>
+<p>
       Uma avaliação cuidadosa ajuda a compreender como
       a criança ou o adolescente aprende, se comunica,
       organiza informações, responde às demandas e utiliza
       seus recursos em diferentes contextos.
     </p>
-
-  </div>
-
-</section>
-
+<a class="btn" href="#modalidades">Conheça as avaliações</a></div>
+<img alt="Imagem ilustrativa de atividade avaliativa infantil" fetchpriority="high" src="home-avaliacao.png"/></section>
 <!-- INTRODUÇÃO -->
-
 <section class="introducao">
-
-  <div>
-
-    <div class="subtitulo">
+<div>
+<div class="subtitulo">
       Compreensão individual
     </div>
-
-    <h2 class="titulo">
+<h2 class="titulo">
       Antes de definir caminhos,
       precisamos compreender o perfil.
     </h2>
-
-    <p class="descricao">
+<p class="descricao">
       A avaliação não se resume à aplicação de instrumentos.
       Ela integra história de desenvolvimento, informações
       da família, contexto escolar, observação clínica,
       desempenho nas tarefas e resultados obtidos por meio
       dos procedimentos pertinentes a cada avaliação.
     </p>
-
-    <br>
-
-    <p class="descricao">
+<br/>
+<p class="descricao">
       O objetivo é reunir informações relevantes para
       compreender potencialidades, dificuldades e necessidades
       e, a partir delas, orientar os próximos passos.
     </p>
-
-  </div>
-
-  <div class="intro-box">
-
-    <h3>
+</div>
+<div class="intro-box">
+<h3>
       Um retrato integrado, não apenas um resultado.
     </h3>
-
-    <p>
+<p>
       Resultados precisam ser interpretados dentro do contexto
       de cada criança ou adolescente. Por isso, diferentes
       fontes de informação são consideradas ao longo do processo.
     </p>
-
-  </div>
-
+</div>
 </section>
-
 <!-- TIPOS DE AVALIAÇÃO -->
-
-<section class="avaliacoes">
-
-  <div class="subtitulo">
+<section class="avaliacoes" id="modalidades">
+<div class="subtitulo">
     Modalidades de avaliação
   </div>
-
-  <h2 class="titulo">
+<h2 class="titulo">
     Diferentes perguntas exigem diferentes olhares.
   </h2>
-
-  <p class="descricao">
+<p class="descricao">
     A modalidade de avaliação é definida de acordo com
     a demanda apresentada e com os objetivos do processo.
   </p>
-
-  <div class="avaliacoes-grid">
-
-    <article class="avaliacao-card">
-
-      <div class="numero">01</div>
-
-      <h2>Avaliação Neuropsicológica</h2>
-
-      <p>
+<div class="avaliacoes-grid">
+<article class="avaliacao-card">
+<div class="numero">01</div>
+<h2>Avaliação Neuropsicológica</h2>
+<p>
         Investiga diferentes funções cognitivas e sua relação
         com o comportamento, a aprendizagem e o funcionamento
         cotidiano, considerando a idade e a demanda apresentada.
       </p>
-
-      <h3>Conforme o caso, pode investigar:</h3>
-
-      <ul>
-        <li>atenção;</li>
-        <li>memória;</li>
-        <li>funções executivas;</li>
-        <li>linguagem;</li>
-        <li>habilidades visuoespaciais;</li>
-        <li>raciocínio e resolução de problemas;</li>
-        <li>aprendizagem;</li>
-        <li>aspectos emocionais e comportamentais pertinentes à avaliação.</li>
-      </ul>
-
-    </article>
-
-    <article class="avaliacao-card">
-
-      <div class="numero">02</div>
-
-      <h2>Avaliação Psicopedagógica</h2>
-
-      <p>
+<h3>Conforme o caso, pode investigar:</h3>
+<ul>
+<li>atenção;</li>
+<li>memória;</li>
+<li>funções executivas;</li>
+<li>linguagem;</li>
+<li>habilidades visuoespaciais;</li>
+<li>raciocínio e resolução de problemas;</li>
+<li>aprendizagem;</li>
+<li>aspectos emocionais e comportamentais pertinentes à avaliação.</li>
+</ul>
+<p class="indicacao"><strong>Quando procurar:</strong> Dificuldades persistentes de atenção, memória, organização ou aprendizagem; investigação do perfil cognitivo e comportamental. Realizada por profissional de Psicologia habilitado.</p></article>
+<article class="avaliacao-card">
+<div class="numero">02</div>
+<h2>Avaliação Psicopedagógica</h2>
+<p>
         Busca compreender o processo de aprendizagem,
         identificando recursos já consolidados, dificuldades
         acadêmicas e estratégias utilizadas diante das tarefas.
       </p>
-
-      <h3>O processo pode contemplar:</h3>
-
-      <ul>
-        <li>leitura;</li>
-        <li>compreensão textual;</li>
-        <li>escrita e ortografia;</li>
-        <li>alfabetização;</li>
-        <li>raciocínio matemático;</li>
-        <li>estratégias de aprendizagem;</li>
-        <li>organização e autonomia acadêmica;</li>
-        <li>funções executivas relacionadas ao estudo.</li>
-      </ul>
-
-    </article>
-
-    <article class="avaliacao-card">
-
-      <div class="numero">03</div>
-
-      <h2>Avaliação de Linguagem e Aprendizagem</h2>
-
-      <p>
+<h3>O processo pode contemplar:</h3>
+<ul>
+<li>leitura;</li>
+<li>compreensão textual;</li>
+<li>escrita e ortografia;</li>
+<li>alfabetização;</li>
+<li>raciocínio matemático;</li>
+<li>estratégias de aprendizagem;</li>
+<li>organização e autonomia acadêmica;</li>
+<li>funções executivas relacionadas ao estudo.</li>
+</ul>
+<p class="indicacao"><strong>Quando procurar:</strong> Dificuldades na alfabetização, leitura, escrita, matemática ou organização dos estudos.</p></article>
+<article class="avaliacao-card">
+<div class="numero">03</div>
+<h2>Avaliação Fonoaudiológica</h2>
+<p>
         Investiga habilidades relacionadas à linguagem
         oral e escrita e sua participação nos processos
         de comunicação e aprendizagem.
       </p>
-
-      <h3>Conforme a demanda, pode envolver:</h3>
-
-      <ul>
-        <li>compreensão da linguagem;</li>
-        <li>expressão oral;</li>
-        <li>vocabulário;</li>
-        <li>organização linguística;</li>
-        <li>consciência fonológica;</li>
-        <li>leitura;</li>
-        <li>escrita;</li>
-        <li>habilidades linguísticas relacionadas à aprendizagem.</li>
-      </ul>
-
-    </article>
-
-    <article class="avaliacao-card">
-
-      <div class="numero">04</div>
-
-      <h2>Avaliação do Desenvolvimento</h2>
-
-      <p>
+<h3>Conforme a demanda, pode envolver:</h3>
+<ul>
+<li>compreensão da linguagem;</li>
+<li>expressão oral;</li>
+<li>vocabulário;</li>
+<li>organização linguística;</li>
+<li>consciência fonológica;</li>
+<li>leitura;</li>
+<li>escrita;</li>
+<li>habilidades linguísticas relacionadas à aprendizagem.</li>
+<li>produção dos sons da fala;</li><li>aspectos da fluência e da motricidade orofacial, quando pertinentes.</li></ul>
+<p class="indicacao"><strong>Quando procurar:</strong> Atrasos de fala ou linguagem, dificuldades de compreensão, comunicação, leitura ou escrita. Realizada por fonoaudiólogo habilitado.</p></article>
+<article class="avaliacao-card">
+<div class="numero">04</div>
+<h2>Avaliação do Desenvolvimento</h2>
+<p>
         Considera diferentes aspectos do desenvolvimento
         da criança ou adolescente, de acordo com a idade,
         a história e as questões que motivaram a procura.
       </p>
-
-      <h3>A análise pode considerar:</h3>
-
-      <ul>
-        <li>comunicação;</li>
-        <li>aprendizagem;</li>
-        <li>autonomia;</li>
-        <li>interação e participação social;</li>
-        <li>aspectos motores;</li>
-        <li>comportamento;</li>
-        <li>rotina familiar e escolar;</li>
-        <li>habilidades funcionais relevantes para o caso.</li>
-      </ul>
-
-    </article>
-
-  </div>
-
+<h3>A análise pode considerar:</h3>
+<ul>
+<li>comunicação;</li>
+<li>aprendizagem;</li>
+<li>autonomia;</li>
+<li>interação e participação social;</li>
+<li>aspectos motores;</li>
+<li>comportamento;</li>
+<li>rotina familiar e escolar;</li>
+<li>habilidades funcionais relevantes para o caso.</li>
+</ul>
+<p class="indicacao"><strong>Quando procurar:</strong> Preocupações com marcos do desenvolvimento, autonomia, interação ou participação nas atividades cotidianas.</p></article>
+</div>
 </section>
-
 <!-- PROCESSO -->
-
 <section class="processo">
-
-  <div class="subtitulo">
+<div class="subtitulo">
     Como acontece
   </div>
-
-  <h2 class="titulo">
+<h2 class="titulo">
     Avaliação é um processo.
   </h2>
-
-  <p class="descricao">
+<p class="descricao">
     As etapas podem variar conforme a modalidade e a
     necessidade de cada caso, mas o processo busca integrar
     informações de diferentes fontes.
   </p>
-
-  <div class="processo-grid">
-
-    <div class="etapa">
-      <div class="etapa-numero">1</div>
-      <h3>Entrevista</h3>
-      <p>
+<div class="processo-grid">
+<div class="etapa">
+<div class="etapa-numero">1</div>
+<h3>Entrevista</h3>
+<p>
         Compreensão da demanda, história de desenvolvimento,
         rotina, aprendizagem e principais preocupações.
       </p>
-    </div>
-
-    <div class="etapa">
-      <div class="etapa-numero">2</div>
-      <h3>Planejamento</h3>
-      <p>
-        Definição dos procedimentos e instrumentos adequados
-        aos objetivos da avaliação.
-      </p>
-    </div>
-
-    <div class="etapa">
-      <div class="etapa-numero">3</div>
-      <h3>Avaliação</h3>
-      <p>
+</div>
+<div class="etapa">
+<div class="etapa-numero">2</div>
+<h3>Planejamento</h3>
+<p>Definição dos procedimentos adequados e informação à família sobre etapas, prazo previsto e condições do processo.</p>
+</div>
+<div class="etapa">
+<div class="etapa-numero">3</div>
+<h3>Avaliação</h3>
+<p>
         Realização das sessões, observações e procedimentos
         pertinentes à modalidade escolhida.
       </p>
-    </div>
-
-    <div class="etapa">
-      <div class="etapa-numero">4</div>
-      <h3>Integração</h3>
-      <p>
+</div>
+<div class="etapa">
+<div class="etapa-numero">4</div>
+<h3>Integração</h3>
+<p>
         Análise conjunta das informações obtidas ao longo
         de todo o processo.
       </p>
-    </div>
-
-    <div class="etapa">
-      <div class="etapa-numero">5</div>
-      <h3>Devolutiva</h3>
-      <p>
-        Apresentação dos principais achados de forma
-        compreensível e contextualizada.
-      </p>
-    </div>
-
-    <div class="etapa">
-      <div class="etapa-numero">6</div>
-      <h3>Orientações</h3>
-      <p>
+</div>
+<div class="etapa">
+<div class="etapa-numero">5</div>
+<h3>Devolutiva</h3>
+<p>Devolutiva presencial, com explicação dos achados, esclarecimento de dúvidas e entrega do documento pertinente à modalidade de avaliação.</p>
+</div>
+<div class="etapa">
+<div class="etapa-numero">6</div>
+<h3>Orientações</h3>
+<p>
         Discussão dos próximos passos e das recomendações
         pertinentes às necessidades identificadas.
       </p>
-    </div>
-
-  </div>
-
+</div>
+</div>
 </section>
-
 <!-- QEEG -->
-
-<section class="qeeg">
-
-  <div>
-
-    <div class="subtitulo">
-      Recurso complementar
-    </div>
-
-    <h2 class="titulo">
-      Mapeamento por qEEG.
-    </h2>
-
-    <p class="descricao">
-      Quando houver indicação, o qEEG pode ser utilizado
-      como recurso complementar para registrar e analisar
-      quantitativamente características da atividade elétrica
-      cerebral.
-    </p>
-
-    <br>
-
-    <p class="descricao">
-      Essas informações precisam ser interpretadas dentro
-      do contexto clínico e em conjunto com outras fontes
-      de informação pertinentes ao caso.
-    </p>
-
-  </div>
-
-  <div class="qeeg-box">
-
-    <h3>
-      Um recurso complementar, não um diagnóstico isolado.
-    </h3>
-
-    <p>
-      O qEEG não deve ser interpretado de forma isolada
-      como confirmação de um transtorno ou condição.
-    </p>
-
-    <p>
-      Sua utilização depende da finalidade do procedimento,
-      da indicação e da integração dos dados com a avaliação
-      realizada pelos profissionais responsáveis.
-    </p>
-
-  </div>
-
-</section>
-
+<section class="qeeg"><div><div class="subtitulo">Recursos complementares</div><h2 class="titulo">Ciência a serviço da compreensão.</h2><p class="descricao">Recursos complementares podem ser considerados conforme a demanda, a indicação profissional e as normas aplicáveis.</p></div><div class="qeeg-box"><h3>O contexto vem primeiro.</h3><p>Nenhum recurso complementar substitui a avaliação clínica ou fundamenta, isoladamente, uma conclusão diagnóstica.</p></div></section>
 <!-- INTEGRAÇÃO -->
-
 <section class="integracao">
-
-  <div>
-
-    <div class="subtitulo">
+<div>
+<div class="subtitulo">
       Depois da avaliação
     </div>
-
-    <h2 class="titulo">
+<h2 class="titulo">
       Compreender para planejar.
     </h2>
-
-    <p class="descricao">
+<p class="descricao">
       A avaliação ganha sentido quando as informações
       obtidas ajudam a orientar decisões e estratégias
       compatíveis com as necessidades reais da criança
       ou adolescente.
     </p>
-
-    <br>
-
-    <p class="descricao">
+<br/>
+<p class="descricao">
       Conforme o caso, as orientações podem dialogar
       com família, escola e profissionais envolvidos
       no acompanhamento.
     </p>
-
-  </div>
-
-  <div class="integracao-box">
-
-    <h3>
+</div>
+<div class="integracao-box">
+<h3>
       O resultado não encerra o processo.
     </h3>
-
-    <p>
+<p>
       A partir da compreensão do perfil, podem ser discutidos
       objetivos, estratégias de intervenção, adaptações,
       acompanhamento e encaminhamentos pertinentes.
     </p>
-
-  </div>
-
+<p>Com autorização da família, as orientações pertinentes podem ser compartilhadas com a escola, respeitando o sigilo profissional.</p></div>
 </section>
-
 <!-- CTA -->
-
-<section class="cta">
-
-  <div class="subtitulo">
+<section class="direcao"><img alt="Vanessa Oliveira, diretora técnica" loading="lazy" src="vanessa-oliveira.jpg"/><div><div class="subtitulo">Direção técnica</div><h2 class="titulo">Vanessa Oliveira</h2><p class="descricao"><strong>Fonoaudióloga — CRFa 13925/5</strong></p><p class="descricao">Fonoaudióloga, psicopedagoga e pedagoga, com mais de 25 anos de atuação entre clínica e escola. Cada modalidade de avaliação é conduzida pelos profissionais habilitados em sua respectiva área.</p><br/><a class="btn" href="o-espaco.html">Conheça o Espaço</a></div></section><section class="cta">
+<div class="subtitulo">
     Avaliações
   </div>
-
-  <h2 class="titulo">
+<h2 class="titulo">
     Tem dúvidas sobre qual avaliação é indicada?
   </h2>
-
-  <p class="descricao">
+<p class="descricao">
     O primeiro contato permite compreender melhor
     a demanda e orientar a família sobre os próximos passos.
   </p>
-
-  <a
-    class="btn"
-    href="https://wa.me/5561993236099?text=Olá%2C%20gostaria%20de%20receber%20informações%20sobre%20as%20avaliações%20do%20Espaço%20Montessoriano."
-    target="_blank"
-    rel="noopener noreferrer"
-  >
+<a class="btn" href="https://wa.me/5561993236099?text=Olá%2C%20gostaria%20de%20receber%20informações%20sobre%20as%20avaliações%20do%20Espaço%20Montessoriano." rel="noopener noreferrer" target="_blank">
     Falar com nossa equipe
   </a>
-
-  <a
-    class="btn btn-claro"
-    href="especialidades.html"
-  >
+<a class="btn btn-claro" href="especialidades.html">
     Conhecer especialidades
   </a>
-
 </section>
-
 </main>
-
 <!-- RODAPÉ -->
-
 <footer>
-
-  <div class="footer-grid">
-
-    <div>
-
-      <h3>ESPAÇO MONTESSORIANO</h3>
-
-      <p>
-        Neurodesenvolvimento, aprendizagem,
-        Montessori e tecnologia.
-      </p>
-
-      <p>
-        Brasília — Distrito Federal
-      </p>
-
-      <p>
-        <a
-          href="https://wa.me/5561993236099"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          (61) 99323-6099
+<div class="footer-grid">
+<div>
+<h3>Espaço Montessoriano Vanessa Oliveira</h3>
+<p>Desenvolvimento infantil integrado. Compreender para desenvolver.</p>
+<p>
+        SEPS 712/912, Bloco I, Sala 312<br/>Edifício Pasteur I — Asa Sul<br/>Brasília — DF
+      </p><p>Direção técnica: Vanessa Oliveira — CRFa 13925/5.</p>
+<p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=-15.8158961%2C-47.9174868" rel="noopener noreferrer" style="display:inline-block;margin-top:10px;padding:9px 18px;border:1px solid #42bca8;border-radius:30px;color:#fff;font-weight:bold" target="_blank">Como chegar</a></p>
+</div>
+<div>
+<h3>Contato</h3><p><a href="mailto:contato@espacomontessoriano.com" style="overflow-wrap:anywhere">contato@espacomontessoriano.com</a></p>
+<p>
+<a href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
+          WhatsApp: (61) 99323-6099
         </a>
-      </p>
-
-    </div>
-
-    <div>
-
-      <h3>Conheça</h3>
-
-      <p><a href="o-espaco.html">O Espaço</a></p>
-      <p><a href="especialidades.html">Especialidades</a></p>
-      <p><a href="avaliacoes.html">Avaliações</a></p>
-      <p><a href="tecnologia.html">Tecnologia</a></p>
-
-    </div>
-
-    <div>
-
-      <h3>Integração</h3>
-
-      <p>
-        <a href="familia-escola.html">
-          Família e Escola
+</p>
+<p>
+<a href="https://www.instagram.com/espaco.montessoriano/" rel="noopener noreferrer" target="_blank">
+          @espaco.montessoriano
         </a>
-      </p>
-
-      <p>
-        <a href="formacao-consultoria.html">
-          Formação e Consultoria
-        </a>
-      </p>
-
-      <p>
-        <a href="aplicativo.html">
-          Aplicativo
-        </a>
-      </p>
-
-      <p>
-        <a href="contato.html">
-          Contato
-        </a>
-      </p>
-
-    </div>
-
-    <div>
-
-      <h3>Institucional</h3>
-
-      <p>
-        <a href="privacidade.html">
-          Política de Privacidade
-        </a>
-      </p>
-
-      <p>
-        <a href="termos.html">
-          Termos de Uso
-        </a>
-      </p>
-
-      <p>
-        <a
-          href="https://www.instagram.com/espaco.montessoriano/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Instagram
-        </a>
-      </p>
-
-      <p>
-        <a
-          href="https://app.espacomontessoriano.com"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Acessar aplicativo
-        </a>
-      </p>
-
-    </div>
-
-  </div>
-
-  <div class="copyright">
-    © 2026 Espaço Montessoriano.
-    Todos os direitos reservados.
-  </div>
-
+</p>
+</div>
+<div>
+<h3>Navegação</h3>
+<p><a href="o-espaco.html">O Espaço</a></p><p><a href="index.html#identidade">Missão, visão e valores</a></p>
+<p><a href="especialidades.html">Especialidades</a></p>
+<p><a href="avaliacoes.html">Avaliações</a></p>
+<p><a href="familia-escola.html">Família e Escola</a></p>
+<p><a href="index.html#recursos">Recursos complementares</a></p>
+<p><a href="formacao-consultoria.html">Formação e Consultoria</a></p>
+<p><a href="aplicativo.html">Aplicativo</a></p>
+<p><a href="contato.html">Contato</a></p>
+<p><a href="privacidade.html">Privacidade</a></p>
+<p><a href="termos.html">Termos de Uso</a></p>
+</div>
+</div>
+<div class="copyright">
+    © 2026 Espaço Montessoriano. Todos os direitos reservados.
+  <p>Imagens ilustrativas.</p></div>
 </footer>
-
 <!-- WHATSAPP FIXO -->
-
-<a
-  class="whatsapp"
-  href="https://wa.me/5561993236099"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Falar com o Espaço Montessoriano pelo WhatsApp"
->
+<a aria-label="Falar com o Espaço Montessoriano pelo WhatsApp" class="whatsapp" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
   WhatsApp
 </a>
-
-<script>
-  const abrirMenu = document.getElementById("abrirMenu");
-  const fecharMenu = document.getElementById("fecharMenu");
-  const menuMobile = document.getElementById("menuMobile");
-  const overlay = document.getElementById("overlay");
-  const linksMobile = document.querySelectorAll(".menu-mobile a");
-
-  function abrirNavegacao() {
-    menuMobile.classList.add("aberto");
-    overlay.classList.add("ativo");
-    document.body.classList.add("menu-aberto");
-
-    menuMobile.setAttribute("aria-hidden", "false");
-    abrirMenu.setAttribute("aria-expanded", "true");
-  }
-
-  function fecharNavegacao() {
-    menuMobile.classList.remove("aberto");
-    overlay.classList.remove("ativo");
-    document.body.classList.remove("menu-aberto");
-
-    menuMobile.setAttribute("aria-hidden", "true");
-    abrirMenu.setAttribute("aria-expanded", "false");
-  }
-
-  abrirMenu.addEventListener("click", abrirNavegacao);
-  fecharMenu.addEventListener("click", fecharNavegacao);
-  overlay.addEventListener("click", fecharNavegacao);
-
-  linksMobile.forEach(function(link) {
-    link.addEventListener("click", fecharNavegacao);
-  });
-
-  document.addEventListener("keydown", function(event) {
-    if (event.key === "Escape") {
-      fecharNavegacao();
-    }
-  });
-</script>
-
+<script>const toggle=document.querySelector('.menu-toggle'),menu=document.querySelector('#menu-principal');function closeMenu(){menu.querySelectorAll('details').forEach(d=>d.open=false);menu.classList.remove('aberto');toggle.setAttribute('aria-expanded','false')}toggle.addEventListener('click',()=>{const open=menu.classList.toggle('aberto');toggle.setAttribute('aria-expanded',String(open))});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));menu.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)menu.querySelectorAll('details').forEach(o=>{if(o!==d)o.open=false})}));document.addEventListener('click',e=>{if(!e.target.closest('nav'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});</script>
 </body>
 </html>
