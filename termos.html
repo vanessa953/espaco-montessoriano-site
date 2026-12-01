@@ -1,18 +1,12 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Termos de Uso | Espaço Montessoriano</title>
-
-  <meta
-    name="description"
-    content="Termos de Uso do site e dos ambientes digitais do Espaço Montessoriano."
-  >
-
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Termos de Uso | Espaço Montessoriano</title>
+<meta content="Termos de Uso do site e dos ambientes digitais do Espaço Montessoriano." name="description"/>
+<style>
     :root {
       --verde-escuro: #075f59;
       --verde: #087b70;
@@ -648,835 +642,470 @@
         transform: none;
       }
     }
-  </style>
-</head>
+  /* Cabeçalho definitivo: navegação agrupada e responsiva */
+nav{padding:10px 3%;flex-wrap:nowrap;gap:16px;min-height:96px}
+.logo{height:86px;max-width:260px;width:auto}
+.menu{flex:1;flex-wrap:nowrap;gap:clamp(8px,1vw,18px);min-width:0}
+.menu a,.menu summary{font-size:13px;color:var(--texto);white-space:nowrap}
+nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
+.menu-grupo{position:relative;flex-shrink:0}
+.menu-grupo summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:5px}
+.menu-grupo summary::-webkit-details-marker{display:none}
+.menu-grupo summary::after{content:'▾';color:var(--verde)}
+.menu-grupo[open] summary::after{content:'▴'}
+.submenu{position:absolute;top:calc(100% + 12px);left:0;min-width:245px;background:white;border:1px solid #dce9e4;border-radius:14px;padding:8px;box-shadow:0 12px 30px #173b3a22;z-index:1001}
+.submenu a{display:block;padding:10px 12px;border-radius:8px;white-space:normal}
+.submenu a:hover{background:var(--menta);color:var(--verde-escuro)}
+.menu a:focus-visible,.menu summary:focus-visible,.menu-toggle:focus-visible{outline:2px solid var(--verde);outline-offset:4px}
+@media(max-width:1450px){nav{flex-wrap:wrap;gap:12px}.menu-toggle{display:block;margin-left:auto}.menu{display:none;flex-basis:100%;order:5;max-height:65vh;overflow:auto}.menu.aberto{display:flex;flex-direction:column;align-items:stretch}.menu a,.menu summary{padding:10px 12px}.submenu{position:static;box-shadow:none;margin:4px 12px;min-width:0}.submenu a{padding-left:18px}}
+@media(max-width:600px){nav{min-height:76px;padding:8px 4%}.logo{height:62px;max-width:210px}nav>.btn{display:none}}
 
+
+/* Revisão de navegação */
+nav{padding:10px 3%;flex-wrap:nowrap;gap:12px;min-height:90px}nav .logo{height:72px;width:auto;max-width:220px}nav .menu{display:flex;flex:1;align-items:center;justify-content:center;gap:12px;flex-wrap:nowrap;min-width:0}nav .menu a,nav .menu summary{font-size:13px;color:#173b3a;white-space:nowrap}nav .menu-grupo{position:relative}nav summary{cursor:pointer;list-style:none}nav summary::-webkit-details-marker{display:none}nav .submenu{position:absolute;top:100%;left:0;min-width:270px;background:white;border:1px solid #dce9e4;border-radius:14px;padding:8px;box-shadow:0 12px 30px #173b3a22;z-index:1001}nav .submenu a{display:block;white-space:normal;padding:10px 12px}nav .menu-toggle{display:none}nav .idiomas{white-space:nowrap}nav>.btn{white-space:nowrap;flex-shrink:0}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #087b70;outline-offset:4px}nav .menu a[aria-current=page]{font-weight:bold;color:#075f59}.revisao-botoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.revisao-botoes .btn{margin:0;white-space:normal}.app-real{margin:0;padding:24px;min-width:0}.app-real img{display:block;width:auto;max-width:100%;height:auto;max-height:620px;margin:auto;border-radius:16px}.app-real figcaption{font-size:14px;margin-top:12px;color:#60706e}footer a{overflow-wrap:anywhere}@media(max-width:1600px){nav{flex-wrap:wrap}nav .menu-toggle{display:block;margin-left:auto}nav .menu{display:none;flex-basis:100%;order:5;max-height:65vh;overflow:auto}nav .menu.aberto{display:flex;flex-direction:column;align-items:stretch}nav .menu a,nav .menu summary{padding:10px 12px}nav .submenu{position:static;min-width:0;box-shadow:none}nav .idiomas{padding:10px}}@media(max-width:600px){nav .logo{height:56px;max-width:180px}nav>.btn{display:none}.app-real{padding:14px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Seletor de idioma sempre visível, independente do menu */
+nav .idiomas-fixos{display:flex;align-items:center;gap:5px;flex-shrink:0;padding:0;margin-left:auto;white-space:nowrap;color:#60706e;font-size:13px;order:2}
+nav .idiomas-fixos a{display:inline-flex;align-items:center;justify-content:center;min-height:36px;min-width:32px;padding:5px 7px;border-radius:8px;color:#075f59;font-weight:700}
+nav .idiomas-fixos a[lang=en]{background:#075f59;color:#fff}
+nav .marca{order:0}nav .menu{order:1}nav .menu-toggle{order:3;margin-left:0}nav>.btn{order:4}
+@media(max-width:1600px){nav .menu{order:5}nav .idiomas-fixos{padding:0}}
+@media(max-width:600px){nav{gap:8px}nav .logo{max-width:clamp(105px,35vw,180px);height:auto;max-height:56px}nav .menu-toggle{font-size:12px;padding:8px}nav .idiomas-fixos{gap:2px}nav .idiomas-fixos a{min-width:28px;padding:4px}}
+
+nav .menu-toggle{width:auto;height:auto;border-radius:12px;padding:10px;color:var(--verde-escuro);font-weight:bold}.reveal{opacity:1;transform:none}.bloco a{color:var(--verde-escuro);text-decoration:underline;overflow-wrap:anywhere}.sumario{max-height:75vh;overflow:auto}.bloco:hover{transform:none}@media(max-width:1100px){.sumario{max-height:none}}</style>
+<link href="https://www.espacomontessoriano.com/termos.html" rel="canonical"/></head>
 <body>
-
 <nav>
-
-  <a
-    class="marca"
-    href="index.html"
-    aria-label="Espaço Montessoriano - Início"
-  >
-    <img
-      src="logo-espaco-montessoriano.jpg"
-      alt="Espaço Montessoriano"
-      class="logo"
-    >
+<a aria-label="Espaço Montessoriano - Início" class="marca" href="index.html">
+<img alt="Espaço Montessoriano" class="logo" decoding="async" src="logo-espaco-montessoriano.jpg"/>
+</a>
+<span aria-label="Idioma do site" class="idiomas idiomas-fixos" role="group"><a aria-label="Português" href="index.html" lang="pt-BR">PT</a><span aria-hidden="true">|</span><a aria-label="English" href="en.html" hreflang="en" lang="en">EN</a></span><button aria-controls="menu-principal" aria-expanded="false" class="menu-toggle" type="button">☰ Menu</button><div class="menu" id="menu-principal"><a class="" href="index.html">Início</a><a class="" href="o-espaco.html">O Espaço</a><details class="menu-grupo"><summary>Atendimentos</summary><div class="submenu"><a class="" href="avaliacoes.html">Avaliações</a><a class="" href="especialidades.html">Especialidades e acompanhamento integrado</a><a class="" href="familia-escola.html">Família e Escola</a><a class="" href="tecnologia.html">Neurodesenvolvimento e Tecnologia</a><a class="" href="tecnologia.html#evidencias">Evidências e Artigos Científicos</a></div></details><details class="menu-grupo"><summary>Programas</summary><div class="submenu"><a class="" href="expedicao-de-ferias.html">Expedição de Férias</a><a class="" href="contraturno.html">Contraturno Bilíngue Montessori</a><a class="" href="habilidades-sociais.html">Conectar — Habilidades Sociais</a></div></details><details class="menu-grupo"><summary>Formação</summary><div class="submenu"><a class="" href="cursos-formacoes.html">Cursos e Formações</a><a class="" href="formacao-consultoria.html">Consultoria e Supervisão</a></div></details><a class="" href="aplicativo.html">Plataforma Digital</a><a class="" href="imprensa.html">Imprensa</a><a class="" href="contato.html">Contato</a></div>
+<a class="btn" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
+    Agende uma conversa
   </a>
-
-  <div class="menu">
-    <a href="index.html">Início</a>
-    <a href="o-espaco.html">O Espaço</a>
-    <a href="especialidades.html">Especialidades</a>
-    <a href="avaliacoes.html">Avaliações</a>
-    <a href="tecnologia.html">Tecnologia</a>
-    <a href="familia-escola.html">Família e Escola</a>
-    <a href="formacao-consultoria.html">Formação</a>
-    <a href="aplicativo.html">Aplicativo</a>
-    <a href="contato.html">Contato</a>
-  </div>
-
-  <div class="acoes-nav">
-
-    <a
-      class="btn"
-      href="https://wa.me/5561993236099"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Fale conosco
-    </a>
-
-    <button
-      class="menu-toggle"
-      id="abrirMenu"
-      type="button"
-      aria-label="Abrir menu"
-      aria-expanded="false"
-      aria-controls="menuMobile"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-  </div>
-
 </nav>
 
-<div class="overlay" id="overlay"></div>
-
-<div
-  class="menu-mobile"
-  id="menuMobile"
-  aria-hidden="true"
->
-
-  <div class="menu-mobile-topo">
-
-    <img
-      src="logo-espaco-montessoriano.jpg"
-      alt="Espaço Montessoriano"
-    >
-
-    <button
-      class="fechar-menu"
-      id="fecharMenu"
-      type="button"
-      aria-label="Fechar menu"
-    >
-      ×
-    </button>
-
-  </div>
-
-  <div class="menu-mobile-links">
-    <a href="index.html">Início</a>
-    <a href="o-espaco.html">O Espaço</a>
-    <a href="especialidades.html">Especialidades</a>
-    <a href="avaliacoes.html">Avaliações</a>
-    <a href="tecnologia.html">Neurodesenvolvimento e Tecnologia</a>
-    <a href="familia-escola.html">Família e Escola</a>
-    <a href="formacao-consultoria.html">Formação e Consultoria</a>
-    <a href="aplicativo.html">Aplicativo</a>
-    <a href="contato.html">Contato</a>
-    <a href="privacidade.html">Política de Privacidade</a>
-    <a href="termos.html">Termos de Uso</a>
-  </div>
-
-  <a
-    class="btn-mobile"
-    href="https://wa.me/5561993236099"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Falar pelo WhatsApp
-  </a>
-
-</div>
 
 <main>
-
 <section class="hero">
-
-  <div class="hero-conteudo">
-
-    <div class="tag">
+<div class="hero-conteudo">
+<div class="tag">
       Uso responsável dos nossos ambientes digitais
     </div>
-
-    <h1>
+<h1>
       Termos de
       <span>Uso</span>
-    </h1>
-
-    <p>
+</h1>
+<p>
       Estes Termos apresentam as condições gerais para
       utilização do site, dos conteúdos institucionais
       e dos recursos digitais disponibilizados pelo
       Espaço Montessoriano.
     </p>
-
-    <div class="versao">
-      Versão publicada em setembro de 2026
-    </div>
-
-  </div>
-
+<div class="versao">Revisão: novembro de 2026</div>
+</div>
 </section>
-
 <div class="layout">
-
-  <aside class="sumario">
-
-    <h2>Nestes Termos</h2>
-
-    <a href="#aceitacao">1. Aceitação</a>
-    <a href="#finalidade">2. Finalidade do site</a>
-    <a href="#informacoes">3. Conteúdo informativo</a>
-    <a href="#saude">4. Informações sobre saúde</a>
-    <a href="#avaliacoes">5. Avaliações e intervenções</a>
-    <a href="#resultados">6. Resultados individuais</a>
-    <a href="#uso">7. Uso adequado</a>
-    <a href="#propriedade">8. Propriedade intelectual</a>
-    <a href="#externos">9. Links externos</a>
-    <a href="#aplicativo">10. Aplicativo</a>
-    <a href="#comunicacao">11. WhatsApp e comunicação</a>
-    <a href="#servicos">12. Serviços contratados</a>
-    <a href="#menores">13. Crianças e adolescentes</a>
-    <a href="#privacidade">14. Privacidade</a>
-    <a href="#disponibilidade">15. Disponibilidade</a>
-    <a href="#alteracoes">16. Alterações</a>
-    <a href="#contato">17. Contato</a>
-
-  </aside>
-
-  <div class="conteudo">
-
-    <section class="bloco reveal" id="aceitacao">
-
-      <div class="numero">01</div>
-
-      <h2>Aceitação dos Termos</h2>
-
-      <p>
+<aside class="sumario">
+<h2>Nestes Termos</h2>
+<a href="#aceitacao">1. Aceitação</a>
+<a href="#finalidade">2. Finalidade do site</a>
+<a href="#informacoes">3. Conteúdo informativo</a>
+<a href="#saude">4. Informações sobre saúde</a>
+<a href="#avaliacoes">5. Avaliações e intervenções</a>
+<a href="#resultados">6. Resultados individuais</a>
+<a href="#uso">7. Uso adequado</a>
+<a href="#propriedade">8. Propriedade intelectual</a>
+<a href="#externos">9. Links externos</a>
+<a href="#aplicativo">10. Aplicativo</a>
+<a href="#comunicacao">11. WhatsApp e comunicação</a>
+<a href="#servicos">12. Serviços contratados</a>
+<a href="#menores">13. Crianças e adolescentes</a>
+<a href="#privacidade">14. Privacidade</a>
+<a href="#disponibilidade">15. Disponibilidade</a>
+<a href="#alteracoes">16. Alterações</a>
+<a href="#contato">17. Contato</a>
+<a href="#ia">18. Recursos de inteligência artificial</a><a href="#legislacao">19. Legislação e resolução de dúvidas</a></aside>
+<div class="conteudo">
+<section class="bloco reveal" id="aceitacao">
+<div class="numero">01</div>
+<h2>Aceitação dos Termos</h2>
+<p>
         Ao acessar e utilizar este site, o usuário declara
         estar ciente destes Termos de Uso e das condições
         aplicáveis à utilização dos conteúdos e recursos
         disponibilizados.
       </p>
-
-      <p>
+<p>
         Caso não concorde com alguma disposição,
         o usuário poderá interromper a utilização
         do site.
       </p>
-
-    </section>
-
-    <section class="bloco reveal" id="finalidade">
-
-      <div class="numero">02</div>
-
-      <h2>Finalidade do site</h2>
-
-      <p>
+<p>A navegação não equivale a consentimento para tratamento de dados pessoais nem substitui a contratação específica de serviços. Estes termos não restringem direitos assegurados pela legislação aplicável.</p></section>
+<section class="bloco reveal" id="finalidade">
+<div class="numero">02</div>
+<h2>Finalidade do site</h2>
+<p>
         O site do Espaço Montessoriano possui finalidade
         institucional e informativa.
       </p>
-
-      <p>
+<p>
         Seu objetivo é apresentar informações sobre
         o Espaço, áreas de atuação, especialidades,
         avaliações, tecnologia, integração entre
         família e escola, formação, consultoria,
         aplicativo e canais de contato.
       </p>
-
-    </section>
-
-    <section class="bloco reveal" id="informacoes">
-
-      <div class="numero">03</div>
-
-      <h2>Conteúdo informativo</h2>
-
-      <p>
+<p>A página em inglês tem finalidade institucional. A apresentação de programas bilíngues não implica oferta de atendimento clínico em inglês.</p></section>
+<section class="bloco reveal" id="informacoes">
+<div class="numero">03</div>
+<h2>Conteúdo informativo</h2>
+<p>
         Os conteúdos disponibilizados no site têm caráter
         geral e não devem ser interpretados isoladamente
         como avaliação individual, diagnóstico,
         prescrição ou orientação profissional
         personalizada.
       </p>
-
-      <div class="destaque">
+<div class="destaque">
         Informações apresentadas em páginas institucionais
         não substituem a análise individualizada realizada
         por profissional habilitado quando ela for necessária.
       </div>
-
-    </section>
-
-    <section class="bloco atencao reveal" id="saude">
-
-      <div class="numero">04</div>
-
-      <h2>Informações relacionadas à saúde e ao desenvolvimento</h2>
-
-      <p>
+</section>
+<section class="bloco atencao reveal" id="saude">
+<div class="numero">04</div>
+<h2>Informações relacionadas à saúde e ao desenvolvimento</h2>
+<p>
         O site pode apresentar informações relacionadas
         ao desenvolvimento, aprendizagem, comportamento,
         linguagem, neurodesenvolvimento e áreas correlatas.
       </p>
-
-      <p>
+<p>
         Esses conteúdos são apresentados para fins
         institucionais e educativos e não devem ser
         utilizados como substitutos de avaliação,
         diagnóstico, tratamento ou acompanhamento
         individualizado.
       </p>
-
-      <div class="destaque">
+<div class="destaque">
         Decisões relacionadas à saúde, desenvolvimento
         ou intervenção devem considerar a situação
         individual e a atuação dos profissionais
         habilitados envolvidos.
       </div>
-
-    </section>
-
-    <section class="bloco reveal" id="avaliacoes">
-
-      <div class="numero">05</div>
-
-      <h2>Avaliações e intervenções</h2>
-
-      <p>
+<p>Os canais digitais não são serviços de urgência ou emergência. Em emergência médica, procure atendimento imediato ou ligue 192 (SAMU).</p></section>
+<section class="bloco reveal" id="avaliacoes">
+<div class="numero">05</div>
+<h2>Avaliações e intervenções</h2>
+<p>
         A indicação de avaliações, intervenções,
         recursos ou estratégias depende da análise
         individual de cada caso.
       </p>
-
-      <p>
+<p>
         A descrição de um serviço neste site não significa
         que ele seja automaticamente indicado para toda
         criança ou adolescente que apresente determinada
         dificuldade, condição ou diagnóstico.
       </p>
-
-      <p>
+<p>
         Quando aplicável, a definição do processo de
         acompanhamento considera necessidades individuais,
         objetivos, informações disponíveis e critérios
         profissionais pertinentes.
       </p>
-
-    </section>
-
-    <section class="bloco reveal" id="resultados">
-
-      <div class="numero">06</div>
-
-      <h2>Resultados são individuais</h2>
-
-      <p>
+<p>Recursos tecnológicos complementares dependem de avaliação individual, evidências disponíveis, segurança e habilitação profissional. Aplicações investigadas em pesquisas não equivalem a indicações terapêuticas estabelecidas.</p></section>
+<section class="bloco reveal" id="resultados">
+<div class="numero">06</div>
+<h2>Resultados são individuais</h2>
+<p>
         O desenvolvimento humano é influenciado por
         múltiplos fatores e pode ocorrer de maneiras
         diferentes entre indivíduos.
       </p>
-
-      <p>
+<p>
         A apresentação de métodos, recursos, tecnologias
         ou modalidades de acompanhamento não representa
         promessa ou garantia de resultado específico.
       </p>
-
-    </section>
-
-    <section class="bloco reveal" id="uso">
-
-      <div class="numero">07</div>
-
-      <h2>Uso adequado do site</h2>
-
-      <p>
+</section>
+<section class="bloco reveal" id="uso">
+<div class="numero">07</div>
+<h2>Uso adequado do site</h2>
+<p>
         O usuário compromete-se a utilizar o site e
         seus recursos de forma lícita e compatível
         com suas finalidades.
       </p>
-
-      <p>Não é permitido, entre outras condutas:</p>
-
-      <ul>
-        <li>
+<p>Não é permitido, entre outras condutas:</p>
+<ul>
+<li>
           utilizar o site para práticas ilícitas ou
           que violem direitos de terceiros;
         </li>
-
-        <li>
+<li>
           tentar interferir indevidamente no funcionamento
           dos recursos digitais;
         </li>
-
-        <li>
+<li>
           utilizar conteúdos de forma que viole direitos
           autorais ou outros direitos aplicáveis;
         </li>
-
-        <li>
+<li>
           apresentar conteúdo institucional do Espaço
           Montessoriano como se fosse de autoria própria.
         </li>
-      </ul>
-
-    </section>
-
-    <section class="bloco reveal" id="propriedade">
-
-      <div class="numero">08</div>
-
-      <h2>Propriedade intelectual</h2>
-
-      <p>
+</ul>
+<p>É vedado tentar acessar contas ou prontuários de terceiros sem autorização, inserir dados falsos, distribuir código malicioso ou divulgar informações confidenciais obtidas no ambiente restrito.</p></section>
+<section class="bloco reveal" id="propriedade">
+<div class="numero">08</div>
+<h2>Propriedade intelectual</h2>
+<p>
         A identidade visual, marca, textos, materiais,
         organização de conteúdo e demais elementos
         disponibilizados pelo Espaço Montessoriano
         podem estar protegidos pela legislação aplicável.
       </p>
-
-      <p>
+<p>
         O acesso público ao site não implica transferência
         de direitos de propriedade intelectual nem
         autorização automática para reprodução,
         modificação ou exploração comercial de seus
         conteúdos.
       </p>
-
-      <p>
+<p>
         Eventuais usos permitidos por lei permanecem
         sujeitos aos limites da legislação aplicável.
       </p>
-
-    </section>
-
-    <section class="bloco reveal" id="externos">
-
-      <div class="numero">09</div>
-
-      <h2>Links e serviços externos</h2>
-
-      <p>
+</section>
+<section class="bloco reveal" id="externos">
+<div class="numero">09</div>
+<h2>Links e serviços externos</h2>
+<p>
         O site pode conter links que direcionam para
         plataformas ou serviços externos, como WhatsApp,
         Instagram e outros ambientes digitais.
       </p>
-
-      <p>
+<p>
         Ao acessar esses serviços, o usuário também
         poderá estar sujeito aos respectivos termos,
         políticas e práticas da plataforma externa.
       </p>
-
-    </section>
-
-    <section class="bloco reveal" id="aplicativo">
-
-      <div class="numero">10</div>
-
-      <h2>Aplicativo do Espaço Montessoriano</h2>
-
-      <p>
+</section>
+<section class="bloco reveal" id="aplicativo">
+<div class="numero">10</div>
+<h2>Plataforma Digital Espaço Montessoriano</h2>
+<p>
         O Espaço Montessoriano disponibiliza um ambiente
         digital destinado a apoiar a organização e a
         continuidade do acompanhamento.
       </p>
-
-      <p>
+<p>
         Conforme os recursos disponíveis e o perfil
         de acesso, o aplicativo pode contemplar
         funcionalidades relacionadas a:
       </p>
-
-      <ul>
-        <li>agenda;</li>
-        <li>confirmação e desmarcação de atendimentos;</li>
-        <li>registros de atendimentos;</li>
-        <li>acompanhamento da evolução;</li>
-        <li>relatórios;</li>
-        <li>comunicação entre clínica, família e escola;</li>
-        <li>cadastro e informações iniciais ou anamnese;</li>
-        <li>avaliação.</li>
-      </ul>
-
-      <p>
+<ul>
+<li>agenda;</li>
+<li>confirmação e desmarcação de atendimentos;</li>
+<li>registros de atendimentos;</li>
+<li>acompanhamento da evolução;</li>
+<li>relatórios;</li>
+<li>comunicação entre clínica, família e escola;</li>
+<li>cadastro e informações iniciais ou anamnese;</li>
+<li>avaliação.</li>
+</ul>
+<p>
         O aplicativo pode ser acessado em
-        <strong>app.espacomontessoriano.com</strong>.
+        <a href="https://app.espacomontessoriano.com">app.espacomontessoriano.com</a>.
       </p>
-
-      <div class="destaque">
+<div class="destaque">
         O acesso ao ambiente digital deve ser realizado
         de forma responsável. Dados de acesso não devem
         ser compartilhados indevidamente com terceiros.
       </div>
-
-    </section>
-
-    <section class="bloco reveal" id="comunicacao">
-
-      <div class="numero">11</div>
-
-      <h2>WhatsApp e outros canais de comunicação</h2>
-
-      <p>
+<p>Os perfis de clínica e gestão, profissionais, famílias e escolas possuem finalidades distintas. Cada usuário deve utilizar somente o acesso autorizado, preservar suas credenciais e comunicar suspeitas de acesso indevido. A autorização para acesso escolar deve respeitar a finalidade pedagógica, o sigilo profissional e os limites do compartilhamento. Registros clínicos devem ser realizados e revisados pelos profissionais responsáveis.</p></section>
+<section class="bloco reveal" id="comunicacao">
+<div class="numero">11</div>
+<h2>WhatsApp e outros canais de comunicação</h2>
+<p>
         O WhatsApp e outros canais disponibilizados
         pelo Espaço Montessoriano podem ser utilizados
         para comunicação, solicitação de informações
         e direcionamentos relacionados aos serviços.
       </p>
-
-      <p>
+<p>
         O envio de uma mensagem não significa,
         por si só, contratação de serviço, confirmação
         de atendimento ou estabelecimento automático
         de relação profissional.
       </p>
-
-      <p>
+<p>
         Informações sensíveis devem ser compartilhadas
         apenas quando pertinentes e pelos meios adequados
         ao contexto.
       </p>
-
-    </section>
-
-    <section class="bloco reveal" id="servicos">
-
-      <div class="numero">12</div>
-
-      <h2>Serviços contratados</h2>
-
-      <p>
+<p>Não envie senhas, prontuários completos ou documentos sensíveis por canais públicos. Mensagens não substituem atendimento profissional nem garantem resposta imediata.</p></section>
+<section class="bloco reveal" id="servicos">
+<div class="numero">12</div>
+<h2>Serviços contratados</h2>
+<p>
         A contratação efetiva de atendimentos,
         avaliações, programas, formações, consultorias
         ou outros serviços poderá estar sujeita a
         condições específicas apresentadas no momento
         da contratação.
       </p>
-
-      <p>
+<p>
         Essas condições podem contemplar, conforme
         o serviço, aspectos como agenda, frequência,
         valores, pagamentos, cancelamentos, reposições,
         responsabilidades e outras regras operacionais.
       </p>
-
-      <div class="destaque">
+<div class="destaque">
         Em caso de diferença entre uma informação geral
         do site e as condições específicas formalizadas
         para determinado serviço, devem ser consideradas
         as condições aplicáveis à contratação realizada,
         observada a legislação pertinente.
       </div>
-
-    </section>
-
-    <section class="bloco atencao reveal" id="menores">
-
-      <div class="numero">13</div>
-
-      <h2>Crianças e adolescentes</h2>
-
-      <p>
+<p>Valores, frequência, faltas, reposições e cancelamentos devem ser informados antes da contratação. Permanecem preservados os direitos legais do consumidor, inclusive quanto à informação, oferta e arrependimento quando aplicável.</p></section>
+<section class="bloco atencao reveal" id="menores">
+<div class="numero">13</div>
+<h2>Crianças e adolescentes</h2>
+<p>
         O Espaço Montessoriano desenvolve atividades
         voltadas também a crianças e adolescentes.
       </p>
-
-      <p>
+<p>
         A participação dos pais ou responsáveis legais
         pode ser necessária em diferentes etapas,
         especialmente em cadastros, autorizações,
         contratação de serviços, fornecimento de
         informações e acompanhamento.
       </p>
-
-      <div class="destaque">
+<div class="destaque">
         O melhor interesse da criança e do adolescente
         deve orientar os procedimentos relacionados
         aos serviços e ao tratamento de seus dados
         pessoais.
       </div>
-
-    </section>
-
-    <section class="bloco reveal" id="privacidade">
-
-      <div class="numero">14</div>
-
-      <h2>Privacidade e proteção de dados</h2>
-
-      <p>
+<p>O acesso de responsáveis e terceiros deve respeitar a representação legal, o melhor interesse, a privacidade e o sigilo aplicáveis à criança ou ao adolescente.</p></section>
+<section class="bloco reveal" id="privacidade">
+<div class="numero">14</div>
+<h2>Privacidade e proteção de dados</h2>
+<p>
         O tratamento de dados pessoais relacionado
         ao site, aos serviços e aos ambientes digitais
         deve observar a legislação aplicável.
       </p>
-
-      <p>
+<p>
         Para compreender melhor as diretrizes gerais
         relacionadas ao tratamento de dados pessoais,
         consulte nossa
-        <a
-          href="privacidade.html"
-          style="color:#087b70;font-weight:bold;"
-        >
+        <a href="privacidade.html" style="color:#087b70;font-weight:bold;">
           Política de Privacidade
         </a>.
       </p>
-
-    </section>
-
-    <section class="bloco reveal" id="disponibilidade">
-
-      <div class="numero">15</div>
-
-      <h2>Disponibilidade dos ambientes digitais</h2>
-
-      <p>
+</section>
+<section class="bloco reveal" id="disponibilidade">
+<div class="numero">15</div>
+<h2>Disponibilidade dos ambientes digitais</h2>
+<p>
         O site e outros recursos digitais podem passar
         por atualizações, manutenções ou alterações
         técnicas.
       </p>
-
-      <p>
+<p>
         Por esse motivo, determinados recursos podem
         sofrer interrupções ou indisponibilidades
         temporárias.
       </p>
-
-      <p>
+<p>
         O Espaço Montessoriano poderá realizar ajustes
         necessários ao funcionamento, organização e
         evolução de seus ambientes digitais.
       </p>
-
-    </section>
-
-    <section class="bloco reveal" id="alteracoes">
-
-      <div class="numero">16</div>
-
-      <h2>Alterações destes Termos</h2>
-
-      <p>
+<p>Em caso de indisponibilidade, utilize os canais oficiais para solicitar orientações. Interrupções técnicas não afastam responsabilidades previstas em lei.</p></section>
+<section class="bloco reveal" id="alteracoes">
+<div class="numero">16</div>
+<h2>Alterações destes Termos</h2>
+<p>
         Estes Termos de Uso poderão ser atualizados
         para refletir alterações nos serviços,
         conteúdos, recursos digitais, processos
         ou requisitos aplicáveis.
       </p>
-
-      <p>
+<p>
         A versão disponibilizada nesta página representa
         a versão pública vigente no site.
       </p>
-
-    </section>
-
-    <section class="bloco reveal" id="contato">
-
-      <div class="numero">17</div>
-
-      <h2>Contato</h2>
-
-      <p>
+<p>Alterações relevantes serão informadas por meios adequados quando necessário. Mudanças não afastam direitos adquiridos nem modificam automaticamente contratos já celebrados.</p></section>
+<section class="bloco reveal" id="contato">
+<div class="numero">17</div>
+<h2>Contato</h2>
+<p>
         Para dúvidas sobre estes Termos de Uso ou
         para obter informações sobre o
         Espaço Montessoriano, utilize os canais
         oficiais disponibilizados no site.
       </p>
-
-      <p>
+<p>
         WhatsApp:
         <strong>(61) 99323-6099</strong>.
       </p>
-
-      <p>
+<p>
         Brasília — Distrito Federal.
       </p>
-
-    </section>
-
-    <div class="contato-final reveal">
-
-      <h2>
+<p>E-mail: contato@espacomontessoriano.com. Endereço: SEPS 712/912, Bloco I, Sala 312, Edifício Pasteur I — Asa Sul, Brasília — DF.</p></section>
+<section class="bloco reveal" id="ia"><div class="numero">18</div><h2>Recursos de inteligência artificial</h2><p>Quando utilizados recursos de inteligência artificial para apoio à elaboração de registros ou relatórios, seus resultados devem ser revisados por profissional responsável. Não substituem avaliação, diagnóstico ou decisão clínica. O tratamento de dados deve observar a Política de Privacidade, o sigilo e a legislação aplicável.</p></section><section class="bloco reveal" id="legislacao"><div class="numero">19</div><h2>Legislação e resolução de dúvidas</h2><p>Aplicam-se as normas brasileiras pertinentes, incluindo o Código de Defesa do Consumidor, a Lei Geral de Proteção de Dados Pessoais e o Marco Civil da Internet, conforme o caso. O usuário pode procurar os canais oficiais para esclarecimentos, sem prejuízo do acesso aos órgãos competentes e ao Poder Judiciário.</p></section><div class="contato-final reveal">
+<h2>
         Ficou com alguma dúvida?
       </h2>
-
-      <p>
+<p>
         Entre em contato com o Espaço Montessoriano
         pelos nossos canais oficiais.
       </p>
-
-      <a
-        class="btn"
-        href="https://wa.me/5561993236099?text=Olá%2C%20gostaria%20de%20esclarecer%20uma%20dúvida%20sobre%20o%20site%20do%20Espaço%20Montessoriano."
-        target="_blank"
-        rel="noopener noreferrer"
-      >
+<a class="btn" href="https://wa.me/5561993236099?text=Olá%2C%20gostaria%20de%20esclarecer%20uma%20dúvida%20sobre%20o%20site%20do%20Espaço%20Montessoriano." rel="noopener noreferrer" target="_blank">
         Falar pelo WhatsApp
       </a>
-
-    </div>
-
-  </div>
-
 </div>
-
+</div>
+</div>
 </main>
-
 <footer>
-
-  <div class="footer-grid">
-
-    <div>
-
-      <h3>ESPAÇO MONTESSORIANO</h3>
-
-      <p>
-        Neurodesenvolvimento, aprendizagem,
-        Montessori e tecnologia.
-      </p>
-
-      <p>
-        Brasília — Distrito Federal
-      </p>
-
-      <p>
-        <a
-          href="https://wa.me/5561993236099"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          (61) 99323-6099
+<div class="footer-grid">
+<div>
+<h3>Espaço Montessoriano Vanessa Oliveira</h3>
+<p>Desenvolvimento infantil integrado. Compreender para desenvolver.</p>
+<p>
+        SEPS 712/912, Bloco I, Sala 312<br/>Edifício Pasteur I — Asa Sul<br/>Brasília — DF
+      </p><p>Direção técnica: Vanessa Oliveira — CRFa 13925/5.</p>
+<p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=-15.8158961%2C-47.9174868" rel="noopener noreferrer" style="display:inline-block;margin-top:10px;padding:9px 18px;border:1px solid #42bca8;border-radius:30px;color:#fff;font-weight:bold" target="_blank">Como chegar</a></p>
+</div>
+<div>
+<h3>Contato</h3><p><a href="mailto:contato@espacomontessoriano.com" style="overflow-wrap:anywhere">contato@espacomontessoriano.com</a></p>
+<p>
+<a href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
+          WhatsApp: (61) 99323-6099
         </a>
-      </p>
-
-    </div>
-
-    <div>
-
-      <h3>Conheça</h3>
-
-      <p><a href="o-espaco.html">O Espaço</a></p>
-      <p><a href="especialidades.html">Especialidades</a></p>
-      <p><a href="avaliacoes.html">Avaliações</a></p>
-      <p><a href="tecnologia.html">Tecnologia</a></p>
-
-    </div>
-
-    <div>
-
-      <h3>Integração</h3>
-
-      <p><a href="familia-escola.html">Família e Escola</a></p>
-      <p><a href="formacao-consultoria.html">Formação e Consultoria</a></p>
-      <p><a href="aplicativo.html">Aplicativo</a></p>
-      <p><a href="contato.html">Contato</a></p>
-
-    </div>
-
-    <div>
-
-      <h3>Institucional</h3>
-
-      <p>
-        <a href="privacidade.html">
-          Política de Privacidade
+</p>
+<p>
+<a href="https://www.instagram.com/espaco.montessoriano/" rel="noopener noreferrer" target="_blank">
+          @espaco.montessoriano
         </a>
-      </p>
-
-      <p>
-        <a href="termos.html">
-          Termos de Uso
-        </a>
-      </p>
-
-      <p>
-        <a
-          href="https://www.instagram.com/espaco.montessoriano/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Instagram
-        </a>
-      </p>
-
-      <p>
-        <a
-          href="https://app.espacomontessoriano.com"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Acessar aplicativo
-        </a>
-      </p>
-
-    </div>
-
-  </div>
-
-  <div class="copyright">
-    © 2026 Espaço Montessoriano.
-    Todos os direitos reservados.
-  </div>
-
+</p>
+</div>
+<div><h3>Navegação</h3><p><a class="" href="o-espaco.html">O Espaço</a></p><p><a class="" href="avaliacoes.html">Avaliações</a></p><p><a class="" href="especialidades.html">Especialidades e acompanhamento integrado</a></p><p><a class="" href="familia-escola.html">Família e Escola</a></p><p><a class="" href="tecnologia.html">Neurodesenvolvimento e Tecnologia</a></p><p><a class="" href="tecnologia.html#evidencias">Evidências e Artigos Científicos</a></p><p><a class="" href="expedicao-de-ferias.html">Expedição de Férias</a></p><p><a class="" href="contraturno.html">Contraturno Bilíngue Montessori</a></p><p><a class="" href="habilidades-sociais.html">Conectar — Habilidades Sociais</a></p><p><a class="" href="cursos-formacoes.html">Cursos e Formações</a></p><p><a class="" href="formacao-consultoria.html">Consultoria e Supervisão</a></p><p><a class="" href="aplicativo.html">Plataforma Digital</a></p><p><a class="" href="imprensa.html">Imprensa</a></p><p><a class="" href="contato.html">Contato</a></p><p><a class="" href="en.html">English</a></p><p><a class="" href="privacidade.html">Privacidade</a></p><p><a class="" href="termos.html">Termos de Uso</a></p></div>
+</div>
+<div class="copyright">
+    © 2026 Espaço Montessoriano. Todos os direitos reservados.
+  <p>Imagens ilustrativas, exceto fotografia profissional e capturas reais da plataforma.</p></div>
 </footer>
-
-<a
-  class="whatsapp"
-  href="https://wa.me/5561993236099"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Falar com o Espaço Montessoriano pelo WhatsApp"
->
+<a aria-label="Falar com o Espaço Montessoriano pelo WhatsApp" class="whatsapp" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
   WhatsApp
 </a>
-
-<script>
-  const abrirMenu = document.getElementById("abrirMenu");
-  const fecharMenu = document.getElementById("fecharMenu");
-  const menuMobile = document.getElementById("menuMobile");
-  const overlay = document.getElementById("overlay");
-  const linksMobile = document.querySelectorAll(".menu-mobile a");
-
-  function abrirNavegacao() {
-    menuMobile.classList.add("aberto");
-    overlay.classList.add("ativo");
-    document.body.classList.add("menu-aberto");
-
-    menuMobile.setAttribute("aria-hidden", "false");
-    abrirMenu.setAttribute("aria-expanded", "true");
-  }
-
-  function fecharNavegacao() {
-    menuMobile.classList.remove("aberto");
-    overlay.classList.remove("ativo");
-    document.body.classList.remove("menu-aberto");
-
-    menuMobile.setAttribute("aria-hidden", "true");
-    abrirMenu.setAttribute("aria-expanded", "false");
-  }
-
-  abrirMenu.addEventListener("click", abrirNavegacao);
-  fecharMenu.addEventListener("click", fecharNavegacao);
-  overlay.addEventListener("click", fecharNavegacao);
-
-  linksMobile.forEach(function(link) {
-    link.addEventListener("click", fecharNavegacao);
-  });
-
-  document.addEventListener("keydown", function(event) {
-    if (event.key === "Escape") {
-      fecharNavegacao();
-    }
-  });
-
-  const elementosReveal = document.querySelectorAll(".reveal");
-
-  if ("IntersectionObserver" in window) {
-
-    const observador = new IntersectionObserver(
-      function(entradas) {
-
-        entradas.forEach(function(entrada) {
-
-          if (entrada.isIntersecting) {
-            entrada.target.classList.add("visivel");
-            observador.unobserve(entrada.target);
-          }
-
-        });
-
-      },
-      {
-        threshold: 0.08
-      }
-    );
-
-    elementosReveal.forEach(function(elemento) {
-      observador.observe(elemento);
-    });
-
-  } else {
-
-    elementosReveal.forEach(function(elemento) {
-      elemento.classList.add("visivel");
-    });
-
-  }
-</script>
-
+<script>const toggle=document.querySelector('.menu-toggle'),menu=document.querySelector('#menu-principal');function closeMenu(){menu.querySelectorAll('details').forEach(d=>d.open=false);menu.classList.remove('aberto');toggle.setAttribute('aria-expanded','false')}toggle.addEventListener('click',()=>{const open=menu.classList.toggle('aberto');toggle.setAttribute('aria-expanded',String(open))});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));menu.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)menu.querySelectorAll('details').forEach(o=>{if(o!==d)o.open=false})}));document.addEventListener('click',e=>{if(!e.target.closest('nav'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});</script>
 </body>
 </html>
