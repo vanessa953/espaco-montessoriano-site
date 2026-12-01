@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Imprensa e Relações Institucionais | Espaço Montessoriano</title>
+<meta content="Biografia de Vanessa Oliveira, temas para entrevistas, palestras e contato de imprensa do Espaço Montessoriano em Brasília." name="description"/>
+<style>
+    :root {
+      --verde-escuro: #075f59;
+      --verde: #087b70;
+      --turquesa: #42bca8;
+      --menta: #eaf5f1;
+      --creme: #faf8f3;
+      --bege: #f2eadc;
+      --dourado: #c79b4b;
+      --texto: #173b3a;
+      --cinza: #60706e;
+      --branco: #ffffff;
+      --sombra: 0 24px 70px rgba(7,95,89,.12);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--creme);
+      color: var(--texto);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    body.menu-aberto {
+      overflow: hidden;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    nav {
+      width: 100%;
+      min-height: 92px;
+      background: rgba(255,255,255,.94);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      padding: 12px 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 18px rgba(0,0,0,.05);
+    }
+
+    .marca {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .logo {
+      display: block;
+      height: 64px;
+      width: auto;
+      max-width: 270px;
+      object-fit: contain;
+    }
+
+    .menu {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      flex: 1;
+    }
+
+    .menu a {
+      color: var(--texto);
+      font-size: 13px;
+      white-space: nowrap;
+      position: relative;
+      transition: .25s;
+    }
+
+    .menu a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -7px;
+      width: 0;
+      height: 2px;
+      background: var(--turquesa);
+      transition: width .25s ease;
+    }
+
+    .menu a:hover,
+    .menu a.ativo {
+      color: var(--turquesa);
+    }
+
+    .menu a:hover::after,
+    .menu a.ativo::after {
+      width: 100%;
+    }
+
+    .acoes-nav {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 14px 24px;
+      border-radius: 30px;
+      background: var(--verde-escuro);
+      color: white;
+      font-weight: 700;
+      border: 0;
+      cursor: pointer;
+      transition:
+        transform .25s,
+        background .25s,
+        box-shadow .25s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      background: var(--verde);
+      box-shadow: 0 12px 30px rgba(7,95,89,.18);
+    }
+
+    .btn-claro {
+      background: white;
+      color: var(--verde-escuro);
+      border: 1px solid rgba(7,95,89,.18);
+    }
+
+    .btn-claro:hover {
+      background: var(--menta);
+      color: var(--verde-escuro);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 46px;
+      height: 46px;
+      border: 1px solid #dce6e2;
+      border-radius: 50%;
+      background: white;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 20px;
+      height: 2px;
+      background: var(--verde-escuro);
+    }
+
+    .menu-mobile {
+      display: none;
+    }
+
+    .hero {
+      min-height: 680px;
+      padding: 80px 7%;
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      align-items: center;
+      gap: 70px;
+      background:
+        radial-gradient(
+          circle at 85% 20%,
+          rgba(66,188,168,.26),
+          transparent 30%
+        ),
+        radial-gradient(
+          circle at 8% 85%,
+          rgba(199,155,75,.10),
+          transparent 22%
+        ),
+        linear-gradient(
+          135deg,
+          #fff,
+          var(--creme) 48%,
+          var(--menta)
+        );
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 360px;
+      height: 360px;
+      border: 1px solid rgba(66,188,168,.18);
+      border-radius: 50%;
+      right: -100px;
+      top: 40px;
+    }
+
+    .hero-conteudo {
+      position: relative;
+      z-index: 2;
+    }
+
+    .tag {
+      color: var(--dourado);
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(48px, 6vw, 78px);
+      line-height: 1.03;
+      font-weight: 400;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 span {
+      color: var(--turquesa);
+    }
+
+    .hero-texto {
+      color: var(--cinza);
+      font-size: 19px;
+      max-width: 720px;
+      margin-bottom: 30px;
+    }
+
+    .hero-acoes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .contato-visual {
+      position: relative;
+      min-height: 500px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .circulo-principal {
+      width: 390px;
+      height: 390px;
+      border-radius: 50%;
+      background:
+        linear-gradient(
+          145deg,
+          var(--verde-escuro),
+          var(--verde)
+        );
+      box-shadow: 0 35px 80px rgba(7,95,89,.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      padding: 55px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .circulo-principal::before,
+    .circulo-principal::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,.18);
+    }
+
+    .circulo-principal::before {
+      width: 315px;
+      height: 315px;
+    }
+
+    .circulo-principal::after {
+      width: 250px;
+      height: 250px;
+    }
+
+    .circulo-conteudo {
+      position: relative;
+      z-index: 3;
+    }
+
+    .circulo-conteudo .icone-grande {
+      font-size: 42px;
+      margin-bottom: 12px;
+    }
+
+    .circulo-conteudo h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: 31px;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+
+    .circulo-conteudo p {
+      color: rgba(255,255,255,.8);
+      font-size: 14px;
+    }
+
+    .orbita {
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      border: 1px solid rgba(7,95,89,.12);
+      animation: girar 35s linear infinite;
+    }
+
+    .orbita::before {
+      content: "";
+      width: 14px;
+      height: 14px;
+      background: var(--dourado);
+      border-radius: 50%;
+      position: absolute;
+      top: 55px;
+      left: 70px;
+      box-shadow: 0 0 0 10px rgba(199,155,75,.1);
+    }
+
+    @keyframes girar {
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .mini-card {
+      position: absolute;
+      z-index: 4;
+      background: rgba(255,255,255,.96);
+      padding: 15px 18px;
+      border-radius: 18px;
+      box-shadow: var(--sombra);
+      color: var(--verde-escuro);
+      font-size: 13px;
+      font-weight: bold;
+      animation: flutuar 4s ease-in-out infinite;
+    }
+
+    .mini-card small {
+      display: block;
+      color: var(--cinza);
+      font-size: 10px;
+      font-weight: normal;
+    }
+
+    .mini-1 {
+      left: 0;
+      top: 95px;
+    }
+
+    .mini-2 {
+      right: 0;
+      top: 180px;
+      animation-delay: .8s;
+    }
+
+    .mini-3 {
+      left: 25px;
+      bottom: 80px;
+      animation-delay: 1.5s;
+    }
+
+    @keyframes flutuar {
+      0%, 100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    section {
+      padding: 95px 7%;
+    }
+
+    .subtitulo {
+      color: var(--dourado);
+      letter-spacing: 4px;
+      font-size: 12px;
+      text-transform: uppercase;
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+
+    .titulo {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(36px, 4vw, 54px);
+      font-weight: 400;
+      line-height: 1.12;
+      margin-bottom: 24px;
+    }
+
+    .descricao {
+      color: var(--cinza);
+      font-size: 18px;
+      max-width: 900px;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(38px);
+      transition:
+        opacity .8s ease,
+        transform .8s ease;
+    }
+
+    .reveal.visivel {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .escolha {
+      background: white;
+    }
+
+    .escolha-topo {
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .escolha-topo .descricao {
+      margin: auto;
+    }
+
+    .escolha-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 55px;
+    }
+
+    .escolha-card {
+      background: var(--creme);
+      border: 1px solid #ece8df;
+      border-radius: 28px;
+      padding: 36px 30px;
+      min-height: 290px;
+      position: relative;
+      overflow: hidden;
+      transition: .3s ease;
+    }
+
+    .escolha-card::after {
+      content: "";
+      position: absolute;
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      right: -55px;
+      top: -55px;
+      background: rgba(66,188,168,.08);
+      transition: transform .35s;
+    }
+
+    .escolha-card:hover {
+      transform: translateY(-8px);
+      background: white;
+      box-shadow: var(--sombra);
+      border-color: rgba(66,188,168,.28);
+    }
+
+    .escolha-card:hover::after {
+      transform: scale(2.3);
+    }
+
+    .card-icone {
+      width: 55px;
+      height: 55px;
+      border-radius: 17px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--menta);
+      font-size: 25px;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .escolha-card h3 {
+      color: var(--verde-escuro);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 25px;
+      font-weight: 400;
+      margin-bottom: 12px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .escolha-card p {
+      color: var(--cinza);
+      font-size: 15px;
+      margin-bottom: 22px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .link-card {
+      color: var(--verde);
+      font-weight: bold;
+      position: relative;
+      z-index: 2;
+    }
+
+    .link-card:hover {
+      color: var(--turquesa);
+    }
+
+    .canais {
+      background: var(--menta);
+    }
+
+    .canais-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 50px;
+    }
+
+    .canal {
+      background: white;
+      border-radius: 26px;
+      padding: 34px;
+      transition: .3s;
+      min-height: 250px;
+    }
+
+    .canal:hover {
+      transform: translateY(-7px);
+      box-shadow: var(--sombra);
+    }
+
+    .canal-topo {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .canal-icone {
+      width: 48px;
+      height: 48px;
+      border-radius: 15px;
+      background: var(--verde-escuro);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 21px;
+      flex-shrink: 0;
+    }
+
+    .canal h3 {
+      color: var(--verde-escuro);
+      font-size: 21px;
+    }
+
+    .canal p {
+      color: var(--cinza);
+      font-size: 15px;
+      margin-bottom: 16px;
+    }
+
+    .canal a {
+      color: var(--verde);
+      font-weight: bold;
+    }
+
+    .canal a:hover {
+      color: var(--turquesa);
+    }
+
+    .localizacao {
+      background: var(--verde-escuro);
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .localizacao::before {
+      content: "";
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,.08);
+      right: -180px;
+      top: -220px;
+    }
+
+    .localizacao-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .localizacao .titulo {
+      color: white;
+    }
+
+    .localizacao .descricao {
+      color: rgba(255,255,255,.78);
+    }
+
+    .local-box {
+      background: rgba(255,255,255,.09);
+      border: 1px solid rgba(255,255,255,.13);
+      border-radius: 30px;
+      padding: 42px;
+    }
+
+    .local-pin {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: var(--turquesa);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      margin-bottom: 20px;
+    }
+
+    .local-box h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 30px;
+      font-weight: 400;
+      margin-bottom: 10px;
+    }
+
+    .local-box p {
+      color: rgba(255,255,255,.75);
+    }
+
+    .primeiro-passo {
+      background: var(--bege);
+      text-align: center;
+    }
+
+    .primeiro-passo .descricao {
+      margin: 0 auto 35px;
+    }
+
+    .passos {
+      max-width: 1000px;
+      margin: 55px auto 0;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .passo {
+      background: white;
+      border-radius: 24px;
+      padding: 30px 24px;
+      transition: .3s;
+    }
+
+    .passo:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 40px rgba(7,95,89,.09);
+    }
+
+    .passo-numero {
+      color: var(--dourado);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 34px;
+      margin-bottom: 10px;
+    }
+
+    .passo h3 {
+      color: var(--verde-escuro);
+      margin-bottom: 8px;
+    }
+
+    .passo p {
+      color: var(--cinza);
+      font-size: 14px;
+    }
+
+    .cta {
+      text-align: center;
+      background:
+        radial-gradient(
+          circle at 50% 0%,
+          rgba(66,188,168,.20),
+          transparent 40%
+        ),
+        white;
+    }
+
+    .cta .descricao {
+      margin: 0 auto 30px;
+    }
+
+    .cta .btn {
+      font-size: 16px;
+      padding: 16px 30px;
+    }
+
+    .numero-destaque {
+      display: block;
+      margin-top: 18px;
+      color: var(--verde-escuro);
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    footer {
+      background: #073f3c;
+      color: white;
+      padding: 55px 7% 30px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.7fr 1fr 1fr 1fr;
+      gap: 45px;
+      margin-bottom: 40px;
+    }
+
+    footer h3 {
+      color: var(--turquesa);
+      margin-bottom: 15px;
+    }
+
+    footer p {
+      margin-bottom: 8px;
+    }
+
+    footer a {
+      color: rgba(255,255,255,.82);
+    }
+
+    footer a:hover {
+      color: white;
+    }
+
+    .copyright {
+      border-top: 1px solid rgba(255,255,255,.15);
+      padding-top: 25px;
+      text-align: center;
+      color: rgba(255,255,255,.6);
+      font-size: 13px;
+    }
+
+    .whatsapp {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 2000;
+      background: #25d366;
+      color: white;
+      padding: 15px 20px;
+      border-radius: 50px;
+      font-weight: bold;
+      box-shadow: 0 10px 30px rgba(0,0,0,.2);
+      transition: .25s;
+    }
+
+    .whatsapp:hover {
+      transform: translateY(-4px) scale(1.02);
+    }
+
+    @media (max-width: 1250px) {
+      .menu {
+        gap: 10px;
+      }
+
+      .menu a {
+        font-size: 12px;
+      }
+    }
+
+    @media (max-width: 1100px) {
+      nav {
+        padding: 10px 5%;
+      }
+
+      .menu {
+        display: none;
+      }
+
+      .acoes-nav > .btn {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+
+      .menu-mobile {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: min(390px, 88vw);
+        height: 100vh;
+        background: white;
+        z-index: 3000;
+        padding: 28px;
+        transition: right .3s ease;
+        box-shadow: -20px 0 50px rgba(0,0,0,.12);
+        overflow-y: auto;
+      }
+
+      .menu-mobile.aberto {
+        display: block;
+        right: 0;
+      }
+
+      .menu-mobile-topo {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 30px;
+      }
+
+      .menu-mobile-topo img {
+        height: 48px;
+        max-width: 190px;
+        object-fit: contain;
+      }
+
+      .fechar-menu {
+        width: 42px;
+        height: 42px;
+        border: 0;
+        border-radius: 50%;
+        background: var(--menta);
+        color: var(--verde-escuro);
+        font-size: 24px;
+        cursor: pointer;
+      }
+
+      .menu-mobile-links {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .menu-mobile-links a {
+        color: var(--texto);
+        padding: 14px 4px;
+        border-bottom: 1px solid #edf0ee;
+        font-size: 16px;
+      }
+
+      .menu-mobile-links a:hover,
+      .menu-mobile-links a.ativo {
+        color: var(--turquesa);
+      }
+
+      .menu-mobile .btn-mobile {
+        display: block;
+        margin-top: 25px;
+        text-align: center;
+        background: var(--verde-escuro);
+        color: white;
+        padding: 14px;
+        border-radius: 30px;
+        font-weight: bold;
+      }
+
+      .overlay {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(5,40,38,.45);
+        z-index: 2500;
+      }
+
+      .overlay.ativo {
+        display: block;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-texto {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-acoes {
+        justify-content: center;
+      }
+
+      .contato-visual {
+        min-height: 560px;
+      }
+
+      .escolha-grid,
+      .canais-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .localizacao-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 700px) {
+      .escolha-grid,
+      .canais-grid,
+      .passos {
+        grid-template-columns: 1fr;
+      }
+
+      .contato-visual {
+        transform: scale(.88);
+        margin: -35px -30px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        min-height: 76px;
+        padding: 10px 4%;
+      }
+
+      .logo {
+        height: 48px;
+        max-width: 200px;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 60px 6% 75px;
+      }
+
+      .hero h1 {
+        font-size: 43px;
+      }
+
+      .hero-texto {
+        font-size: 17px;
+      }
+
+      .hero-acoes {
+        flex-direction: column;
+      }
+
+      .hero-acoes .btn {
+        width: 100%;
+      }
+
+      section {
+        padding: 70px 6%;
+      }
+
+      .contato-visual {
+        min-height: 470px;
+        transform: scale(.72);
+        margin: -75px -80px;
+      }
+
+      .circulo-principal {
+        width: 380px;
+        height: 380px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .local-box {
+        padding: 30px 25px;
+      }
+
+      .whatsapp {
+        right: 15px;
+        bottom: 15px;
+        padding: 13px 17px;
+        font-size: 14px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  /* Cabeçalho definitivo: navegação agrupada e responsiva */
+nav{padding:10px 3%;flex-wrap:nowrap;gap:16px;min-height:96px}
+.logo{height:86px;max-width:260px;width:auto}
+.menu{flex:1;flex-wrap:nowrap;gap:clamp(8px,1vw,18px);min-width:0}
+.menu a,.menu summary{font-size:13px;color:var(--texto);white-space:nowrap}
+nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
+.menu-grupo{position:relative;flex-shrink:0}
+.menu-grupo summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:5px}
+.menu-grupo summary::-webkit-details-marker{display:none}
+.menu-grupo summary::after{content:'▾';color:var(--verde)}
+.menu-grupo[open] summary::after{content:'▴'}
+.submenu{position:absolute;top:calc(100% + 12px);left:0;min-width:245px;background:white;border:1px solid #dce9e4;border-radius:14px;padding:8px;box-shadow:0 12px 30px #173b3a22;z-index:1001}
+.submenu a{display:block;padding:10px 12px;border-radius:8px;white-space:normal}
+.submenu a:hover{background:var(--menta);color:var(--verde-escuro)}
+.menu a:focus-visible,.menu summary:focus-visible,.menu-toggle:focus-visible{outline:2px solid var(--verde);outline-offset:4px}
+@media(max-width:1450px){nav{flex-wrap:wrap;gap:12px}.menu-toggle{display:block;margin-left:auto}.menu{display:none;flex-basis:100%;order:5;max-height:65vh;overflow:auto}.menu.aberto{display:flex;flex-direction:column;align-items:stretch}.menu a,.menu summary{padding:10px 12px}.submenu{position:static;box-shadow:none;margin:4px 12px;min-width:0}.submenu a{padding-left:18px}}
+@media(max-width:600px){nav{min-height:76px;padding:8px 4%}.logo{height:62px;max-width:210px}nav>.btn{display:none}}
+
+
+
+
+.menu-toggle{width:auto;height:auto;padding:10px;border-radius:12px;color:var(--verde-escuro);font:inherit}.menu a[aria-current=page]{font-weight:bold;color:var(--verde)}.reveal{opacity:1;transform:none}.footer-grid{grid-template-columns:2fr 1fr 1fr}.canal a,footer a{overflow-wrap:anywhere}.mapa{position:relative;margin-top:36px}.mapa iframe{display:block;width:100%;height:400px;border:0;border-radius:24px}.mapa p{font-size:13px;margin-top:8px}.faq{background:white}.faq details{max-width:900px;padding:18px 0;border-bottom:1px solid #ddd}.faq summary{cursor:pointer;font-weight:bold;color:var(--verde-escuro)}.faq details p{margin-top:10px;color:var(--cinza)}@media(max-width:900px){.footer-grid{grid-template-columns:1fr}.mapa iframe{height:320px}}
+.press-hero{min-height:0;gap:5vw}.press-photo{margin:0 auto;max-width:420px;width:100%}.press-photo img{display:block;width:100%;height:auto;border-radius:28px;box-shadow:var(--sombra)}.press-photo figcaption{font-size:14px;color:var(--cinza);margin-top:12px;text-align:center}.press-bios{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:30px 0}.press-bios .canal{background:var(--menta);min-height:0}.press-download{display:flex;flex-wrap:wrap;gap:12px;margin:25px 0}.press-hero h1{font-size:clamp(40px,5vw,68px)}.escolha .descricao+.descricao{margin-top:20px}.cta a{overflow-wrap:anywhere}.press-hero>*{min-width:0}@media(max-width:700px){.press-bios{grid-template-columns:1fr}.press-photo{max-width:320px}.press-download .btn{width:100%}}
+</style>
+<link href="https://www.espacomontessoriano.com/contato.html" rel="canonical"/><link href="https://www.espacomontessoriano.com/imprensa.html" rel="canonical"/></head>
+<body>
+<nav>
+<a aria-label="Espaço Montessoriano - Início" class="marca" href="index.html">
+<img alt="Espaço Montessoriano" class="logo" src="logo-espaco-montessoriano.jpg"/>
+</a>
+<button aria-controls="menu-principal" aria-expanded="false" class="menu-toggle" type="button">☰ Menu</button><div class="menu" id="menu-principal">
+<a href="index.html">Início</a><a href="o-espaco.html">O Espaço</a>
+<details class="menu-grupo"><summary>Atendimentos</summary><div class="submenu"><a href="avaliacoes.html">Avaliação</a><a href="especialidades.html">Acompanhamento integrado</a><a href="familia-escola.html">Escola e família</a><a href="index.html#especialidades">Especialidades</a></div></details>
+<details class="menu-grupo"><summary>Programas</summary><div class="submenu"><a href="expedicao-de-ferias.html">Expedição de Férias</a><a href="contraturno.html">Contraturno Bilíngue Montessori</a><a href="habilidades-sociais.html">Conectar — Habilidades Sociais</a></div></details>
+<a href="cursos-formacoes.html">Cursos e Formações</a><a href="formacao-consultoria.html">Consultoria e Supervisão</a><a href="aplicativo.html">Plataforma Digital</a><a href="contato.html">Contato</a>
+<a aria-current="page" href="imprensa.html">Imprensa</a></div>
+<a class="btn" href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
+    Agende uma conversa
+  </a>
+</nav>
+<main><section class="hero press-hero"><div><div class="tag">Imprensa e relações institucionais</div><h1>Ciência, educação <span>e desenvolvimento.</span></h1><p class="hero-texto">Vanessa Oliveira — diretora técnica do Espaço Montessoriano. Entrevistas, palestras, formação e diálogo com instituições.</p><div class="hero-acoes"><a class="btn" href="https://wa.me/5561991751167?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20imprensa%2C%20entrevista%20ou%20evento%20com%20Vanessa%20Oliveira." rel="noopener noreferrer" target="_blank">Contato para imprensa</a><a class="btn btn-claro" href="#biografia">Conheça a trajetória</a></div></div><figure class="press-photo"><img alt="Retrato profissional de Vanessa Oliveira" src="vanessa-oliveira.jpg"/><figcaption>Vanessa Oliveira · CRFa 13925/5</figcaption></figure></section>
+<section class="escolha" id="biografia"><div class="subtitulo">Trajetória profissional</div><h2 class="titulo">Educação e saúde conectadas por um mesmo propósito.</h2><p class="descricao">Vanessa Oliveira é fonoaudióloga, psicopedagoga e pedagoga, com mais de 25 anos de atuação entre clínica e escola. É diretora técnica do Espaço Montessoriano, em Brasília, e atua nas áreas de alfabetização, linguagem, inclusão escolar e educação Montessori.</p><p class="descricao">Fundadora do Espaço Montessoriano, integra conhecimentos clínicos e pedagógicos em parceria com famílias, escolas e profissionais. Sua atuação contempla orientação escolar, acompanhamento da aprendizagem e formação de educadores.</p></section>
+<section class="canais"><div class="subtitulo">Perfil profissional</div><h2 class="titulo">Formação e áreas de atuação</h2><div class="canais-grid"><article class="canal"><h3>Formação acadêmica</h3><p>Pedagogia, Letras e Fonoaudiologia.</p></article><article class="canal"><h3>Especializações</h3><p>Montessori, Psicopedagogia e Gestão Escolar.</p></article><article class="canal"><h3>Atuação institucional</h3><p>Direção técnica, orientação a famílias e escolas, consultoria e formação profissional.</p></article></div></section>
+<section class="escolha"><div class="subtitulo">Entrevistas e palestras</div><h2 class="titulo">Temas para diálogo</h2><div class="escolha-grid"><article class="escolha-card"><h3>Alfabetização e linguagem</h3><p>Desenvolvimento da linguagem oral e escrita e processos de aprendizagem.</p></article><article class="escolha-card"><h3>Montessori</h3><p>Ambiente preparado, autonomia e práticas educacionais.</p></article><article class="escolha-card"><h3>Inclusão escolar</h3><p>PEI, acessibilidade pedagógica e participação escolar.</p></article><article class="escolha-card"><h3>Neurociências e aprendizagem</h3><p>Interfaces entre desenvolvimento, atenção e aprendizagem.</p></article><article class="escolha-card"><h3>Desenvolvimento infantil</h3><p>Acompanhamento interdisciplinar e neurodiversidade.</p></article><article class="escolha-card"><h3>Família, clínica e escola</h3><p>Comunicação e construção de objetivos compartilhados.</p></article><article class="escolha-card"><h3>Formação de educadores</h3><p>Práticas pedagógicas e desenvolvimento profissional.</p></article><article class="escolha-card"><h3>Fonoaudiologia</h3><p>Linguagem e comunicação nos contextos clínico e educacional.</p></article></div></section>
+<section class="primeiro-passo"><div class="subtitulo">Eventos e parcerias</div><h2 class="titulo">Conectando conhecimento e prática</h2><p class="descricao">Solicite informações sobre participação em entrevistas, mesas-redondas, congressos, palestras, formações e projetos institucionais. Tema, formato e disponibilidade são definidos em contato com a direção.</p><a class="btn" href="https://wa.me/5561991751167?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20imprensa%2C%20entrevista%20ou%20evento%20com%20Vanessa%20Oliveira." rel="noopener noreferrer" target="_blank">Consultar disponibilidade</a></section>
+<section class="escolha" id="kit-imprensa"><div class="subtitulo">Material para divulgação</div><h2 class="titulo">Kit de imprensa</h2><div class="press-bios"><article class="canal"><h3>Minibiografia — Português</h3><p>Vanessa Oliveira é fonoaudióloga, psicopedagoga e pedagoga, com mais de 25 anos de atuação entre clínica e escola. É diretora técnica do Espaço Montessoriano, em Brasília, e atua nas áreas de alfabetização, linguagem, inclusão escolar e educação Montessori.</p></article><article class="canal" lang="en"><h3>Short biography — English</h3><p>Vanessa Oliveira is a speech-language therapist, psychopedagogue and educator with over 25 years of experience across clinical and educational settings. She is the technical director of Espaço Montessoriano in Brasília, Brazil, and works in literacy, language, inclusive education and Montessori education.</p></article></div><div class="press-download"><a class="btn btn-claro" download="" href="vanessa-oliveira.jpg">Baixar fotografia profissional</a><a class="btn btn-claro" download="" href="logo-espaco-montessoriano.jpg">Baixar logotipo institucional</a></div><p class="descricao">Para outras fotografias, informações ou materiais em resolução específica, entre em contato.</p></section>
+<section class="cta"><div class="subtitulo">Contato institucional</div><h2 class="titulo">Vamos conversar?</h2><p class="descricao">Imprensa, entrevistas, palestras e eventos: contato direto com a direção.</p><a class="btn" href="https://wa.me/5561991751167?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20imprensa%2C%20entrevista%20ou%20evento%20com%20Vanessa%20Oliveira." rel="noopener noreferrer" target="_blank">WhatsApp para imprensa — (61) 99175-1167</a><p class="numero-destaque"><a href="mailto:contato@espacomontessoriano.com">contato@espacomontessoriano.com</a></p><p>Para agendamentos clínicos, acesse <a href="contato.html">Contato e Localização</a>.</p></section></main>
+<footer>
+<div class="footer-grid">
+<div>
+<h3>Espaço Montessoriano Vanessa Oliveira</h3>
+<p>Desenvolvimento infantil integrado. Compreender para desenvolver.</p>
+<p>
+        SEPS 712/912, Bloco I, Sala 312<br/>Edifício Pasteur I — Asa Sul<br/>Brasília — DF
+      </p><p>Direção técnica: Vanessa Oliveira — CRFa 13925/5.</p>
+<p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=-15.8158961%2C-47.9174868" rel="noopener noreferrer" style="display:inline-block;margin-top:10px;padding:9px 18px;border:1px solid #42bca8;border-radius:30px;color:#fff;font-weight:bold" target="_blank">Como chegar</a></p>
+</div>
+<div>
+<h3>Contato</h3><p><a href="mailto:contato@espacomontessoriano.com" style="overflow-wrap:anywhere">contato@espacomontessoriano.com</a></p>
+<p>
+<a href="https://wa.me/5561993236099" rel="noopener noreferrer" target="_blank">
+          WhatsApp: (61) 99323-6099
+        </a>
+</p>
+<p>
+<a href="https://www.instagram.com/espaco.montessoriano/" rel="noopener noreferrer" target="_blank">
+          @espaco.montessoriano
+        </a>
+</p>
+</div>
+<div>
+<h3>Navegação</h3>
+<p><a href="o-espaco.html">O Espaço</a></p><p><a href="index.html#identidade">Missão, visão e valores</a></p>
+<p><a href="especialidades.html">Especialidades</a></p>
+<p><a href="avaliacoes.html">Avaliações</a></p>
+<p><a href="familia-escola.html">Família e Escola</a></p>
+<p><a href="expedicao-de-ferias.html">Expedição de Férias</a></p><p><a href="contraturno.html">Contraturno Bilíngue Montessori</a></p><p><a href="habilidades-sociais.html">Conectar — Habilidades Sociais</a></p>
+<p><a href="tecnologia.html">Recursos complementares</a></p>
+<p><a href="cursos-formacoes.html">Cursos e Formações</a></p><p><a href="formacao-consultoria.html">Consultoria e Supervisão</a></p>
+<p><a href="aplicativo.html">Plataforma Digital</a></p>
+<p><a href="contato.html">Contato</a></p>
+<p><a href="privacidade.html">Privacidade</a></p>
+<p><a href="termos.html">Termos de Uso</a></p>
+<p><a href="imprensa.html">Imprensa</a></p></div>
+</div>
+<div class="copyright">
+    © 2026 Espaço Montessoriano. Todos os direitos reservados.
+  </div>
+</footer>
+<a aria-label="Falar com o Espaço Montessoriano pelo WhatsApp" class="whatsapp" href="https://wa.me/5561991751167?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20imprensa%2C%20entrevista%20ou%20evento%20com%20Vanessa%20Oliveira." rel="noopener noreferrer" target="_blank">
+  WhatsApp
+</a>
+<script>const toggle=document.querySelector('.menu-toggle'),menu=document.querySelector('#menu-principal');function closeMenu(){menu.querySelectorAll('details').forEach(d=>d.open=false);menu.classList.remove('aberto');toggle.setAttribute('aria-expanded','false')}toggle.addEventListener('click',()=>{const open=menu.classList.toggle('aberto');toggle.setAttribute('aria-expanded',String(open))});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));menu.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)menu.querySelectorAll('details').forEach(o=>{if(o!==d)o.open=false})}));document.addEventListener('click',e=>{if(!e.target.closest('nav'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});</script>
+</body>
+</html>
