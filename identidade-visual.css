@@ -1,0 +1,46 @@
+/* Identidade compartilhada do Espaço Montessoriano. Mantém os layouts e o conteúdo existentes. */
+body[data-em-theme]{--em-ink:#173b3a;--em-accent:#245b4f;--em-tonal:#e1f2e9;--em-second:#fbebca;--em-base:#faf8f1;--em-line:#b9d5c9;--em-shadow:0 12px 30px #163b3815;--em-decor:radial-gradient(ellipse at 86% 25%,var(--em-tonal),transparent 43%),radial-gradient(ellipse at 96% 98%,var(--em-second),transparent 37%)}
+body[data-em-theme="cuidado"]{--em-accent:#215e54;--em-tonal:#d8eee7;--em-second:#edf0cf;--em-line:#b5d5c8}
+body[data-em-theme="programas"]{--em-accent:#803c2b;--em-tonal:#f9dfd2;--em-second:#f7e9ba;--em-line:#e6bead}
+body[data-em-theme="ciencia"]{--em-accent:#376051;--em-tonal:#d9eee4;--em-second:#f7e4ae;--em-line:#bdd8c6}
+body[data-em-theme="formacao"]{--em-accent:#645329;--em-tonal:#f6ebcc;--em-second:#ddebe0;--em-line:#e1ce9b}
+body[data-em-theme="neutro"]{--em-tonal:#e4f0e9;--em-second:#f2eee0}
+body[data-em-theme] main > .hero:not(header),body[data-em-theme] main > .hero-interna{background:var(--em-decor),linear-gradient(118deg,#fffdf7 9%,#f5faf4 100%);border-block-end:1px solid var(--em-line)}
+body[data-em-theme] main > .hero :is(.hero-visual){background:radial-gradient(ellipse at 48% 46%,#fff 8%,var(--em-tonal) 65%,transparent 100%)}
+body[data-em-theme] main > .hero .hero-foto{border-color:#ffffffeb;box-shadow:0 20px 55px #173b3a26}
+body[data-em-theme] main > .hero .hero-foto img{display:block}
+body[data-em-theme]:not([data-em-page="boletim-cientifico"]) main :is(.hero,.hero-interna) h1 span{color:var(--em-accent)}
+body[data-em-page="boletim-cientifico"] main > header.hero{background:radial-gradient(ellipse at 88% 21%,#2e7462 0%,transparent 58%),linear-gradient(112deg,#153937,#214e47);border-bottom:4px solid #d9be77}
+body[data-em-theme] main :is(.btn,.pills a,.em-links a){transition:background-color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+body[data-em-theme] main :is(.btn,.pills a,.em-links a,summary):focus-visible{outline:3px solid #8c5d1e;outline-offset:4px}
+body[data-em-theme] main section[id]{scroll-margin-top:110px}
+body[data-em-theme] main :is(.card,.area-card,.publico-card,.avaliacao-card,.especialidade,.integracao-card,.metodo-card,.recurso-card,.conexao-card,.jornada-card,.escolha-card,.canal,.study):not(.em-links *){border-block-start:3px solid var(--em-line)}
+body[data-em-theme] main :is(.portas,.areas,.avaliacoes,.escolha,.recursos,.evidencias,.especialidades){background-image:radial-gradient(ellipse at 100% 0,var(--em-base),transparent 48%)}
+body[data-em-theme] main :is(details[open] > summary){color:var(--em-accent)}
+.em-route{color:var(--em-ink);background:linear-gradient(115deg,var(--em-tonal),#fffcf5 64%,var(--em-second));border-block-end:1px solid var(--em-line);padding:clamp(.9rem,3vw,1.5rem) 6%;position:relative}
+.em-route-inner{max-width:76rem;margin:0 auto;display:flex;align-items:center;gap:.85rem 1.25rem;flex-wrap:wrap}
+.em-route .em-route-title{margin:0;letter-spacing:.11em;text-transform:uppercase;font-size:.72rem;font-weight:800;color:var(--em-accent);line-height:1.45}
+.em-links{display:flex;flex-wrap:wrap;align-items:stretch;gap:.55rem;min-width:0}
+.em-links a{min-height:42px;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--em-line);border-radius:14px;padding:.35rem .78rem;text-decoration:none;background:#ffffffd9;color:var(--em-ink);line-height:1.32;font-size:.9rem;font-weight:700}
+.em-links a small{font-size:.78rem;font-weight:500;color:#3f5851;margin-top:.26rem}
+body[data-em-page="index"] .em-route-inner{display:block}
+body[data-em-page="index"] .em-route-title{margin-bottom:.7rem}
+body[data-em-page="index"] .em-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+body[data-em-page="index"] .em-links a{padding:.62rem .78rem}
+body[data-em-page="index"] .em-links a:last-child{background:#fff9e9}
+@media (hover:hover) and (pointer:fine){body[data-em-theme] main :is(.btn,.pills a,.em-links a):hover{box-shadow:var(--em-shadow);transform:translateY(-2px)}.em-links a:hover{border-color:var(--em-accent);background:#fff}}
+@media(max-width:720px){body[data-em-page="index"] .em-links{grid-template-columns:repeat(2,minmax(0,1fr))}.em-route{padding-inline:5%}.em-route-inner{display:block}.em-route .em-route-title{margin-bottom:.65rem}}
+@media(max-width:330px){body[data-em-page="index"] .em-links{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){body[data-em-theme] main :is(.btn,.pills a,.em-links a){transition:none;transform:none}body[data-em-theme] .reveal{opacity:1;transform:none;transition:none}}
+
+/* Blocos de leitura: o conteúdo continua no HTML, sem depender de JavaScript. */
+body[data-em-theme] .em-fold{margin: .8rem auto; width:min(100% - 2rem,76rem); border:1px solid var(--em-line); border-radius:16px;background:#fff;box-shadow:none}
+body[data-em-theme] .em-fold > summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;list-style:none;min-height:50px;padding:.7rem 1.15rem;cursor:pointer;font-weight:750;color:var(--em-ink);line-height:1.35;border-radius:inherit}
+body[data-em-theme] .em-fold > summary::-webkit-details-marker{display:none}
+body[data-em-theme] .em-fold > summary::after{content:"+";display:grid;place-items:center;flex:none;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--em-tonal);color:var(--em-accent);font:700 1.1rem/1 system-ui}
+body[data-em-theme] .em-fold[open] > summary{background:var(--em-base);border-radius:15px 15px 0 0;border-bottom:1px solid var(--em-line)}
+body[data-em-theme] .em-fold[open] > summary::after{content:"−"}
+body[data-em-theme] .em-fold-content > section{padding-top:clamp(1.4rem,4vw,3.25rem);padding-bottom:clamp(1.4rem,4vw,3.25rem)}
+body[data-em-theme] .em-fold-content > section:last-child{border-radius:0 0 15px 15px}
+body[data-em-theme] main > section:is(.hero,.hero-interna):has(> .hero-conteudo):not(:has(img)){min-height:0;padding-block:clamp(2.2rem,6vw,4.15rem)}
+@media(max-width:720px){body[data-em-theme] .em-fold > summary{padding-inline:.82rem}body[data-em-theme] main section[id]{scroll-margin-top:84px}}
