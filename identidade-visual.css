@@ -70,3 +70,26 @@ body[data-em-theme] main :is(.card,.area-card,.publico-card,.avaliacao-card,.esp
 .em-editor img{width:52px;height:52px;display:block;border-radius:50%;object-fit:cover;object-position:center 24%;border:2px solid #ebdcae}
 .em-editor figcaption{display:grid;font-size:.86rem;line-height:1.3}
 .em-editor figcaption span{color:#e5f4e9}
+
+/* Aberturas com contraste: cada área tem um fundo profundo e sua cor de destaque. */
+body[data-em-theme]{--em-deep:#103a3a;--em-deep-edge:#21695e;--em-on-deep:#f5faf5;--em-on-accent:#c8e9bb;--em-route-tone:#c3e7d7}
+body[data-em-theme="cuidado"]{--em-deep:#123e3a;--em-deep-edge:#246b60;--em-on-accent:#bdebcf;--em-route-tone:#b9e6d7}
+body[data-em-theme="programas"]{--em-deep:#4c2827;--em-deep-edge:#854131;--em-on-accent:#ffda98;--em-route-tone:#f5ccb4}
+body[data-em-page="expedicao-de-ferias"]{--em-deep:#4b2b1d;--em-deep-edge:#774020;--em-on-accent:#ffe2a0;--em-route-tone:#f7d982}
+body[data-em-page="habilidades-sociais"]{--em-deep:#34254f;--em-deep-edge:#61467b;--em-on-accent:#ebd8fc;--em-route-tone:#ded0ee}
+body[data-em-theme="ciencia"]{--em-deep:#123644;--em-deep-edge:#1c5a64;--em-on-accent:#bde9df;--em-route-tone:#bfe6e4}
+body[data-em-theme="formacao"]{--em-deep:#41351e;--em-deep-edge:#725521;--em-on-accent:#fce0a3;--em-route-tone:#efda9c}
+body[data-em-theme="neutro"]{--em-deep:#193c39;--em-deep-edge:#325c51;--em-route-tone:#d2e8dd}
+body[data-em-theme] main > :is(section.hero,section.hero-interna,header.hero){background:radial-gradient(ellipse at 100% 0,var(--em-deep-edge),transparent 68%),linear-gradient(122deg,var(--em-deep) 40%,var(--em-deep-edge));color:var(--em-on-deep);border-top-color:var(--em-ribbon-two)}
+body[data-em-theme] main > :is(section.hero,section.hero-interna) > div > :is(h1,h2,p,.hero-indicador,.versao,.foto-legenda){color:var(--em-on-deep)}
+body[data-em-theme] main > :is(section.hero,section.hero-interna) > div > h1 span{color:var(--em-on-accent)}
+body[data-em-theme] main > :is(section.hero,section.hero-interna) > div > :is(.tag,.eyebrow){color:var(--em-deep);background:var(--em-on-accent);border-color:transparent}
+body[data-em-page="en"] main > section.hero .eyebrow{display:inline-block;border-radius:.45rem;padding:.25rem .5rem}
+body[data-em-theme] main > :is(section.hero,section.hero-interna) > div > .btn,
+body[data-em-theme] main > :is(section.hero,section.hero-interna) > div > :is(.hero-botoes,.hero-acoes,.atalhos) > .btn{background:#f6ead0;color:#193a35;border-color:#f6ead0}
+body[data-em-theme] main > :is(section.hero,section.hero-interna) > div > :is(.hero-botoes,.hero-acoes) > .btn.btn-claro{background:transparent;color:#fff;border:1px solid #e5eee8}
+body[data-em-theme] main > :is(section.hero,section.hero-interna) > div > :is(.hero-botoes,.hero-acoes) > .btn.btn-claro:hover{background:#fff2;color:#fff}
+body[data-em-theme] main > :is(section.hero,section.hero-interna) > div > .versao{background:#ffffff20;border-color:#ffffff45}
+body[data-em-theme] main > section.hero .hero-visual{background:radial-gradient(ellipse at 50% 44%,#ffffff23,transparent 69%)}
+body[data-em-theme] .em-route{background:linear-gradient(110deg,var(--em-route-tone),var(--em-pale) 88%)}
+body[data-em-theme] main > :is(section.hero,section.hero-interna) a:focus-visible{outline-color:#fff;outline-offset:4px}
