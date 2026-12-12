@@ -1349,8 +1349,10 @@ nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
 .hero-app{min-height:0;transform:none;margin:0;flex-direction:column;gap:12px}.captura-real{display:block;width:min(100%,380px);height:auto;border-radius:24px;box-shadow:var(--sombra);border:7px solid #173b3a}.captura-legenda{font-size:13px;color:var(--cinza);text-align:center}.login-real{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;background:var(--bege)}.login-real figure{display:grid;justify-items:center;gap:12px}.login-real ol{padding-left:22px;margin:20px 0}.login-real li{margin-bottom:10px}.reveal{opacity:1;transform:none}@media(max-width:800px){.login-real{grid-template-columns:1fr;gap:30px}.hero-app{min-height:0;transform:none;margin:0}}
 .hero .captura-real,.login-real .captura-real{display:block;width:100%;max-width:380px;height:auto;max-height:none;object-fit:contain;border-radius:24px;box-sizing:border-box}.hero-app,.login-real figure{min-width:0;width:100%;margin:0;align-items:center;justify-items:center}.hero-app{min-height:0;transform:none;overflow:visible}
 </style>
-<link href="https://www.espacomontessoriano.com/aplicativo.html" rel="canonical"/></head>
-<body>
+<link href="https://www.espacomontessoriano.com/aplicativo.html" rel="canonical"/><link rel="stylesheet" href="identidade-visual.css">
+<script defer src="abrir-detalhes.js"></script>
+</head>
+<body data-em-theme="ciencia" data-em-page="aplicativo">
 <nav>
 <a aria-label="Espaço Montessoriano - Início" class="marca" href="index.html">
 <img alt="Espaço Montessoriano" class="logo" src="logo-espaco-montessoriano.jpg"/>
@@ -1386,7 +1388,9 @@ nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
 </div>
 <figure class="hero-app"><img alt="Tela real do aplicativo com os quatro perfis de acesso" class="captura-real" height="851" src="app-acessos.webp" width="581"/><figcaption class="captura-legenda">Tela real de seleção dos perfis de acesso.</figcaption></figure>
 </section>
-<section class="recursos"><div class="subtitulo">Perfis de acesso</div><h2 class="titulo">Quatro ambientes, diferentes responsabilidades.</h2><div class="recursos-grid"><article class="recurso"><h3>Clínica / Admin</h3><p>Equipe e gestão institucional.</p></article><article class="recurso"><h3>Profissional</h3><p>Atendimentos e prontuários.</p></article><article class="recurso"><h3>Família</h3><p>Acompanhamento do tratamento.</p></article><article class="recurso"><h3>Escola</h3><p>Registros pedagógicos.</p></article></div></section><section class="conexao reveal">
+<div class="em-route" role="navigation" aria-label="Atalhos da página"><div class="em-route-inner"><p class="em-route-title">Explore a plataforma</p><div class="em-links"><a href="#recursos"><span>Recursos</span></a><a href="#dados-do-portal"><span>Dados e privacidade</span></a><a href="#acesso"><span>Como acessar</span></a></div></div></div>
+
+<section class="recursos"><div class="subtitulo">Perfis de acesso</div><h2 class="titulo">Quatro ambientes, diferentes responsabilidades.</h2><div class="recursos-grid"><article class="recurso"><h3>Clínica / Admin</h3><p>Equipe e gestão institucional.</p></article><article class="recurso"><h3>Profissional</h3><p>Atendimentos e prontuários.</p></article><article class="recurso"><h3>Família</h3><p>Acompanhamento do tratamento.</p></article><article class="recurso"><h3>Escola</h3><p>Registros pedagógicos.</p></article></div></section><details class="em-fold"><summary>Como conectamos família, escola e clínica</summary><div class="em-fold-content"><section class="conexao reveal">
 <div class="subtitulo">
     Integração
   </div>
@@ -1427,7 +1431,7 @@ nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
       </p>
 </article>
 </div>
-</section>
+</section></div></details>
 <section class="recursos" id="recursos">
 <div class="recursos-topo reveal">
 <div>
@@ -1515,7 +1519,7 @@ nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
 </article>
 </div>
 </section>
-<section class="destaque">
+<details class="em-fold"><summary>Continuidade do cuidado e jornada</summary><div class="em-fold-content"><section class="destaque">
 <div class="destaque-grid">
 <div class="reveal">
 <div class="subtitulo">
@@ -1611,8 +1615,8 @@ nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
       </p>
 </article>
 </div>
-</section>
-<section class="privacidade">
+</section></div></details>
+<section class="privacidade" id="dados-do-portal">
 <div class="reveal">
 <div class="subtitulo">
       Uso responsável

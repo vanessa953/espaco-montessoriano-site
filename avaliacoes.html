@@ -718,8 +718,10 @@ nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
 
 
 .menu-toggle{width:auto;height:auto;border-radius:12px;padding:10px;background:white;color:var(--verde-escuro);font:inherit;cursor:pointer}.menu a[aria-current=page]{font-weight:bold;color:var(--verde)}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}.hero img,.direcao img{width:100%;display:block;border-radius:28px;object-fit:cover}.hero img{max-height:460px}.hero .btn{margin-top:24px}.direcao{display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1fr);gap:50px;align-items:center;background:var(--bege)}.direcao img{max-width:330px;margin:auto}.footer-grid{grid-template-columns:2fr 1fr 1fr;gap:35px}footer a{overflow-wrap:anywhere}.avaliacao-card .indicacao{background:var(--menta);padding:15px;border-radius:12px;margin-top:20px}@media(max-width:900px){.hero,.direcao{grid-template-columns:1fr}.hero img{max-height:350px}.footer-grid{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}</style>
-<link href="https://www.espacomontessoriano.com/avaliacoes.html" rel="canonical"/></head>
-<body>
+<link href="https://www.espacomontessoriano.com/avaliacoes.html" rel="canonical"/><link rel="stylesheet" href="identidade-visual.css">
+<script defer src="abrir-detalhes.js"></script>
+</head>
+<body data-em-theme="cuidado" data-em-page="avaliacoes">
 <!-- CABEÇALHO -->
 <nav>
 <a aria-label="Espaço Montessoriano - Início" class="marca" href="index.html">
@@ -758,6 +760,8 @@ nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
     </p>
 <a class="btn" href="#modalidades">Conheça as avaliações</a></div>
 <img alt="Imagem ilustrativa de atividade avaliativa infantil" fetchpriority="high" src="home-avaliacao.png"/></section>
+<div class="em-route" role="navigation" aria-label="Atalhos da página"><div class="em-route-inner"><p class="em-route-title">Explore esta página</p><div class="em-links"><a href="#modalidades"><span>Modalidades</span></a><a href="#etapas-avaliacao"><span>Etapas da avaliação</span></a><a href="#planejamento"><span>Como os resultados orientam o cuidado</span></a></div></div></div>
+
 <!-- INTRODUÇÃO -->
 <section class="introducao">
 <div>
@@ -889,7 +893,7 @@ nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
 </div>
 </section>
 <!-- PROCESSO -->
-<section class="processo">
+<section class="processo" id="etapas-avaliacao">
 <div class="subtitulo">
     Como acontece
   </div>
@@ -947,9 +951,9 @@ nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
 </div>
 </section>
 <!-- QEEG -->
-<section class="qeeg"><div><div class="subtitulo">Recursos complementares</div><h2 class="titulo">Ciência a serviço da compreensão.</h2><p class="descricao">Recursos complementares podem ser considerados conforme a demanda, a indicação profissional e as normas aplicáveis.</p></div><div class="qeeg-box"><h3>O contexto vem primeiro.</h3><p>Nenhum recurso complementar substitui a avaliação clínica ou fundamenta, isoladamente, uma conclusão diagnóstica.</p></div></section>
+<details class="em-fold"><summary>Tecnologia, planejamento e direção técnica</summary><div class="em-fold-content"><section class="qeeg"><div><div class="subtitulo">Recursos complementares</div><h2 class="titulo">Ciência a serviço da compreensão.</h2><p class="descricao">Recursos complementares podem ser considerados conforme a demanda, a indicação profissional e as normas aplicáveis.</p></div><div class="qeeg-box"><h3>O contexto vem primeiro.</h3><p>Nenhum recurso complementar substitui a avaliação clínica ou fundamenta, isoladamente, uma conclusão diagnóstica.</p></div></section>
 <!-- INTEGRAÇÃO -->
-<section class="integracao">
+<section class="integracao" id="planejamento">
 <div>
 <div class="subtitulo">
       Depois da avaliação
@@ -982,7 +986,7 @@ nav>.btn{white-space:nowrap;flex-shrink:0;font-size:14px;padding:13px 19px}
 <p>Com autorização da família, as orientações pertinentes podem ser compartilhadas com a escola, respeitando o sigilo profissional.</p></div>
 </section>
 <!-- CTA -->
-<section class="direcao"><img alt="Vanessa Oliveira, diretora técnica" loading="lazy" src="vanessa-oliveira.jpg"/><div><div class="subtitulo">Direção técnica</div><h2 class="titulo">Vanessa Oliveira</h2><p class="descricao"><strong>Fonoaudióloga — CRFa 13925/5</strong></p><p class="descricao">Fonoaudióloga, psicopedagoga e pedagoga, com mais de 25 anos de atuação entre clínica e escola. Cada modalidade de avaliação é conduzida pelos profissionais habilitados em sua respectiva área.</p><br/><a class="btn" href="o-espaco.html">Conheça o Espaço</a></div></section><section class="cta">
+<section class="direcao"><img alt="Vanessa Oliveira, diretora técnica" loading="lazy" src="vanessa-oliveira.jpg"/><div><div class="subtitulo">Direção técnica</div><h2 class="titulo">Vanessa Oliveira</h2><p class="descricao"><strong>Fonoaudióloga — CRFa 13925/5</strong></p><p class="descricao">Fonoaudióloga, psicopedagoga e pedagoga, com mais de 25 anos de atuação entre clínica e escola. Cada modalidade de avaliação é conduzida pelos profissionais habilitados em sua respectiva área.</p><br/><a class="btn" href="o-espaco.html">Conheça o Espaço</a></div></section></div></details><section class="cta">
 <div class="subtitulo">
     Avaliações
   </div>
