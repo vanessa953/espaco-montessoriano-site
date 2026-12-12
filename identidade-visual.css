@@ -44,3 +44,29 @@ body[data-em-theme] .em-fold-content > section{padding-top:clamp(1.4rem,4vw,3.25
 body[data-em-theme] .em-fold-content > section:last-child{border-radius:0 0 15px 15px}
 body[data-em-theme] main > section:is(.hero,.hero-interna):has(> .hero-conteudo):not(:has(img)){min-height:0;padding-block:clamp(2.2rem,6vw,4.15rem)}
 @media(max-width:720px){body[data-em-theme] .em-fold > summary{padding-inline:.82rem}body[data-em-theme] main section[id]{scroll-margin-top:84px}}
+
+/* Cores por área: a marca permanece em verde-petróleo. */
+body[data-em-theme]{--em-ribbon:#087b68;--em-ribbon-two:#d79737;--em-pale:#edf7f1}
+body[data-em-theme="cuidado"]{--em-ribbon:#137d70;--em-ribbon-two:#67a976;--em-pale:#eafaef;--em-tonal:#c9eddf}
+body[data-em-theme="programas"]{--em-ribbon:#c15143;--em-ribbon-two:#edac43;--em-pale:#fff1df;--em-tonal:#fbd9c0}
+body[data-em-page="expedicao-de-ferias"]{--em-ribbon:#b85a22;--em-ribbon-two:#f2bd50;--em-pale:#fff2cb;--em-tonal:#ffe5a9;--em-accent:#743410}
+body[data-em-page="habilidades-sociais"]{--em-ribbon:#75559e;--em-ribbon-two:#c98c98;--em-pale:#f5eafa;--em-tonal:#e9d8f5;--em-second:#f9ded9;--em-line:#d7c2e7;--em-accent:#583975}
+body[data-em-theme="formacao"]{--em-ribbon:#93641d;--em-ribbon-two:#dfa540;--em-pale:#fff4d7;--em-tonal:#f7e6b6}
+body[data-em-theme="ciencia"]{--em-ribbon:#126a78;--em-ribbon-two:#50a98f;--em-pale:#e6f6f3;--em-tonal:#c5e9e4}
+body[data-em-theme="neutro"]{--em-ribbon:#438070;--em-ribbon-two:#8eb9a6;--em-pale:#f2f7f3}
+body[data-em-theme] main > :is(.hero,.hero-interna){border-top:5px solid var(--em-ribbon);background-image:var(--em-decor),linear-gradient(118deg,#fffdf8 8%,var(--em-pale))}
+body[data-em-page="boletim-cientifico"] main > header.hero{background-image:radial-gradient(ellipse at 88% 21%,#2c7e73 0%,transparent 62%),linear-gradient(112deg,#173b3a,#214e47)}
+body[data-em-theme] .em-route{background:linear-gradient(115deg,var(--em-tonal),var(--em-pale) 67%,var(--em-second))}
+body[data-em-theme] .em-links a{background:linear-gradient(#fff 42%,var(--em-pale));border-color:var(--em-line)}
+body[data-em-theme] .em-links a:first-child{border-inline-start:4px solid var(--em-ribbon)}
+body[data-em-page="index"] .em-links a{border-inline-start:5px solid var(--tile-ink,var(--em-ribbon));background:var(--tile-bg,#e8f5ee)}
+body[data-em-page="index"] .em-links a:nth-child(2){--tile-ink:#b95733;--tile-bg:#ffe9d9}
+body[data-em-page="index"] .em-links a:nth-child(3){--tile-ink:#167c87;--tile-bg:#def4f2}
+body[data-em-page="index"] .em-links a:nth-child(4){--tile-ink:#957024;--tile-bg:#fff3cc}
+body[data-em-theme] .em-fold > summary::after{background:var(--em-tonal)}
+body[data-em-theme] main :is(.card,.area-card,.publico-card,.avaliacao-card,.especialidade,.integracao-card,.metodo-card,.recurso-card,.conexao-card,.jornada-card,.escolha-card,.canal,.study):nth-of-type(3n+1){border-block-start-color:var(--em-ribbon)}
+body[data-em-theme] main :is(.card,.area-card,.publico-card,.avaliacao-card,.especialidade,.integracao-card,.metodo-card,.recurso-card,.conexao-card,.jornada-card,.escolha-card,.canal,.study):nth-of-type(3n+2){border-block-start-color:var(--em-ribbon-two)}
+.em-editor{margin:1.35rem 0 0;display:flex;align-items:center;gap:.7rem;color:#fff}
+.em-editor img{width:52px;height:52px;display:block;border-radius:50%;object-fit:cover;object-position:center 24%;border:2px solid #ebdcae}
+.em-editor figcaption{display:grid;font-size:.86rem;line-height:1.3}
+.em-editor figcaption span{color:#e5f4e9}
