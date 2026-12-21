@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espaço Montessoriano</title>
+<meta property="og:title" content="Espaço Montessoriano · Fonoaudiologia, Psicopedagogia e Montessori">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%23008037%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1f14);--ink:light-dark(#11261a,#eef6f0);--soft:light-dark(#4d6356,#a9c2b2);--green:light-dark(#008037,#34b86a);--btn:light-dark(#008037,#1f9b52);--panel:light-dark(#eef7f1,#143223);--line:light-dark(#d5e9dc,#24463a);--hi:#f9a353}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+main{max-width:520px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px)) 40px}
+header{text-align:center;padding-top:26px}
+.beads{display:block;width:100%;height:46px}
+.logo{width:132px;height:132px;border-radius:50%;background:#fff;border:4px solid var(--green);display:block;margin:6px auto 12px;object-fit:cover;box-shadow:0 6px 18px rgb(0 128 55/.18)}
+h1{font-size:32px;line-height:1.05;font-weight:900;margin:0 0 8px;color:var(--green)}
+.pos{font-size:18px;font-weight:700;margin:0 auto 4px;max-width:30ch}
+.who{font-size:15px;color:var(--soft);margin:0}
+.links{display:grid;gap:12px;margin-top:24px}
+a.b{display:flex;align-items:center;gap:14px;min-height:62px;padding:12px 18px;border-radius:18px;background:var(--btn);color:#fff;text-decoration:none;font-weight:800;font-size:17px;line-height:1.25;transition:transform .15s}
+a.b:hover{transform:translateY(-2px)}a.b:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+a.b small{display:block;font-weight:600;font-size:14px;opacity:.9}
+a.b svg{flex:none;width:26px;height:26px}
+a.b span{flex:1}
+a.b.hot{background:var(--hi);color:#2b1700;min-height:84px;box-shadow:0 8px 22px rgb(249 163 83/.35)}
+a.b.ghost{background:var(--panel);color:var(--ink);border:2px solid var(--line)}
+.tag{display:inline-block;background:#2b1700;color:#fff;font-size:13px;padding:1px 9px;border-radius:99px;margin-bottom:4px}
+section{margin-top:30px}
+h2{font-size:22px;line-height:1.15;margin:0 0 6px;color:var(--green)}
+.lead{color:var(--soft);margin:0 0 14px}
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:26px}
+.trust div{background:var(--panel);border-radius:14px;padding:12px 8px;text-align:center;font-size:13px;line-height:1.3;color:var(--soft)}
+.trust b{display:block;font-size:20px;color:var(--green);line-height:1.1;margin-bottom:3px}
+.sv{display:grid;gap:10px}
+details{background:var(--panel);border-radius:14px;border-left:6px solid var(--c)}
+summary{cursor:pointer;padding:13px 16px;font-weight:800;list-style:none;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;font-weight:900;color:var(--green)}
+details[open] summary::after{content:"−"}
+details p{margin:0;padding:0 16px 14px;color:var(--soft)}
+.info{background:var(--panel);border-radius:18px;padding:18px;display:grid;gap:6px}
+.info p{margin:0}
+.info a{color:var(--green);font-weight:800}
+footer{text-align:center;color:var(--soft);font-size:13px;margin-top:28px}
+@media (prefers-reduced-motion:reduce){a.b{transition:none}}
+#checklist{scroll-margin-top:16px}
+.ckl{margin:0 0 14px}
+.ck{display:grid;gap:14px}
+.ck fieldset{border:0;margin:0;padding:14px 16px;border-radius:16px;background:var(--panel,var(--card))}
+.ck legend{font-weight:900;padding:0;margin-bottom:6px;float:left;width:100%}
+.ck label{display:flex;gap:10px;align-items:flex-start;padding:6px 0;min-height:44px;cursor:pointer;clear:both}
+.ck input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:#008037}
+.ckr{font-weight:800;margin:14px 0}
+.cks{font-size:13px;opacity:.8;margin-top:10px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<svg class="beads" viewBox="0 0 360 46" preserveAspectRatio="xMidYMid meet" aria-hidden="true" id="beads"></svg>
+<img class="logo" src="logo.webp" alt="Logo do Espaço Montessoriano">
+<h1>Espaço Montessoriano</h1>
+<p class="pos">Neurodesenvolvimento, linguagem e aprendizagem com olhar Montessori</p>
+<p class="who">Fonoaudiologia · Psicopedagogia · Acompanhamento pedagógico</p>
+</header>
+
+<nav class="links" id="links"></nav>
+
+<div class="trust">
+<div><b>1 a 1</b>plano individual para cada criança</div>
+<div><b>até 3</b>crianças por grupo pedagógico</div>
+<div><b>em casa</b>atendimento domiciliar disponível</div>
+</div>
+
+<section id="checklist">
+<h2>Checklist: sinais de alerta no desenvolvimento</h2>
+<p class="ckl">Marque o que você observa. Um sinal isolado não é diagnóstico: é um convite para conversar com um profissional e avaliar com calma.</p>
+<div class="ck" id="ck"></div>
+<p class="ckr" id="ckr">Nenhum item marcado.</p>
+<a class="b" id="ckw" href="https://wa.me/5561992190446?text=Ol%C3%A1!%20Fiz%20o%20checklist%20de%20sinais%20de%20alerta%20e%20gostaria%20de%20conversar%20sobre%20uma%20avalia%C3%A7%C3%A3o."><span>Conversar sobre uma avaliação<small>Abre o WhatsApp (61) 99219-0446</small></span></a>
+<p class="cks">Baseado nos marcos do desenvolvimento do programa "Learn the Signs. Act Early." (CDC, 2022). As idades são aproximadas.</p>
+</section>
+
+<section id="servicos">
+<h2>Como apoiamos o desenvolvimento do seu filho</h2>
+<p class="lead">Cada plano considera a criança, a família e a escola. Toque para saber mais.</p>
+<div class="sv" id="sv"></div>
+</section>
+
+<section>
+<h2>Fale com a gente</h2>
+<div class="info">
+<p><b>WhatsApp:</b> <a href="https://wa.me/5561992190446?text=Ol%C3%A1!%20Vim%20pelo%20Instagram%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20atendimentos.">(61) 99219-0446</a></p>
+<p><b>Horários:</b> 8h às 12h e 13h às 18h</p>
+<p><b>Onde:</b> na clínica ou na casa da criança</p>
+<p><b>Instagram:</b> <a href="https://instagram.com/espaco.montessoriano">@espaco.montessoriano</a></p>
+</div>
+</section>
+
+<footer>Atendimento humano, individualizado e baseado em evidências.<br>Espaço Montessoriano</footer>
+</main>
+
+<script>
+{
+const wa=t=>'https://wa.me/5561992190446?text='+encodeURIComponent(t);
+const ic={
+gift:'<path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-2-4-6-3-5 0M12 7c2-4 6-3 5 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+cal:'<rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+chat:'<path d="M4 18l1.5-4A8 8 0 1 1 9 18.6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 10h.01M12 10h.01M15 10h.01" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
+leaf:'<path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15M5 19l7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+home:'<path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-5h4v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+cap:'<path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>'
+};
+const links=[
+{c:'hot',i:'gift',tag:'Gratuito',t:'Checklist: sinais de alerta no desenvolvimento',s:'Faça agora, leva 2 minutos',u:'#checklist'},
+{i:'cal',t:'Agende a avaliação do seu filho',s:'Fono, psicopedagogia e aprendizagem',u:wa('Olá! Vim pelo Instagram e quero saber sobre a avaliação para meu filho.')},
+{i:'chat',t:'Tire suas dúvidas com a equipe',s:'Resposta pelo WhatsApp',u:wa('Olá! Vim pelo Instagram e tenho uma dúvida sobre o desenvolvimento do meu filho.')},
+{i:'leaf',t:'Descubra como apoiamos o desenvolvimento',s:'Conheça nossos atendimentos',u:'#servicos'},
+{i:'home',t:'Atendimento na clínica ou na sua casa',s:'Consulte horários e regiões',u:wa('Olá! Vim pelo Instagram e gostaria de saber sobre o atendimento domiciliar.')},
+{c:'ghost',i:'cap',t:'Cursos e mentorias para famílias e profissionais',s:'Entre na lista de interesse',u:wa('Olá! Vim pelo Instagram e quero entrar na lista de interesse dos cursos e mentorias.')}
+];
+document.getElementById('links').innerHTML=links.map(l=>`<a class="b ${l.c||''}" href="${l.u}"${l.u[0]=='#'?'':''}><svg viewBox="0 0 24 24" aria-hidden="true">${ic[l.i]}</svg><span>${l.tag?`<em class="tag">${l.tag}</em><br>`:''}${l.t}<small>${l.s}</small></span></a>`).join('');
+
+const sv=[
+['#00c6f0','Fonoaudiologia','Fala, linguagem e comunicação, com estratégias que a família também usa em casa.'],
+['#f06fae','Psicopedagogia','Como a criança aprende: leitura, escrita, raciocínio e as funções executivas por trás disso.'],
+['#008037','Acompanhamento pedagógico','Apoio escolar em grupos de até 3 crianças, com materiais e princípios Montessori.'],
+['#f9a353','Suporte ao neurodesenvolvimento','Acompanhamento de crianças com atrasos ou diferenças no desenvolvimento, em parceria com família e escola.'],
+['#a98be0','Intervenções integradas','Fono, psicopedagogia e pedagogia conversando entre si, com um plano único para a criança.'],
+['#e5413b','Neuromodulação cerebral','Recurso complementar indicado após avaliação, sempre integrado ao plano terapêutico.']
+];
+document.getElementById('sv').innerHTML=sv.map(([c,t,d])=>`<details style="--c:${c}"><summary>${t}</summary><p>${d}</p></details>`).join('');
+
+const cols=['#00c6f0','#3aa0e8','#a98be0','#f06fae','#e5413b','#f9a353','#ffd23f','#7cc04b','#008037'];
+let s='';for(let k=0;k<17;k++){const x=12+k*21,y=30-Math.sin(k/16*Math.PI)*20;s+=`<rect x="${x-7}" y="${y-7}" width="14" height="14" rx="3" fill="${cols[Math.floor(k/17*cols.length)]}" transform="rotate(${(k-8)*4} ${x} ${y})"/>`}
+document.getElementById('beads').innerHTML=s;
+}
+{
+const ckd=[
+['Em qualquer idade',['Perdeu habilidades que já tinha (palavras, brincadeiras, contato com as pessoas)','Pouco interesse em interagir, olhar nos olhos ou compartilhar o que vê']],
+['Por volta de 9 a 12 meses',['Não balbucia sons como "mamama" ou "papapa"','Não atende quando chamam pelo nome','Não aponta nem dá tchau']],
+['Por volta de 18 meses',['Fala menos de 3 palavras além de "mamã" e "papá"','Não aponta para mostrar algo que quer ou que achou interessante']],
+['Por volta de 2 anos',['Não junta duas palavras, como "mais água"','Não segue pedidos simples, como "pega o sapato"']],
+['Por volta de 3 a 4 anos',['Pessoas de fora da família não entendem boa parte da fala','Não conversa trocando falas com você','Não brinca de faz de conta']],
+['Idade escolar',['Dificuldade persistente para aprender letras, sons ou leitura','Dificuldade de atenção ou organização que atrapalha a rotina e a escola']],
+['Sentidos e comportamento',['Reações muito intensas a sons, texturas ou roupas','Movimentos repetitivos ou rotinas rígidas que atrapalham o dia a dia']]
+];
+let n=0;
+document.getElementById('ck').innerHTML=ckd.map(([g,its])=>`<fieldset><legend>${g}</legend>${its.map(t=>`<label><input type="checkbox" id="ck${n++}"> <span>${t}</span></label>`).join('')}</fieldset>`).join('');
+const upd=()=>{const k=document.querySelectorAll('#ck input:checked').length;document.getElementById('ckr').textContent=k?`${k} ${k>1?'itens marcados':'item marcado'}. Vale conversar com um profissional sobre o que você observou.`:'Nenhum item marcado. Se ainda assim algo te preocupa, converse com a gente.'};
+document.getElementById('ck').addEventListener('change',upd);upd();
+}
+</script>
+</body>
+</html>
