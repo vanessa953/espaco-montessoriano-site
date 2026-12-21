@@ -22,12 +22,12 @@ h1{font:700 44px/1.05 "Cormorant Garamond",Georgia,serif;margin:0 0 6px;color:va
 .who{font-weight:800;margin:0 0 8px;font-size:15px;color:var(--soft)}
 .pos{font-size:18px;margin:0 auto;max-width:32ch}
 .links{display:grid;gap:12px;margin-top:24px}
-a.b{display:flex;align-items:center;gap:14px;min-height:62px;padding:12px 18px;border-radius:16px;background:var(--btn);color:#fff;text-decoration:none;font-weight:800;font-size:17px;line-height:1.25;transition:transform .15s}
-a.b:hover{transform:translateY(-2px)}a.b:focus-visible,summary:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
-a.b small{display:block;font-weight:600;font-size:14px;opacity:.85}
-a.b svg{flex:none;width:26px;height:26px}a.b span{flex:1}
-a.b.hot{background:var(--rose);color:#2b1700;min-height:84px;box-shadow:0 8px 22px rgb(249 163 83/.35)}
-a.b.alt{background:var(--card);color:var(--ink);border:2px solid #00c6f0}
+.b{display:flex;align-items:center;gap:14px;min-height:62px;padding:12px 18px;border-radius:16px;background:var(--btn);color:#fff;text-decoration:none;font-weight:800;font-size:17px;line-height:1.25;transition:transform .15s}
+.b:hover{transform:translateY(-2px)}.b:focus-visible,summary:focus-visible,button.b:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+.b small{display:block;font-weight:600;font-size:14px;opacity:.85}
+.b svg{flex:none;width:26px;height:26px}.b span{flex:1}
+.b.hot{background:var(--rose);color:#2b1700;min-height:84px;box-shadow:0 8px 22px rgb(249 163 83/.35)}
+.b.alt{background:var(--card);color:var(--ink);border:2px solid #00c6f0}
 .tag{display:inline-block;background:#2b1700;color:#fff;font-style:normal;font-size:13px;padding:1px 9px;border-radius:99px;margin-bottom:4px}
 section{margin-top:32px}
 h2{font:700 30px/1.1 "Cormorant Garamond",Georgia,serif;margin:0 0 10px;color:var(--navy)}
@@ -41,7 +41,7 @@ h2{font:700 30px/1.1 "Cormorant Garamond",Georgia,serif;margin:0 0 10px;color:va
 .chips span{background:var(--bg);color:var(--navy);border-radius:99px;padding:4px 12px;font-size:14px;font-weight:700}
 footer{text-align:center;color:var(--soft);font-size:13px;margin-top:28px}
 footer a{color:var(--navy);font-weight:800}
-@media (prefers-reduced-motion:reduce){a.b{transition:none}}
+@media (prefers-reduced-motion:reduce){.b{transition:none}}
 #checklist{scroll-margin-top:16px}
 .ckl{margin:0 0 14px}
 .ck{display:grid;gap:14px}
@@ -51,6 +51,21 @@ footer a{color:var(--navy);font-weight:800}
 .ck input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:#008037}
 .ckr{font-weight:800;margin:14px 0}
 .cks{font-size:13px;opacity:.8;margin-top:10px}
+
+.b{display:flex;align-items:center;gap:14px}
+button.b{width:100%;border:0;font-family:inherit;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.it{display:grid}
+.chev{flex:none;width:22px;height:22px;transition:transform .2s}
+.b[aria-expanded=true] .chev{transform:rotate(180deg)}
+.b[aria-expanded=true]{border-radius:16px 16px 6px 6px}
+.pan{background:var(--card,var(--panel));color:var(--ink);border-radius:6px 6px 16px 16px;padding:16px 18px 18px;font-size:15.5px;line-height:1.55;margin-top:4px}
+.pan[hidden]{display:none}
+.pan p{margin:0 0 10px}.pan ul{margin:6px 0 12px;padding-left:20px}.pan li{margin:4px 0}
+.pan .nota{font-size:14px;opacity:.85}
+.pan .more{display:inline-block;color:var(--navy,#008037);font-weight:800;margin:2px 0 12px}
+.pan a.wa{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;border-radius:99px;background:#008037;color:#fff;text-decoration:none;font-weight:800;font-size:16px;padding:10px 18px}
+.pan a.wa svg{width:22px;height:22px;flex:none}
+@media (prefers-reduced-motion:reduce){.chev{transition:none}}
 </style>
 </head>
 <body>
@@ -70,7 +85,7 @@ footer a{color:var(--navy);font-weight:800}
 <p class="ckl">Marque o que você observa. Um sinal isolado não é diagnóstico: é um convite para conversar com um profissional e avaliar com calma.</p>
 <div class="ck" id="ck"></div>
 <p class="ckr" id="ckr">Nenhum item marcado.</p>
-<a class="b" id="ckw" href="https://wa.me/5561991751167?text=Ol%C3%A1!%20Fiz%20o%20checklist%20de%20sinais%20de%20alerta%20e%20gostaria%20de%20conversar%20sobre%20uma%20avalia%C3%A7%C3%A3o."><span>Conversar sobre uma avaliação<small>Abre o WhatsApp (61) 99219-0446</small></span></a>
+<a class="b" id="ckw" href="https://wa.me/5561991751167?text=Ol%C3%A1!%20Fiz%20o%20checklist%20de%20sinais%20de%20alerta%20e%20gostaria%20de%20conversar%20sobre%20uma%20avalia%C3%A7%C3%A3o."><span>Conversar sobre uma avaliação<small>Abre o WhatsApp (61) 99175-1167</small></span></a>
 <p class="cks">Baseado nos marcos do desenvolvimento do programa "Learn the Signs. Act Early." (CDC, 2022). As idades são aproximadas.</p>
 </section>
 
@@ -102,19 +117,36 @@ book:'<path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v14
 mic:'<rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
 heart:'<path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>'
 };
+const waE=t=>'https://wa.me/5561992190446?text='+encodeURIComponent(t);
 const links=[
 {c:'hot',i:'gift',tag:'Gratuito',t:'Checklist: sinais de alerta no desenvolvimento',s:'Faça agora, leva 2 minutos',u:'#checklist'},
-{i:'cap',t:'Cursos para profissionais',s:'Entre na lista de interesse',u:wa('Olá, Vanessa! Vim pelo seu Instagram e quero entrar na lista de interesse dos seus cursos.')},
-{i:'star',t:'Mentoria para terapeutas e educadores',s:'Organize sua prática com método',u:wa('Olá, Vanessa! Vim pelo seu Instagram e quero saber sobre a mentoria.')},
-{i:'mic',t:'Palestras e formações para escolas',s:'Leve esse olhar para a sua equipe',u:wa('Olá, Vanessa! Vim pelo seu Instagram e gostaria de saber sobre palestras e formações para escolas.')},
-{i:'book',t:'E-book Montessori para Pais',s:'Montessori na rotina de casa',u:wa('Olá, Vanessa! Vim pelo seu Instagram e quero o e-book Montessori para Pais.')},
-{c:'alt',i:'heart',t:'Atendimento para o seu filho',s:'Conheça o Espaço Montessoriano',u:clinica}
+{id:'cursos',i:'cap',t:'Cursos para profissionais',s:'Toque para ver os temas',
+p:'<p>Formação continuada para profissionais da educação e da saúde, com aulas on-line ao vivo e alcance nacional. A programação de 2027 está em construção.</p><p><b>Temas das formações:</b></p><ul><li>Formação Montessori</li><li>Alfabetização e linguagem</li><li>Neurociências e aprendizagem</li><li>Educação inclusiva</li><li>Psicopedagogia</li><li>PEI e planejamento educacional</li><li>Montessori na prática clínica</li><li>Empreendedorismo e gestão de clínicas</li></ul><a class="more" href="/cursos-formacoes.html">Ver todas as formações →</a>',
+w:['Entrar na lista de interesse',wa('Olá, Vanessa! Vim pelo seu Instagram e quero entrar na lista de interesse dos seus cursos.')]},
+{id:'mentoria',i:'star',t:'Mentoria para terapeutas e educadores',s:'Toque para conhecer as propostas',
+p:'<p>Acompanhamento para quem quer organizar a prática, estruturar serviços e tirar projetos do papel.</p><ul><li><b>Mentoria profissional:</b> organização da prática, planejamento de projetos, estruturação de serviços e desenvolvimento de materiais.</li><li><b>Clínica com Propósito:</b> mentoria coletiva de 12 semanas para estruturar seu consultório ou clínica: modelo de negócio, finanças, precificação, equipe e processos.</li><li><b>Clínica em Expansão:</b> seis meses de acompanhamento coletivo e individual para clínicas que querem crescer de forma sustentável.</li><li><b>Supervisão:</b> discussão de casos, objetivos e estratégias de intervenção.</li></ul><p class="nota">Propostas para 2027, on-line. Vagas e condições sob consulta.</p><a class="more" href="/formacao-consultoria.html">Saiba mais no site →</a>',
+w:['Quero saber sobre a mentoria',wa('Olá, Vanessa! Vim pelo seu Instagram e quero saber sobre a mentoria.')]},
+{id:'escolas',i:'mic',t:'Palestras e formações para escolas',s:'Toque para ver os temas',
+p:'<p>Palestras, formação de equipe e consultoria para levar à escola um olhar integrado sobre desenvolvimento, linguagem e aprendizagem.</p><p><b>Temas:</b></p><ul><li>Montessori na prática: ambiente preparado, observação e papel do adulto</li><li>Alfabetização, linguagem e consciência fonológica</li><li>Educação inclusiva, PEI e adaptações</li><li>Funções executivas e aprendizagem</li><li>Parceria entre família, escola e terapeutas</li></ul><p class="nota">Para gestores, coordenadores e professores. Formato: palestra, formação continuada ou consultoria com acompanhamento.</p>',
+w:['Levar para a minha escola',wa('Olá, Vanessa! Vim pelo seu Instagram e gostaria de saber sobre palestras e formações para escolas.')]},
+{id:'ebook',i:'book',t:'E-book Montessori para Pais',s:'Toque para ver o que tem dentro',
+p:'<p>Um guia prático para trazer os princípios Montessori para a rotina de casa, respeitando o ritmo da criança.</p><ul><li>Como preparar o ambiente para dar mais autonomia</li><li>Rotinas que ajudam a criança a participar</li><li>Vida prática: tarefas do dia a dia que ensinam</li><li>O papel do adulto: observar, orientar e confiar</li></ul>',
+w:['Quero o e-book',wa('Olá, Vanessa! Vim pelo seu Instagram e quero o e-book Montessori para Pais.')]},
+{id:'atendimento',c:'alt',i:'heart',t:'Atendimento para o seu filho',s:'Conheça o Espaço Montessoriano',
+p:'<p>Os atendimentos para crianças e adolescentes acontecem no Espaço Montessoriano, a clínica que dirijo em Brasília.</p><ul><li>Fonoaudiologia</li><li>Psicopedagogia</li><li>Acompanhamento pedagógico em grupos de até 3 crianças</li><li>Avaliações</li></ul><p class="nota">Na clínica ou na casa da criança. Horários: 8h às 12h e 13h às 18h.</p><a class="more" href="/bio/">Ver a página do Espaço Montessoriano →</a>',
+w:['Falar com o Espaço Montessoriano',waE('Olá! Vim pelo Instagram da Vanessa e quero saber sobre atendimento para meu filho.')]}
 ];
-document.getElementById('links').innerHTML=links.map(l=>`<a class="b ${l.c||''}" href="${l.u}"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[l.i]}</svg><span>${l.tag?`<em class="tag">${l.tag}</em><br>`:''}${l.t}<small>${l.s}</small></span></a>`).join('');
+const chev='<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const waic='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.4-4.2A8 8 0 1 1 8.6 19z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 9.5c.3 2 2 4 4.5 4.8l1.2-1.2 1.8.8c-.2 1.2-1.2 2-2.4 1.8C11 15.2 8.6 12.8 8.2 9.6 8 8.4 8.9 7.5 10 7.3l.8 1.8z" fill="currentColor"/></svg>';
+const inner=l=>`<svg viewBox="0 0 24 24" aria-hidden="true">${ic[l.i]}</svg><span>${l.tag?`<em class="tag">${l.tag}</em><br>`:''}${l.t}<small>${l.s}</small></span>`;
+document.getElementById('links').innerHTML=links.map(l=>l.p?`<div class="it"><button type="button" class="b ${l.c||''}" id="bt-${l.id}" aria-expanded="false" aria-controls="sec-${l.id}">${inner(l)}${chev}</button><div class="pan" id="sec-${l.id}" role="region" aria-labelledby="bt-${l.id}" hidden>${l.p}<a class="wa" href="${l.w[1]}">${waic}<span>${l.w[0]}</span></a></div></div>`:`<a class="b ${l.c||''}" href="${l.u}">${inner(l)}</a>`).join('');
+const abrir=(id,rolar)=>{const b=document.getElementById('bt-'+id),p=document.getElementById('sec-'+id);if(!b)return;const on=rolar||b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',on);p.hidden=!on;if(rolar)b.scrollIntoView({behavior:'smooth',block:'start'});};
+document.getElementById('links').addEventListener('click',e=>{const b=e.target.closest('button.b');if(b)abrir(b.id.slice(3),false);});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#sec-"]');if(a){e.preventDefault();abrir(a.getAttribute('href').slice(5),true);}});
 const aud=[
-['#00c6f0','Famílias','Entender o desenvolvimento do seu filho e saber como apoiar em casa.',clinica],
-['#f9a353','Profissionais','Cursos e mentoria para integrar clínica, aprendizagem e Montessori.',wa('Olá, Vanessa! Sou profissional e quero saber sobre cursos e mentoria.')],
-['#a98be0','Escolas','Formações sobre inclusão, linguagem e aprendizagem para a equipe.',wa('Olá, Vanessa! Represento uma escola e quero saber sobre formações.')]
+['#00c6f0','Famílias','Entender o desenvolvimento do seu filho e saber como apoiar em casa.','#sec-atendimento'],
+['#f9a353','Profissionais','Cursos e mentoria para integrar clínica, aprendizagem e Montessori.','#sec-mentoria'],
+['#a98be0','Escolas','Formações sobre inclusão, linguagem e aprendizagem para a equipe.','#sec-escolas']
 ];
 const cols=['#00c6f0','#3aa0e8','#a98be0','#f06fae','#e5413b','#f9a353','#ffd23f','#7cc04b','#bfe8cf'];let s='';for(let k=0;k<17;k++){const x=12+k*21,y=26-Math.sin(k/16*Math.PI)*16;s+=`<rect x="${x-6}" y="${y-6}" width="12" height="12" rx="3" fill="${cols[Math.floor(k/17*cols.length)]}" transform="rotate(${(k-8)*4} ${x} ${y})"/>`}document.getElementById('beads').innerHTML=s;
 document.getElementById('aud').innerHTML=aud.map(([c,t,d,u])=>`<a style="--c:${c}" href="${u}"><b>${t}</b><span>${d}</span></a>`).join('');
